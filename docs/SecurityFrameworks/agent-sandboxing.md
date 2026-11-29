@@ -3,7 +3,7 @@ type: Playbook
 title: Agent Sandboxing
 description: "Sandboxing is the practice of running agent-invoked code or tools in an isolated execution environment that constrains what resources the process can access"
 tags: [security, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-11-29T00:00:00Z
 ---
 # Agent Sandboxing
 
@@ -164,6 +164,27 @@ See [Kubernetes Agent Sandbox](../Standards/k8s-agent-sandbox.md) for full archi
 - **Limitations**: AWS-only; the added cold-start overhead versus standard Lambda matters for latency-sensitive single-tool-call agent loops
 - **Agent relevance**: Suitable for AWS-native agent platforms needing per-invocation hardware isolation for tool execution without standing up Firecracker themselves
 
+#### kosa8
+
+[kosa8](https://kosa8.com) describes itself as "Zero Trust cybersecurity infrastructure for AI agents" ([docs](https://docs.kosa8.com/)). Each sandbox is a virtual machine with its own kernel, disk and private network; the network guard, egress broker, policy and audit log run in the `kosa8d` service on the host, outside the sandbox ([How kosa8 works](https://docs.kosa8.com/guides/how-it-works/), [Securing an agent](https://docs.kosa8.com/guides/secure-agents/)). It is a commercial product with a free Starter tier ([pricing](https://kosa8.com/pricing/)).
+
+| Attribute | Detail |
+|---|---|
+| Deployment model | Managed cloud (kosa8 Cloud); local or self-hosted via `kosa8d` on macOS (Apple silicon), x86-64 Linux and Windows 11 via WSL2 (preview) ([install](https://docs.kosa8.com/guides/install/)); air-gapped installs ([air-gapped](https://docs.kosa8.com/guides/air-gapped/)) |
+| Isolation mechanism | MicroVM per sandbox with its own kernel: Apple Virtualization framework on macOS, Cloud Hypervisor on KVM on Linux ([install](https://docs.kosa8.com/guides/install/)) |
+| Network policy | No network, or an allow-list of hosts and networks enforced on the host ([Network rules](https://docs.kosa8.com/guides/network/)) |
+| Credential handling | Host-side egress broker holds API keys and adds them to outbound requests; the sandbox holds only a placeholder ([Keep API keys out of the sandbox](https://docs.kosa8.com/guides/credentials/)) |
+| Human approval | Tool-call rules can allow, deny or hold a call for a person's approval based on its arguments ([Tool rules](https://docs.kosa8.com/guides/tool-rules/)) |
+| Audit | Hash-chained log of brokered requests, commands and tool decisions, with each entry also signed; checked with `kosa8 audit verify` ([The audit log](https://docs.kosa8.com/guides/audit/)) |
+| State | Checkpoint, rewind and fork a running sandbox, memory and processes included ([Fork, checkpoints and rewind](https://docs.kosa8.com/concepts/fork-rewind/)) |
+| Interfaces | CLI, HTTP API, MCP server ([kosa8 Cloud MCP server](https://docs.kosa8.com/guides/cloud-mcp/)), Docker Engine API ([JavaScript paths](https://docs.kosa8.com/guides/js-overview/)) |
+| SDK languages | Python, TypeScript, Go, Ruby, Java (MIT licensed) ([SDKs](https://docs.kosa8.com/guides/sdks/)) |
+| License | Proprietary runtime; SDKs MIT |
+
+- **Strengths**: Same sandbox model on a laptop, on owned servers and in the managed cloud; credentials and policy enforcement sit on the host rather than in the sandbox; checkpoint and fork support multi-step agents and parallel rollouts
+- **Limitations**: Closed-source runtime; Windows support is in preview through WSL2; Docker Engine API containers run in a shared engine VM rather than a microVM each ([JavaScript paths](https://docs.kosa8.com/guides/js-overview/)); the vendor's own docs note that request bodies to an allowed host are not inspected ([Securing an agent](https://docs.kosa8.com/guides/secure-agents/))
+- **Agent relevance**: Coding agents, tests and RL rollouts that need a network allow-list, keys kept outside the sandbox, and an audit record of what the agent did
+
 ---
 
 ### Infrastructure Primitives
@@ -261,6 +282,7 @@ See [Anthropic Sandbox Runtime](./anthropic-sandbox-runtime.md) for full detail.
 | **Modal** | Cloud SaaS | < 1 s (warm) | Medium–High (container) | Partial — compute focus | Cloud | Proprietary |
 | **LangSmith Sandboxes** | Cloud SaaS (Private Preview) | Not published | High (microVM) | Yes — untrusted agent code & eval scaling | Cloud | Proprietary |
 | **AWS Lambda MicroVMs** | Cloud (managed) | ~100–200 ms added cold start | Very High (Firecracker microVM) | Partial — general serverless, AWS-native agent stacks | Cloud (AWS) | Proprietary (managed service) |
+| **kosa8** | Cloud SaaS / Local / Self-hosted | Seconds | High (microVM) | Yes — agent sandboxes with host-side egress control and key brokering | macOS, Linux, Windows (WSL2, preview), Cloud | Proprietary (SDKs MIT) |
 | **Docker Sandboxes** | Local (developer machine) | Fast (sub-VM) | High (microVM) | Yes — local AI coding agents (Claude Code, Kiro, Gemini CLI, etc.) | macOS, Windows | Proprietary |
 | **Kubernetes Agent Sandbox** | Self-hosted (Kubernetes) | < 1 ms (warm pool) | Configurable: Low→Very High | Yes — multi-tenant k8s agent platforms | Any Kubernetes cluster | Apache-2.0 |
 | **Anthropic srt** | OS-level | < 10 ms | Medium (policy-based) | Yes — MCP server focus | macOS, Linux | Apache-2.0 |
@@ -348,3 +370,5 @@ Sandboxing addresses **execution isolation** — it constrains what a running pr
 - [Kata Containers GitHub](https://github.com/kata-containers/kata-containers) — VM-wrapped containers using hardware virtualization; containerd shimv2; Apache-2.0
 - [nsjail GitHub](https://github.com/google/nsjail) — Google lightweight Linux namespace+seccomp process isolation tool; Apache-2.0
 - [AWS Lambda MicroVMs Guide](https://docs.aws.amazon.com/lambda/latest/dg/lambda-microvms-guide.html) — AWS documentation on Firecracker microVM isolation per Lambda invocation, runtime/memory limits, and lifecycle controls
+- [kosa8 docs: Securing an agent](https://docs.kosa8.com/guides/secure-agents/) — microVM per sandbox, host-enforced egress allow-list, host-side key broker, approvals and hash-chained signed audit log
+- [kosa8 docs: Install](https://docs.kosa8.com/guides/install/) — supported hosts: Apple silicon Mac (Virtualization framework), x86-64 Linux (KVM + Cloud Hypervisor), Windows 11 via WSL2 (preview)
