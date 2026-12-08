@@ -84,6 +84,7 @@ quadrantChart
     "Cloudflare Memory": [0.38, 0.62]
     "Maximem Synap": [0.44, 0.38]
     RetainDB: [0.30, 0.22]
+    "past.dev": [0.40, 0.30]
 ```
 
 ### 🟢 Adopt
@@ -630,6 +631,30 @@ LangChain's dedicated memory library for LangGraph agents. Supports all three lo
 
 ---
 
+#### past.dev
+**Type**: Managed cloud memory API (proprietary)
+**Memory types served**: Semantic (facts with current and previous values), Episodic (timestamped source records), Organizational (shared memory scoped by audience)
+**GitHub**: [pastdotdev](https://github.com/pastdotdev) (benchmark harness, MCP manifest, agent plugins)
+**Docs**: [past.dev/docs](https://past.dev/docs/memory-api/overview) · [past.dev/benchmarks](https://past.dev/benchmarks)
+
+past.dev ingests timestamped text (conversations, email, meetings, support records, CRM notes, documents) with each item's source ID and occurrence time, and tracks the current and previous values of facts instead of overwriting them. Recall returns ranked results with dates and the exact source excerpts behind each one, and audiences restrict which identities can read each data point, so one memory can serve several teams or end users. Access is through a REST API and remote MCP servers (OAuth), including a per-project server whose end users sign in through the customer's identity provider. Enterprise plans can run in the customer's own AWS, Google Cloud or Azure account.
+
+**Why Assess**: Temporal supersession, per-fact provenance and per-identity read scoping come in one API, and the vendor publishes its BEAM run with every answer and judge verdict plus a verification script that needs no API key or model. However, the product is new and proprietary, its benchmark results are self-reported, and there is no independent adoption evidence yet.
+
+**Best for**: Teams building multi-user or org-wide agents (company brain, support, GTM) that need answers to reflect the latest version of a fact and respect who can see what, without running memory infrastructure.
+
+**Limitations**: Proprietary engine with no self-hosted open-source option. No native connectors; ingestion goes through the API or webhooks. Benchmark results are self-reported. No published customer case studies.
+
+| Dimension | Signal |
+|---|---|
+| Research | BEAM 92.08% (100K), 89.63% (500K), 90.65% (1M), 85.03% (10M), self-reported; MIT harness with per-question results |
+| GitHub stars | N/A (hosted service) |
+| Open source | No (benchmark harness MIT) |
+| Production readiness | GA (self-serve cloud API; SOC 2 Type II, ISO 27001, ISO 27701) |
+| Backing | Past Corp (funding undisclosed) |
+
+---
+
 ### 🔴 Caution
 
 Use with care. These solutions are either early-stage/experimental, narrowly scoped, or have characteristics that limit general applicability.
@@ -886,6 +911,7 @@ See [LangChain](../AgenticFrameworks/langchain.md), [LlamaIndex](../AgenticFrame
 | **Maximem (Synap + Vity)** | 🟡 Assess | Working, Semantic, Episodic, Organizational | No | N/A | Maximem AI |
 | **RetainDB** | 🟡 Assess | Episodic, Semantic | No | N/A | Undisclosed |
 | **LangMem** | 🟡 Assess | Semantic, Episodic, Procedural | Yes (MIT) | ~1.5K | LangChain |
+| **past.dev** | 🟡 Assess | Semantic, Episodic, Organizational | No | N/A | Past Corp |
 | **AgentFS** | 🔴 Caution | Working, Episodic | Yes (MIT) | ~2.5K | Turso |
 | **MinnsDB** | 🔴 Caution | Working, Semantic, Episodic | Unconfirmed | Unverified | Unconfirmed |
 | **Holographic (Nuggets)** | 🔴 Caution | Working, Semantic | Unspecified | ~200 | Individual |
@@ -920,6 +946,7 @@ Use this to narrow down options based on your constraints.
 | Managed memory across 9 agent frameworks, privacy-first | **Maximem Synap** (evaluate vendor risk) |
 | Personal memory vault across ChatGPT, Claude, Gemini, Slack | **Maximem Vity** |
 | Managed memory API, zero infrastructure, hybrid retrieval | **RetainDB** (evaluate vendor risk) |
+| Managed temporal memory API with per-fact provenance and per-identity read scoping | **past.dev** (evaluate vendor risk) |
 | Procedural memory + LangGraph integration | **LangMem** |
 | Filesystem/scratchpad for tool logs | **AgentFS** (as complement) |
 | Holographic vector memory, zero external dependencies | **Holographic / Nuggets** (experimental) |
@@ -998,6 +1025,9 @@ Each solution was assessed on the following dimensions. Ratings are as of May–
 - [Maximem GitHub org](https://github.com/maximem-ai) — npm plugins and SDKs
 - [Maximem Synap comparison](https://www.maximem.ai/compare/maximem-synap-vs-mem0-vs-zep-vs-letta-vs-supermemory-vs-cognee-vs-evermind) — Synap vs. Mem0, Zep, Letta, Supermemory, Cognee, Evermind
 - [RetainDB](https://www.retaindb.com/) — cloud-only delta-compressed memory API
+- [past.dev site](https://past.dev/) — hosted temporal memory API over REST and remote MCP
+- [past.dev Memory API docs](https://past.dev/docs/memory-api/overview) — ingest, recall, audiences and deletion
+- [past.dev benchmarks GitHub](https://github.com/pastdotdev/benchmarks) — BEAM and DolphinBench harnesses with per-question results (MIT)
 - [Holographic memory (Nuggets)](https://github.com/NeoVertex1/nuggets) — HRR-based local memory module
 - [Redis Agent Memory context engine docs](https://redis.io/docs/latest/develop/ai/context-engine/agent-memory/) — Redis agent memory architecture reference
 - [Using agent memory — Claude API Docs](https://platform.claude.com/docs/en/managed-agents/memory) — Anthropic Claude Managed Agents Memory documentation
