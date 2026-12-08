@@ -3,7 +3,7 @@ type: Platform
 title: Enterprise Agentic AI Platforms (2026)
 description: "By 2026, enterprise agentic AI has moved from pilot budgets to production commitments"
 tags: [platforms, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-08T00:00:00Z
 ---
 # Enterprise Agentic AI Platforms (2026)
 
@@ -13,7 +13,7 @@ By 2026, enterprise agentic AI has moved from pilot budgets to production commit
 
 A critical pattern to watch: most vendors are **agent washing** — rebranding existing chatbots, RPA scripts, and linear workflow tools as agents. Genuine agentic AI requires autonomous decision-making, multi-step reasoning, and dynamic error handling. The dominant production failure pattern in 2026 is deploying across 10 workflows before validating that any single one delivers consistent value.
 
-This page covers the 10 enterprise platforms most actively deployed in production as of May 2026, organized by production readiness.
+This page covers the 10 enterprise platforms most actively deployed in production as of May 2026, organized by production readiness. Additional enterprise platforms outside that ranking are covered under [Additional Platforms](#additional-platforms).
 
 ## Platform Quick Reference
 
@@ -29,6 +29,7 @@ This page covers the 10 enterprise platforms most actively deployed in productio
 | Azure AI Foundry Agent Service | Custom architectures within Azure | Consumption-based, scale-to-zero | Variable |
 | IBM watsonx Orchestrate | Regulated industries (EU AI Act, ITSM) | Essentials / Standard tiers; custom Enterprise | 8–16 weeks |
 | CrewAI Enterprise | Custom multi-agent systems | Free OSS; AMP Cloud from $25/month; Enterprise $60K–$120K/year | Variable |
+| Ema | Employee-facing HR and Finance work, completed end to end | Free trial; enterprise pricing not published | As little as 4 weeks |
 
 ## Platform Details
 
@@ -259,6 +260,31 @@ See the dedicated framework page for full coverage: [CrewAI](../AgenticFramework
 
 ---
 
+## Additional Platforms
+
+### Ema
+
+**Vendor**: Ema (founded 2023, Silicon Valley)  
+**Production Adoption**: Enterprises including Wipro, Hitachi, and ADP run Ema's AI Employees at scale
+
+Ema delivers agentic AI solutions for HR, IT, and Finance. Its AI Employees do not stop at answering questions: they complete the work end to end in the systems teams already use, from onboarding and employee requests to ticket resolution and invoice processing. Unlike general-purpose agent builders, Ema ships domain-specific, pre-built AI Employees organized into hubs by line of work, which can be deployed as-is or customized.
+
+**Key Features**:
+- 280+ pre-built AI Employees grouped into HR, IT, and Finance hubs (for example Core HR, Payroll, and Total Rewards)
+- Natural-language builder: describe the job and Ema generates the AI Employee and its workflow for review before deployment
+- EmaFusion model layer: routes across 100+ models; vendor-reported 95.4% accuracy vs. 92.8% for the best single model, at about a third of the cost
+- 300+ integrations with enterprise systems such as Workday, ServiceNow, Okta, and ADP
+- Chat and voice channels; human-in-the-loop controls and governance built in
+- Certifications: ISO 27001:2022, ISO 42001:2023, ISO 27701:2019, ISO 27017, SOC 2 Type II, Cyber Essentials Plus, PCI DSS 4.0.1, CSA STAR Level 1; supports HIPAA-compliant deployments and signs BAAs
+
+**Pricing**: Free trial at try.ema.ai; enterprise pricing is not published.
+
+**Strengths**: Domain depth in HR and Finance processes with pre-built AI Employees, which shortens time to production (as little as 4 weeks); model-agnostic EmaFusion layer; broad security and AI-management certification set (including ISO 42001).
+
+**Limitations**: Enterprise pricing is not published; younger vendor than incumbents such as ServiceNow and IBM; smaller developer and open-source ecosystem than framework-first options such as LangGraph and CrewAI.
+
+---
+
 ## Selection Guide
 
 ### By Use Case
@@ -267,6 +293,7 @@ See the dedicated framework page for full coverage: [CrewAI](../AgenticFramework
 |---|---|---|
 | Customer-facing automation (CX, support) | Agentforce, Kore.ai | CRM grounding, omni-channel, conversational AI depth |
 | Employee-facing IT/HR (ITSM, HRSD) | ServiceNow, Copilot Studio | Deep domain knowledge, M365 integration, governance |
+| End-to-end HR and Finance work with pre-built agents | Ema | Pre-built AI Employees by line of work, 300+ integrations |
 | Back-office and hybrid RPA+AI | UiPath Maestro | Best RPA+AI orchestration; human-robot-agent coordination |
 | Custom production architectures | LangGraph, CrewAI | Precise state management, open-source flexibility |
 | Multimodal or cross-framework | Gemini Enterprise | 200+ models, multimodal streaming, ADK graph orchestration |
@@ -326,3 +353,4 @@ Fast (4–6 wks)              Slow (12+ wks)
 ## References
 
 - [Best Enterprise Level Agentic AI Platforms for 2026](https://www.marktechpost.com/2026/05/19/best-enterprise-level-agentic-ai-platforms-for-2026/) — MarkTechPost guide ranking 10 platforms by production readiness, with pricing, adoption data, and constraints (May 2026)
+- [Ema](https://www.ema.ai/), [EmaFusion](https://www.ema.ai/emafusion), [Integrations](https://www.ema.ai/integrations), [Customers](https://www.ema.ai/customer), [Trust Center](https://trust.ema.ai/): vendor sources for the Ema entry (December 2026)

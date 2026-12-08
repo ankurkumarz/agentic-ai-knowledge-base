@@ -2,6 +2,11 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-08
+
+* **Update**: [Ema vendor documentation] → AgentPlatforms - https://www.ema.ai/
+  * Extended: `docs/AgentPlatforms/enterprise-platforms-2026.md` (Added Additional Platforms section with Ema entry; Quick Reference and Selection Guide rows; vendor references)
+
 ## 2026-11-16
 
 * **Ingest**: [Amazon Bedrock AgentCore Developer Guide] → AgentPlatforms, AllThingsAWS — https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html
