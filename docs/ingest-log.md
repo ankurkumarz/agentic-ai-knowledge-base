@@ -2345,3 +2345,16 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `docs/AgentPlatforms/aws-agentcore.md` | Restructured Core Services as 13-service table; added Harness, Payments, Optimization, Policy, Registry; replaced Key Features section with Key Capabilities by Theme; updated References; bumped timestamp |
 | `docs/AllThingsAWS/README.md` | Added hub rows for AgentCore Harness, Payments, Optimization, Policy, AWS Agent Registry; bumped timestamp |
 | `docs/log.md` | Added 2026-11-16 ingest entry |
+
+## [2026-07-27] ingest | ClawBench live-website browser-agent benchmark | sections touched: Benchmarks/agent-benchmarks.md, ProductionBestPractices/testing-evaluations.md, index.md
+
+**Sources**: https://github.com/TIGER-AI-Lab/ClawBench, https://claw-bench.com/, https://arxiv.org/abs/2604.08523
+**Type**: Research benchmark and open-source project (no local raw file)
+
+### Changes
+
+| File | Change Type | Notes |
+|---|---|---|
+| `docs/Benchmarks/agent-benchmarks.md` | Extended | Added ClawBench under Web and Computer Interaction Benchmarks, covering its 283 live-website tasks, isolated execution, five-layer traces, multi-harness support, V1 Lite subset, and live-site reproducibility tradeoff; added it to the selection guide and linked the testing guidance. |
+| `docs/ProductionBestPractices/testing-evaluations.md` | Extended | Added ClawBench to the Agent Benchmarks Reference and added a reciprocal link to the detailed benchmark selection page. |
+| `docs/index.md` | Extended | Added ClawBench to the Agent Testing & Evaluations overview. |
