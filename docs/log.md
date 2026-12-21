@@ -28,6 +28,11 @@
   * Extended: `docs/index.md` (Added NVIDIA Auto Ontology bullet to Section 6)
   * Extended: `mkdocs.yml` (Added 5.1.4 nav entry)
 
+## 2026-11-29
+
+* **Update**: [kosa8 documentation] → SecurityFrameworks — https://docs.kosa8.com/guides/secure-agents/
+  * Extended: `docs/SecurityFrameworks/agent-sandboxing.md` (Added kosa8 under Cloud-Hosted Sandboxes, a Comparison Summary row and References)
+
 ## 2026-11-16
 
 * **Ingest**: [Amazon Bedrock AgentCore Developer Guide] → AgentPlatforms, AllThingsAWS — https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html
