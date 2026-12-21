@@ -2345,3 +2345,21 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `docs/AgentPlatforms/aws-agentcore.md` | Restructured Core Services as 13-service table; added Harness, Payments, Optimization, Policy, Registry; replaced Key Features section with Key Capabilities by Theme; updated References; bumped timestamp |
 | `docs/AllThingsAWS/README.md` | Added hub rows for AgentCore Harness, Payments, Optimization, Policy, AWS Agent Registry; bumped timestamp |
 | `docs/log.md` | Added 2026-11-16 ingest entry |
+
+## [2026-11-29] ingest | kosa8 documentation | sections touched: SecurityFrameworks
+
+**Source type:** Vendor documentation (web fetch)
+**URL:** https://docs.kosa8.com/guides/secure-agents/
+**Additional pages fetched:** guides/install, guides/network, guides/credentials, guides/tool-rules, guides/audit, concepts/fork-rewind, guides/cloud-mcp, guides/js-overview, guides/sdks, guides/air-gapped, guides/how-it-works; kosa8.com/pricing
+
+**Key knowledge added:**
+- kosa8 runs one microVM per sandbox with its own kernel (Virtualization framework on macOS, Cloud Hypervisor on KVM on Linux, Windows 11 via WSL2 in preview), locally, self-hosted, air-gapped or on kosa8 Cloud
+- Network egress is limited to a host-enforced allow-list; a host-side egress broker injects API keys so the sandbox holds only a placeholder
+- Tool-call rules can hold a call for human approval; decisions are recorded in a hash-chained, signed audit log
+- Documented limits: request bodies to allowed hosts are not inspected; Docker Engine API containers share an engine VM
+
+**Files modified:**
+| File | Change |
+|---|---|
+| `docs/SecurityFrameworks/agent-sandboxing.md` | Added kosa8 block under Cloud-Hosted Sandboxes, Comparison Summary row and References; bumped timestamp |
+| `docs/log.md` | Added 2026-11-29 update entry |
