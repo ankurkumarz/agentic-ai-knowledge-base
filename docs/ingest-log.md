@@ -2345,3 +2345,98 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `docs/AgentPlatforms/aws-agentcore.md` | Restructured Core Services as 13-service table; added Harness, Payments, Optimization, Policy, Registry; replaced Key Features section with Key Capabilities by Theme; updated References; bumped timestamp |
 | `docs/AllThingsAWS/README.md` | Added hub rows for AgentCore Harness, Payments, Optimization, Policy, AWS Agent Registry; bumped timestamp |
 | `docs/log.md` | Added 2026-11-16 ingest entry |
+
+## [2026-12-14] ingest | Loop Library — Forward Future | sections touched: AgentHarness/loop-engineering.md, index.md
+
+**Source type:** Web resource — curated loop prompt library (85 loops, Jul 2026)
+**URL:** https://signals.forwardfuture.com/loop-library/
+**Key knowledge added:**
+- 85 curated agent loop prompts across Engineering, Evaluation, Operations, Design categories
+- Each loop has explicit stopping conditions, verification requirements, and human escalation paths
+- Structural pattern: stopping condition + verification evidence + state file + human escalation for irreversible actions
+- Notable designs: Clodex adversarial-review (Claude + Codex maker/checker), Loop Harness verification (worktree + verifier), self-improving champion, cross-run playbook, five-minute maintainer, devil's advocate, autonomy-loop builder-reviewer
+- Mapping of library loops to the six-primitive framework (automations, worktrees, skills, connectors, sub-agents, state)
+- Loop Library hosted at Forward Future signals platform
+
+**Files modified:**
+
+| File | Change |
+|---|---|
+| `docs/AgentHarness/loop-engineering.md` | Added "Loop Pattern Library — Forward Future" section with category table, structural patterns table, notable designs, six-primitive mapping; added reference |
+| `docs/index.md` | Extended Loop Engineering bullet with Loop Library details |
+| `docs/log.md` | Added 2026-12-14 ingest entry |
+
+---
+
+## [2026-12-14] ingest | JanusGraph | sections touched: AgenticTechStack/semantic-data-layer-radar.md, AgenticTechStack/README.md
+
+**Source type:** Project homepage — open source graph database
+**URL:** https://janusgraph.org/
+**Key knowledge added:**
+- Distributed, massively scalable graph database; Linux Foundation project (since 2017); Apache 2.0
+- Supports 100B+ vertices and edges per graph; ACID + eventual consistency
+- Native Apache TinkerPop™ / Gremlin query interface (Gremlin Console, Gremlin Server)
+- Pluggable storage backends: Cassandra, HBase, Bigtable, ScyllaDB; index backends: Elasticsearch, Solr, Lucene
+- OLTP + OLAP via Apache Spark integration
+- Positioned as storage layer for knowledge graphs and ontologies backing agent reasoning
+
+**Files modified:**
+
+| File | Change |
+|---|---|
+| `docs/AgenticTechStack/semantic-data-layer-radar.md` | Added JanusGraph to Semantic Knowledge Stack table (Trial); added to Radar Summary Table; added reference |
+| `docs/AgenticTechStack/README.md` | Added new Graph Databases section with JanusGraph entry and cross-link to semantic-data-layer-radar; added reference |
+| `docs/log.md` | Added 2026-12-14 ingest entry |
+
+---
+
+## [2026-12-14] ingest | OpenMetadata | sections touched: AgenticTechStack/open-metadata.md (new), AgenticTechStack/semantic-data-layer-radar.md, index.md, mkdocs.yml
+
+**Source type:** Product homepage — open source context platform
+**URL:** https://open-metadata.org/
+**Key knowledge added:**
+- #1 open-source project for AI context, data cataloging, and metadata management (15,500+ GitHub stars, 4,000+ enterprise deployments, 150+ connectors)
+- Three primitives: Metadata (schemas, tables, lineage, owners), Meaning (glossary, W3C RDF/OWL/DCAT/Schema.org), Memory (corrections, decisions, audit trail)
+- Schema-first architecture: 700+ open specs in JSON Schema and RDF/JSON-LD
+- Native MCP server for direct agent-to-context integration; AI SDK for programmatic agent access
+- Context Center for centralized articles, documents, and memories
+- Four system components for simple deployment/operations
+- Comparison with metric-focused semantic layers: OpenMetadata covers lineage + trust + institutional memory that semantic layers omit
+
+**Files modified:**
+
+| File | Change |
+|---|---|
+| `docs/AgenticTechStack/open-metadata.md` | Created new page with Overview, Three Primitives, Architecture, Agent Integration, W3C Semantic Standards, Comparison to Semantic Layers, Best Practices, See Also, References |
+| `docs/AgenticTechStack/semantic-data-layer-radar.md` | Added OpenMetadata to Semantic Knowledge Stack table (Trial→Adopt) and Radar Summary Table; updated See Also; added reference |
+| `docs/index.md` | Added OpenMetadata bullet to Section 6 |
+| `mkdocs.yml` | Added 5.1.3 nav entry |
+| `docs/log.md` | Added 2026-12-14 ingest entry |
+
+---
+
+## [2026-12-14] ingest | NVIDIA Auto Ontology — GitHub | sections touched: AgenticTechStack/auto-ontology.md (new), AgenticTechStack/semantic-data-layer-radar.md, index.md, mkdocs.yml
+
+**Source type:** GitHub repository — open source Python framework
+**URL:** https://github.com/NVIDIA/auto-ontology
+**Key knowledge added:**
+- Open-source Python framework (NVIDIA, Apache 2.0) for building semantic, graph-based reasoning layers over data
+- Two-stage pipeline: Generate (catalog ingest → per-table profiling → cross-table grouping → Postgres + pgvector ontology) and Answer (retrieve → run_sql → submit loop)
+- Six ontology elements: Concept, Mapping, Relationship, Metric, Lineage, Certification
+- MCP server (port 3003, FastMCP, read-only tools): check_readiness, search_terms, get_term, check_answerable, ask_question
+- Four model roles: REASONING, NON_REASONING, EMBED, RERANK — default to NVIDIA NIM, any OpenAI-compatible endpoint supported
+- 12 source database connectors including PostgreSQL, MySQL, Databricks, Snowflake, BigQuery, ClickHouse, Trino, Microsoft Fabric
+- Apache Ossie compatibility for portable semantic model exchange (import/export as YAML)
+- Three SKILL.md agent skills: nvidia-ontology-setup, nvidia-ontology-management, nvidia-ontology-query
+- Leads BIRD-Interact and BEAVER benchmarks (text-to-SQL with ambiguous inputs on large databases)
+- KumoRFM integration for predictive analytics
+
+**Files modified:**
+
+| File | Change |
+|---|---|
+| `docs/AgenticTechStack/auto-ontology.md` | Created new page with Overview, How It Works (Generate/Answer stages), Architecture table, MCP Tools table, Model Roles table, Data Source Connectors, Apache Ossie Compatibility, Agent Skill Files, Relationship to Other Approaches, Best Practices, See Also, References |
+| `docs/AgenticTechStack/semantic-data-layer-radar.md` | Added NVIDIA Auto Ontology to Semantic Knowledge Stack table (Trial) and Radar Summary Table; updated See Also; added reference |
+| `docs/index.md` | Added NVIDIA Auto Ontology bullet to Section 6 |
+| `mkdocs.yml` | Added 5.1.4 nav entry |
+| `docs/log.md` | Added 2026-12-14 ingest entry |

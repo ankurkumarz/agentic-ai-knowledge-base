@@ -104,6 +104,16 @@ The Agent Technology Stack closely integrates with:
 
 - [PageIndex AI](https://pageindex.ai/): vectorless, reasoning-based retrieval framework
 
+## Graph Databases
+
+Persistent graph stores for knowledge graphs, ontologies, and relationship-driven agent reasoning.
+
+| Tool | Type | License | Notes |
+|---|---|---|---|
+| **[JanusGraph](https://janusgraph.org/)** | Distributed graph database | Apache 2.0 | Linux Foundation project (since 2017); supports 100B+ vertices/edges; ACID + eventual consistency; native Apache TinkerPop™ / Gremlin; pluggable storage backends (Cassandra, HBase, Bigtable, ScyllaDB) and index backends (Elasticsearch, Solr, Lucene); OLTP + OLAP via Apache Spark; suited as the graph store layer under agent-facing knowledge graphs and ontologies |
+
+For a broader semantic knowledge stack assessment (ontologies, knowledge graphs, semantic layers) see the **[Semantic Data Layer Technology Radar](semantic-data-layer-radar.md)**.
+
 ## Memory and Context Management
 
 Dedicated infrastructure for agent memory — persisting context across sessions, managing retrieval, and unifying memory with skills and resources.
@@ -135,3 +145,4 @@ For full radar assessments, decision criteria, and selection guidance see **[Age
 - [Unblocked](https://getunblocked.com/) — AI context engine indexing codebase, docs, tickets, and conversations into a knowledge graph
 - [Novu — GitHub](https://github.com/novuhq/novu) — Open-source Agent Communication Infrastructure connecting agents to messaging channels
 - [Lightpanda — GitHub](https://github.com/lightpanda-io/browser) — Headless browser built in Zig for AI agents; 16× less memory, 9× faster than headless Chrome; CDP/Bidi/MCP server; native agent mode with PandaScript output
+- [JanusGraph](https://janusgraph.org/) — Distributed, open source, massively scalable graph database under the Linux Foundation; native Apache TinkerPop / Gremlin; pluggable storage and index backends

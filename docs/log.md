@@ -2,6 +2,32 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-14
+
+* **Update**: [The Memory Layer — Safi Shamsi (2026)] → AgentMemory, ProductionBestPractices — raw/the-memory-layer.pdf
+  * Extended: `docs/AgentMemory/knowledge-graph-memory.md` (Added five new sections not present in prior ingest: Hypergraphs with incidence matrix / HGNN / XGI tools / simplicial complexes; Spectral Graph Theory with Laplacian / Fiedler vector / PageRank-as-eigenvector; Ontology Standards covering RDF / OWL / SKOS / JSON-LD / SPARQL / Schema.org / FHIR / Wikidata; Graph Database Landscape with eight databases mapped to "walls" + benchmark table; Build-Your-Own-Memory-Layer six-step pipeline with common mistakes; updated See Also and References)
+  * Extended: `docs/ProductionBestPractices/state-memory.md` (Added two rows to Best Practices table: confidence-firewall for graph edges, graph database selection path)
+
+* **Ingest**: [Loop Library — Forward Future] → AgentHarness — https://signals.forwardfuture.com/loop-library/
+  * Extended: `docs/AgentHarness/loop-engineering.md` (Added Loop Pattern Library section: 85 loops across 4 categories, structural pattern table, notable loop designs, six-primitive mapping table; added reference)
+  * Extended: `docs/index.md` (Updated Loop Engineering bullet with Loop Library details)
+
+* **Ingest**: [JanusGraph] → AgenticTechStack — https://janusgraph.org/
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added JanusGraph to Semantic Knowledge Stack table and Radar Summary Table; added reference)
+  * Extended: `docs/AgenticTechStack/README.md` (Added Graph Databases section with JanusGraph entry; added reference)
+
+* **Ingest**: [OpenMetadata] → AgenticTechStack — https://open-metadata.org/
+  * Created: `docs/AgenticTechStack/open-metadata.md`
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added OpenMetadata to Semantic Knowledge Stack table and Radar Summary Table; added reference)
+  * Extended: `docs/index.md` (Added OpenMetadata bullet to Section 6)
+  * Extended: `mkdocs.yml` (Added 5.1.3 nav entry)
+
+* **Ingest**: [NVIDIA Auto Ontology — GitHub] → AgenticTechStack — https://github.com/NVIDIA/auto-ontology
+  * Created: `docs/AgenticTechStack/auto-ontology.md`
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added NVIDIA Auto Ontology to Semantic Knowledge Stack table and Radar Summary Table; added reference)
+  * Extended: `docs/index.md` (Added NVIDIA Auto Ontology bullet to Section 6)
+  * Extended: `mkdocs.yml` (Added 5.1.4 nav entry)
+
 ## 2026-11-16
 
 * **Ingest**: [Amazon Bedrock AgentCore Developer Guide] → AgentPlatforms, AllThingsAWS — https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html

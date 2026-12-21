@@ -151,6 +151,60 @@ The loop changes the shape of the work; it does not remove the human from it. Th
 
 Two operators can build the structurally identical loop and arrive at opposite outcomes: one uses it to move faster on work they understand deeply; the other uses it to avoid understanding the work at all. The loop itself cannot distinguish the two cases — only the operator can. This is why loop design is harder than prompt engineering rather than easier: the work did not get simpler, the point of leverage moved from the individual prompt to the system that generates prompts, and the judgment required to use that leverage well did not disappear.
 
+## Loop Pattern Library — Forward Future
+
+The [Loop Library](https://signals.forwardfuture.com/loop-library/) (Forward Future, updated Jul 2026) is a curated collection of 85 ready-to-use agent loop prompts, each with explicit stopping conditions and verification checks. It is a practical complement to the six-primitive framework above: where the framework describes the architecture of a loop, the library demonstrates what individual loops look like in practice across four categories.
+
+### Loop Categories
+
+| Category | Description | Representative Loops |
+|---|---|---|
+| **Engineering** | Development, quality, and maintenance automation | Docs sweep, architecture satisfaction, sub-50ms page-load, production error sweep, 100% test coverage, test suite speed, repository cleanup, ticket-to-PR-ready, housekeeper |
+| **Evaluation** | Quality assurance, testing, and verification | Full product evaluation, quality streak, self-improving champion, devil's advocate, multi-LLM convergence, promise-to-proof, artifact-to-skill |
+| **Operations** | Deployment, release, and maintenance | Stale-safe batch release, production data cleanup, post-release baseline, customer AI deployment, five-minute repository maintainer, living story |
+| **Design** | UI/UX and content work | UI/UX score loop, accessibility repair, cold-load trimmer, pixel-safe CSS trim, easy onboarding |
+
+### Structural Patterns in the Library
+
+Each loop in the library follows the same structural discipline: a clear stopping condition, explicit verification requirements, and a human escalation path for irreversible or uncertain actions. This pattern directly maps to the maker/checker and externalized state primitives in the six-primitive framework:
+
+| Structural element | Library convention |
+|---|---|
+| **Stopping condition** | Every loop defines when to stop — success criteria, iteration budgets, or explicit blockers |
+| **Verification** | Loops specify evidence required (test pass, screenshot diff, CI green, autoreview) before an action is accepted |
+| **Human escalation** | Loops require explicit approval for production changes, destructive actions, financial operations, or when progress stalls |
+| **State tracking** | Loops write findings to a file (e.g. `.agent-reviews/redteam.md`, `LOOP-STATE.md`, `STORY.md`) so the next run resumes from known state |
+| **Bounded scope** | Each loop targets one coherent unit of work; unrelated refactors or scope expansion are explicitly excluded |
+
+### Notable Loop Designs
+
+**The Clodex adversarial-review loop** (Lukas Kucinski): uses Claude to implement and Codex to adversarially review the resulting pull request, iterating until blocking findings are resolved — the maker/checker split applied cross-product.
+
+**The Loop Harness verification loop** (Istasha): scheduled repository work (CI triage, dependency updates, docs sync) runs in an isolated worktree; one Claude session stages a patch and a second Claude session verifies it against explicit criteria before shipping. Directly applies the worktrees + sub-agents primitives.
+
+**The self-improving champion loop** (Jose C. Munoz): keeps a champion prompt/policy, runs challengers on holdout cases, and promotes only when the challenger beats the champion by a defined margin without weakening must-pass checks — the same pattern used in [production evaluation frameworks](../EvaluationFrameworks/).
+
+**The five-minute repository maintainer loop** (Peter Steinberger): wakes every five minutes, reads thread state per repository, assigns one bounded task per repository without interrupting active work, and requires tests + CI before anything lands. Implements the automations + state primitives as a production maintenance heartbeat.
+
+**The autonomy-loop builder-reviewer loop** (@inferencegod): `builder` and `reviewer` run in separate worktrees; the builder makes one bounded change with a red-before/green-after test, and the reviewer proves correctness by reverting or mutating the fix — a structurally rigorous maker/checker implementation.
+
+**The devil's advocate loop** (Anonymous): a critic argues against an architecture or plan; findings are logged to `.agent-reviews/redteam.md`; the builder must fix or document each high-impact objection; the critic can reopen unsupported answers. Implements adversarial verification over design decisions.
+
+**The cross-run playbook loop** (AKT): lessons from prior runs are stored in a versioned playbook, treated as untrusted advice until they succeed across N independent runs before promotion. Applies state externalization and verification to loop self-improvement.
+
+### Relationship to the Six-Primitive Framework
+
+The library makes the primitives concrete:
+
+| Six-primitive | Library realization |
+|---|---|
+| Automations | Five-minute maintainer loop, nightly changelog loop, daily-triage-style cadence loops |
+| Worktrees | Loop Harness verification loop, autonomy-loop (separate worktrees per agent) |
+| Skills | Architecture satisfaction loop (live-test + autoreview as a reusable protocol); loops often invoke external tools by convention |
+| Connectors (MCP) | Product update podcast loop (Jellypod MCP); customer AI deployment loop (CRM integration) |
+| Sub-agents | Clodex adversarial-review (Claude + Codex), Loop Harness verification (maker + verifier sessions) |
+| State / memory | Living Story loop (STORY.md), Loop Harness (branch + outbox state), autonomy-loop (LOOP-STATE.md) |
+
 ## Example Implementations
 
 Cobus Greyling's [loop-engineering examples repository](https://github.com/cobusgreyling/loop-engineering/tree/main/examples/claude-code) provides concrete Claude Code loop definitions that put the six-primitive model into practice as ready-to-run automation prompts:
@@ -210,3 +264,4 @@ Each example is a self-contained prompt/skill that maps onto the automations + s
 - [Loop Engineering — Addy Osmani](https://addyosmani.com/blog/loop-engineering/) — source for the five-plus-one primitive framework, the Codex app/Claude Code comparison table, and the verification/comprehension-rot/cognitive-surrender risks of unattended loops
 - [cobusgreyling/loop-engineering — Claude Code examples](https://github.com/cobusgreyling/loop-engineering/tree/main/examples/claude-code) — example loop prompts (changelog-drafter, ci-sweeper, daily-triage, dependency-sweeper, issue-triage, post-merge-cleanup, pr-babysitter)
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — Anthropic (Aug 21, 2026). Source for the closed-loop SDLC that this page's loop-primitive pattern is applied to end-to-end, from intent capture to autonomous monitoring.
+- [Loop Library — Forward Future](https://signals.forwardfuture.com/loop-library/) — 85 curated agent loop prompts with stopping conditions, verification requirements, and human escalation paths across Engineering, Evaluation, Operations, and Design categories (Jul 2026)

@@ -164,6 +164,9 @@ Beyond metrics-focused semantic layers, Thoughtworks situates semantic layers al
 
 | Tool | Ring | Notes |
 |---|---|---|
+| **[JanusGraph](https://janusgraph.org/)** | Trial | Distributed, massively scalable graph database (Linux Foundation, Apache 2.0); supports 100B+ vertices/edges per graph; ACID + eventual consistency; native Apache TinkerPop™ / Gremlin query interface; pluggable storage backends (Cassandra, HBase, Bigtable, ScyllaDB) and index backends (Elasticsearch, Solr, Lucene); OLTP + OLAP (Apache Spark) for graph analytics; suited as the graph store backing ontologies and knowledge graphs that agent reasoning layers query |
+| **[OpenMetadata](./open-metadata.md)** | Trial→Adopt | Open-source AI context platform (15,500+ GitHub stars, 4,000+ enterprise deployments); three primitives — Metadata (schemas, lineage, owners), Meaning (glossary, W3C RDF/OWL/DCAT), Memory (decisions, corrections, audit trail); native MCP server + AI SDK for agent integration; 150+ data connectors; schema-first with 700+ JSON Schema / RDF/JSON-LD specs; covers what a semantic layer does for BI consumers plus lineage, trust, and institutional memory |
+| **[NVIDIA Auto Ontology](./auto-ontology.md)** | Trial | Open-source Python framework (NVIDIA, Apache 2.0); generates enterprise ontologies from metadata schemas and query history; reconciles definitions across systems; exposes ontology to agents via MCP, CLI, and REST API; text-to-SQL agent grounds queries in certified term definitions; leads BIRD-Interact and BEAVER benchmarks; Apache Ossie compatible for portable semantic model exchange |
 | **OntoText** | Assess→Trial | Knowledge graph platform with rich semantic modeling |
 | **PoolParty** | Assess→Trial | Taxonomy/ontology management and semantic search |
 | **Sinequa** | Assess→Trial | Enterprise search with semantic enrichment |
@@ -194,6 +197,9 @@ The **Open Semantic Interchange (OSI)** initiative, led by Snowflake with partne
 | Denodo Universal Semantic Layer | Semantic knowledge stack / universal | Trial | Virtualized semantics across platforms |
 | Honeydew Semantic Layer | Universal semantic layers | Assess→Trial | AI+BI semantic layer on Snowflake |
 | Bright Analytics semantic layer | Universal semantic layers | Assess | Marketing-centric semantic harmonization |
+| JanusGraph | Semantic knowledge stack | Trial | Distributed graph database; storage layer for ontologies and knowledge graphs backing agent reasoning |
+| OpenMetadata | Semantic knowledge stack | Trial→Adopt | Open-source AI context platform; metadata + meaning + memory; native MCP server for agents; 150+ connectors |
+| NVIDIA Auto Ontology | Semantic knowledge stack | Trial | Generates enterprise ontologies from schemas/metadata; text-to-SQL agent; MCP server; Ossie-portable |
 | OntoText / PoolParty / Sinequa / Semaphore | Semantic knowledge stack | Assess→Trial | Ontology/knowledge-graph semantics |
 | OSI (Open Semantic Interchange) | Cross-cutting standard | Assess→Trial | Vendor-neutral semantic model spec |
 
@@ -220,6 +226,8 @@ The **Open Semantic Interchange (OSI)** initiative, led by Snowflake with partne
 
 - [Agent Tech Stack References](README.md)
 - [Thoughtworks Technology Radar Vol. 34 — Agentic AI Digest](thoughtworks-radar-vol34.md)
+- [OpenMetadata — Open Source Context Platform](open-metadata.md)
+- [NVIDIA Auto Ontology](auto-ontology.md)
 - [Microsoft Build 2026 — Fabric & Databases](../AgentPlatforms/microsoft-fabric-databases-2026.md)
 - [Databricks Genie (platform family, incl. Genie Code)](../AgentPlatforms/databricks-genie.md)
 - [RAG Implementation](../RAG/Readme.md)
@@ -257,3 +265,6 @@ The **Open Semantic Interchange (OSI)** initiative, led by Snowflake with partne
 - [The future of data is semantic — Thoughtworks](https://www.thoughtworks.com/en-us/insights/blog/data-strategy/future-data-semantic)
 - [What Is Open Semantic Interchange? — ThoughtSpot](https://www.thoughtspot.com/data-trends/analytics/open-semantic-interchange)
 - [What do you think about the Open Semantic Interchange (OSI)? — r/dataengineering](https://www.reddit.com/r/dataengineering/comments/1o25ss6/what_do_you_think_about_the_open_semantic/)
+- [JanusGraph — janusgraph.org](https://janusgraph.org/) — distributed, open source, massively scalable graph database under the Linux Foundation; native Apache TinkerPop / Gremlin; pluggable storage and index backends; suited as the persistent graph store for knowledge graphs and ontologies backing agent reasoning layers
+- [OpenMetadata — open-metadata.org](https://open-metadata.org/) — open-source AI context, data cataloging, and metadata management platform; three primitives (Metadata, Meaning, Memory); native MCP server for agent integration; 150+ connectors; schema-first with 700+ JSON Schema / RDF/JSON-LD specs
+- [NVIDIA Auto Ontology — GitHub](https://github.com/NVIDIA/auto-ontology) — open-source Python framework for semantic, graph-based reasoning layers over data; generates ontologies from metadata and query history; text-to-SQL agent; MCP server; Apache Ossie compatible
