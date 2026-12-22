@@ -215,6 +215,7 @@ Rules:
 - Newest date at the top.
 - One bullet per ingest entry (consolidate minor same-day updates into one bullet if they touch the same section).
 - Keep bullets to one sentence. Link the source title to its canonical URL.
+- **Always link the section label to the wiki page** using a relative path, e.g. `[Agent Harness](AgentHarness/harness-engineering.md)`. If multiple pages were updated, link to the primary one.
 - Do not use OKF log verbs (Ingest, Extended, Created). Write for a reader who wants to know what's new, not how the wiki was edited.
 - `whats-new.md` has no OKF frontmatter — it is a reserved changelog file like `log.md`.
 
