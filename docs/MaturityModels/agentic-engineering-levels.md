@@ -96,6 +96,22 @@ Claude Code's experimental Agent Teams feature is an early implementation: multi
 | 7 | Background Agents | Autonomous | Overnight work, hub-and-spoke orchestration |
 | 8 | Autonomous Agent Teams | Experimental | Direct agent-to-agent coordination |
 
+## Level 7 in Depth: Background Agents
+
+The practitioner-reported path to Level 7 (from the original framework author, March 2026) highlights several concrete patterns that separate Level 6 from Level 7:
+
+**Plan mode evolution:** As of 2026 Boris Cherny (Claude Code creator) starts 80% of tasks in plan mode, but the one-shot success rate after planning keeps climbing with each model generation. At Level 7, planning shifts from human-reviewed step-by-step outlines to agent-driven exploration — prototyping in worktrees, mapping the solution space — which unlocks asynchronous background execution.
+
+**The Ralph loop:** An autonomous agent loop that runs a coding CLI repeatedly until all PRD items are complete; each iteration spawns a fresh instance with clean context. Getting the PRD spec right is the main failure mode — under-specified requirements produce low-quality PRs at scale.
+
+**Dispatch pattern:** An orchestrator session delegates work to workers in isolated contexts; the main session stays lean for orchestration while workers do the heavy lifting. When a worker gets stuck, it surfaces a clarifying question rather than failing silently.
+
+**Local vs. cloud agents:** Local background agents suit rapid development with fast feedback. Cloud-hosted sandboxed VMs (e.g., Ramp Inspect) enable longer-running, more autonomous work accessible while the laptop is closed. Both are useful; the tradeoff is infrastructure overhead vs. scalability.
+
+**Multi-model dispatch:** Assign different models to different roles — Opus for implementation (deep reasoning), Gemini for exploratory research, Codex for review. The cumulative output is stronger than any single model working alone. Critically: never use the same model instance to both implement and review its own work — a separate reviewer instance with a review-specific prompt substantially improves signal quality.
+
+**CI integration:** Background agents open the door to fully automated CI-triggered workflows: a docs bot that regenerates documentation on every merge; a security reviewer that scans PRs and opens fix PRs; a dependency bot that actually upgrades packages and runs the test suite.
+
 ## Key Insights
 
 - **Levels 3–5 are foundational.** LLMs are unpredictably good at some things and bad at others. Teams must develop intuition for those edges before stacking more automation on top.

@@ -2,6 +2,58 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-21
+
+* **Ingest**: [12 Agentic Harness Patterns from Claude Code — Generative Programmer] → AgentHarness — https://generativeprogrammer.com/p/12-agentic-harness-patterns-from
+  * Extended: `docs/AgentHarness/harness-engineering.md` (Added 12-pattern section in four categories: memory/context, workflow/orchestration, tools/permissions, automation)
+
+* **Ingest**: [Adopting the Verification Pattern — Lethain] → AgentHarness — https://lethain.com/adopting-verification-pattern/
+  * Extended: `docs/AgentHarness/harness-engineering.md` (Added Verification Pattern section: PR-level verification files, five-step loop, explore-vs-exploit tradeoff)
+
+* **Ingest**: [Self-improving software is inevitable — Boris Tane, Polylane] → ReferenceArchitecture — https://boristane.com/blog/self-improving-software-is-inevitable/
+  * Extended: `docs/ReferenceArchitecture/self-learning-agents.md` (Added Software as Its Own Backpropagation Loop section: meat proxy concept, fitness functions table, unknown-unknowns problem, forward/backprop analogy)
+
+* **Ingest**: [Warp: Open Factory Spec] → SoftwareAIFactory — https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories
+  * Extended: `docs/SoftwareAIFactory/warp-factories.md` (Added Open Factory Spec section: factory.yaml structure, factories-as-code rationale)
+
+* **Ingest**: [Anthropic FDE Methodology — How Anthropic's Engineers Turn Ideas into AI Agents] → SoftwareAIFactory — https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
+  * Extended: `docs/SoftwareAIFactory/ai-native-sdlc.md` (Added FDE Methodology section: five-phase/13-step playbook, agent-shaped checklist, golden dataset, hillclimbing, shadow mode)
+  * Extended: `docs/SoftwareAIFactory/README.md` (Added row to Playbooks table; added to References)
+
+* **Ingest**: [MIT Technology Review: Why Dim Software Factories Are the Way Forward] → SoftwareAIFactory — https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
+  * Extended: `docs/SoftwareAIFactory/README.md` (Added Industry Perspectives section: light/dark/dim spectrum, stop-the-line principle)
+
+* **Ingest**: [SED: The Rise of Software Factories; Uber's Approach to Running a Software Factory] → SoftwareAIFactory — https://softwareengineeringdaily.com/podcasts/the-rise-of-the-software-factories/ + https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/
+  * Extended: `docs/SoftwareAIFactory/README.md` (Added Port context lake and Uber supervised factory summaries to Industry Perspectives)
+
+* **Ingest**: [Cloudflare: Internal AI Engineering Stack] → SoftwareAIFactory — https://blog.cloudflare.com/internal-ai-engineering-stack/
+  * Extended: `docs/SoftwareAIFactory/building-your-own-software-factory.md` (Added Cloudflare case study: three-layer architecture, iMARS, MCP Portal Code Mode, Backstage knowledge layer, AGENTS.md at scale, AI Code Reviewer, Engineering Codex)
+
+* **Ingest**: [AWS: 5 Production Challenges in Multi-Agent Systems — Deep Insight] → Architecture — https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them/
+  * Extended: `docs/Architecture/multi-agent-system.md` (Added Deep Insight section: 8-agent hierarchy, 5 challenges, selective prompt caching, LG Electronics 288× improvement)
+  * Extended: `docs/AllThingsAWS/README.md` (Added Deep Insight hub row)
+
+* **Ingest**: [The 8 Levels of Agentic Engineering — Bassim Eledath (updated)] → MaturityModels — https://www.bassimeledath.com/blog/levels-of-agentic-engineering
+  * Extended: `docs/MaturityModels/agentic-engineering-levels.md` (Added Level 7 in Depth section: Ralph loop, Dispatch pattern, local vs. cloud agents, multi-model dispatch, CI integration)
+
+* **Ingest**: [Hindsight OSS Docs — hindsight.ai] → AgentMemory — https://hindsight.ai/oss/
+  * Extended: `docs/AgentMemory/solutions.md` (Expanded Hindsight entry: five memory types, three-method API, four-strategy retrieval, observation consolidation, Pages, decision models, benchmark table, deployment options)
+
+* **Ingest**: [Timbr: Ontology-Based Semantic Layer] → AgenticTechStack — https://timbr.ai/timbr-core/ontology-based-semantic-layer/
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added Timbr to Semantic Knowledge Stack and Radar Summary Table)
+
+* **Ingest**: [PuppyGraph: How It Works] → AgenticTechStack — https://www.puppygraph.com/how-it-works
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added PuppyGraph to Semantic Knowledge Stack and Radar Summary Table)
+
+* **Ingest**: [DataHub: AI & Data Context Management Platform] → AgenticTechStack — https://datahub.com/
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added DataHub to Semantic Knowledge Stack and Radar Summary Table)
+
+* **Ingest**: [Forrester: The Next Evolution of AI Will Rely on Context Layers] → AgenticTechStack — https://www.forrester.com/blogs/the-next-evolution-of-ai-will-rely-on-context-layers/
+  * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added Forrester Context Layer definition and two-subcategory market view section)
+
+* **Ingest**: [Progress Agentic RAG-as-a-Service] → RAG — https://www.progress.com/agentic-rag/features/rag-as-a-service
+  * Extended: `docs/RAG/Readme.md` (Added Progress Agentic RAG to RAG Engines list)
+
 ## 2026-12-14
 
 * **Update**: [The Memory Layer — Safi Shamsi (2026)] → AgentMemory, ProductionBestPractices — raw/the-memory-layer.pdf

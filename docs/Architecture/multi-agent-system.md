@@ -574,6 +574,32 @@ Five failure modes unique to multi-agent systems with mitigations:
 
 In enterprise delivery, **orchestration wins** primarily because of auditability: compliance teams need to trace "which agent decided what, when, based on what context." Choreography makes that trace reconstruction expensive.
 
+## Deep Insight: Production Multi-Agent Architecture (AWS)
+
+The AWS Solutions Architecture team's Deep Insight system is an open-source, production-grade multi-agent data-analysis platform that illustrates how the five core challenges in production multi-agent systems are solved with real infrastructure choices.
+
+**Five challenges and solutions:**
+
+| Challenge | Technology | Approach |
+|---|---|---|
+| Controlling execution flow across multiple agents | Strands Agents SDK — Graph pattern + Agents-as-Tools | Graph pattern defines execution order as a directed graph; Supervisor invokes Coder/Validator/Reporter/Tracker as tools on demand |
+| Selecting the right LLM per agent role | Amazon Bedrock | Coordinator: Haiku (fast routing); Planner: Opus with Extended Thinking; Supervisor/Coder/Reporter: Sonnet with prompt caching |
+| Reliable production operation | Amazon Bedrock AgentCore | Managed runtime with session isolation, private VPC, OpenTelemetry observability |
+| Secure execution of LLM-generated code | AWS Fargate + Application Load Balancer | Per-session ephemeral containers; 2-step execution (base64-encode → write → execute); session-affinity sticky cookies |
+| Monitoring and management | DynamoDB + SNS + Cognito | Task tracking (tokens, status, latency); failure alerting via SNS; JWT-authenticated ops dashboard |
+
+**Agent hierarchy (8 agents):**
+- **Layer 1:** Coordinator (routes by complexity) → Planner (Opus + Extended Thinking; checklist format) → Plan Reviewer (HITL node; 300s auto-approve timeout)
+- **Layer 2:** Supervisor (Sonnet; orchestrates Layer 3 as tools; enforces checklist completion before proceeding)
+- **Layer 3:** Coder (data analysis + charts) → Validator (re-verifies calculations; generates citations.json) → Reporter (DOCX generation) → Tracker (checklist updates; LLM-only, no tools, low overhead)
+
+**Key design decisions:**
+- Prompt caching selectively applied: Supervisor/Coder/Reporter (yes — repeated calls); Coordinator/Validator/Tracker (no — different contexts each time). Claims up to 90% input token cost reduction on cached agents
+- LG Electronics built ChatInsight on the same architecture — 3-day data analysis workflows reduced to 30 minutes (288× improvement reported)
+- The architecture generalises: TechRecon at re:Invent 2025 applies the same pattern to technology strategy, swapping Researcher for Coder as the primary execution agent
+
+**Three deployment modes** sharing the same multi-agent architecture: Self-Hosted CLI (dev; 10-min setup), Web UI (browser-based, non-developer), Managed AgentCore (production; private VPC).
+
 ## See Also
 - [Event-Driven Design Patterns for Multi-Agent Systems (Confluent)](../DesignPatterns/event-driven-patterns.md)
 - [Agent Development Frameworks](../AgenticFrameworks/README.md)
@@ -595,4 +621,5 @@ In enterprise delivery, **orchestration wins** primarily because of auditability
 - [Mastering Multi-Agent Systems eBook](https://galileo.ai) — Galileo, 2026. Author: Pratik Bhavsar. Seven benefits, failure modes, decision framework, four architectures, context engineering, LangGraph production example with Galileo observability.
 - [Multi-tenant agentic AI system architecture](https://docs.cloud.google.com/architecture/multi-tenant-agentic-ai-system) — Google Cloud Architecture Center. Reference architecture for serving multiple tenants from a single multi-agent deployment using Cloud Run, GKE, the Gemini Enterprise Agent Platform, Model Armor, ADK, and A2A.
 - Arsanjani, A., & Bustos, J.P. (2026). *Agentic Architectural Patterns for Building Multi-Agent Systems*. Packt Publishing. ISBN 978-1-80602-957-0. — Source for Supervisor vs. Swarm comparison and Agent Router pattern.
+- [5 production challenges in multi-agent systems and how Deep Insight solved them — AWS (2026)](https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them/) — Strands Agents SDK + AgentCore + Fargate sandbox; selective prompt caching; 288× productivity improvement at LG Electronics.
 - Pantsjoha, J. (2026). *Building the Agentic Enterprise*. Packt Publishing. ISBN 9781807604455. — Source for the Single-Agent Decision Heuristic, Three Cs of handoffs, orchestration maturity model, circuit breakers, and Orchestration vs Choreography enterprise comparison.

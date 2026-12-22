@@ -260,6 +260,33 @@ results = framework.evolve(
 - **Interpretability**: Understanding the learning and evolution process
 - **Safety**: Ensuring beneficial and aligned self-improvement
 
+## Software as Its Own Backpropagation Loop
+
+A production argument for self-improving software (Boris Tane, Polylane, 2026) frames the problem as a missing backpropagation step in the software development analogy:
+
+- **Forward pass** (largely automated): intent → agents write code → production deployment
+- **Backpropagation** (still manual): production signals → human reads, correlates, prioritises → next change
+
+Today a product manager screenshots a dashboard, pastes it into a coding agent, and types "investigate why this chart is going down and fix it." That person is a **meat proxy** — carrying information between two machines that could talk directly. MCPs and connectors make the proxy faster, but do not eliminate it.
+
+**The unknown-unknowns problem:** Automation-only approaches (cron-triggered agents on existing alerts) inherit every blind spot of the system that triggers them. Known problems get detected because someone already wrote the alert. Unknown problems — often the costliest — never get detected because nothing exists to surface them.
+
+**Fitness functions replace decision-making:** When software can read its own signals and ship fixes, human roles shift from deciding what to fix to defining what "better" means — the fitness functions the system optimises against:
+
+| Role | What they optimise | Example fitness functions |
+|---|---|---|
+| Engineering | System health | p99 latency, error rates, availability, cost per request |
+| Product | User behaviour | Conversion, activation, retention, time to value |
+| Design | User experience | Task completion, rage clicks, abandoned forms |
+| Sales | Revenue | Growth, win rates, expansion, churn |
+| Support | Product pain | Ticket volume, CSAT, duplicate tickets |
+
+Competing fitness functions require deliberate weighting — a faster checkout can hurt fraud detection; simpler onboarding can lower activation for power users. That weighting decision remains a human judgment, encoded precisely enough for a machine to optimise against.
+
+A practical starting point: give a cloud agent read access to all signal sources (observability, product analytics, session replays, support tickets) and write access to the repo. Run on a schedule: every hour, group related errors across tools, find the release that introduced each group, open a PR with the fix and the evidence. Every morning, compare key metrics to targets; for anything moving in the wrong direction, find the cause and open a PR.
+
+This contrasts with Agent0's RL co-evolution (which requires training cycles) and Anthropic's dreaming loop (which consolidates memory without retraining) — the software-as-backprop model is simpler: existing observability infrastructure becomes the training signal, no model retraining required.
+
 ## Anthropic: Dreaming and Outcomes as Production Self-Learning
 
 Anthropic's May 2026 Claude Managed Agents release provides a production-ready, non-RL implementation of self-learning that contrasts with Agent0's co-evolutionary approach:
@@ -295,6 +322,12 @@ This is the first major first-party productization of the Reflection/Consolidati
 - [Claude Managed Agents](../AgentPlatforms/claude-managed-agents.md)
 - [Long-Term Memory Strategies](../AgentMemory/ltm-strategies.md)
 - [Agent Memory Management](../AgentMemory/README.md)
+- [Harness Engineering](../AgentHarness/harness-engineering.md) — feedback loop engineering that enables self-improvement cycles
 - [LifeOS](../AgentPlatforms/lifeos.md) — personal AI operating system implementing a seven-phase self-improvement loop (OBSERVE→THINK→PLAN→BUILD→EXECUTE→VERIFY→LEARN)
 - [FreePHDLabor](../AgenticFrameworks/freephdlabor.md) — dynamic multiagent framework for continual, automated scientific research
 - [Discovery Loop](../AgentPlatforms/discovery-loop.md) — commercial platform for large-scale parallel automation of ML research and science
+
+## References
+
+- [Agent0: Self-Evolving Agents from Zero Data](https://arxiv.org/abs/2511.16043) — Stanford AIMING Lab; RL-based co-evolution framework
+- [Self-improving software is inevitable — Boris Tane, Polylane (2026)](https://boristane.com/blog/self-improving-software-is-inevitable/) — production argument for autonomous signal-to-code backpropagation; fitness-function framing of human roles

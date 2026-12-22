@@ -167,10 +167,27 @@ Beyond metrics-focused semantic layers, Thoughtworks situates semantic layers al
 | **[JanusGraph](https://janusgraph.org/)** | Trial | Distributed, massively scalable graph database (Linux Foundation, Apache 2.0); supports 100B+ vertices/edges per graph; ACID + eventual consistency; native Apache TinkerPop™ / Gremlin query interface; pluggable storage backends (Cassandra, HBase, Bigtable, ScyllaDB) and index backends (Elasticsearch, Solr, Lucene); OLTP + OLAP (Apache Spark) for graph analytics; suited as the graph store backing ontologies and knowledge graphs that agent reasoning layers query |
 | **[OpenMetadata](./open-metadata.md)** | Trial→Adopt | Open-source AI context platform (15,500+ GitHub stars, 4,000+ enterprise deployments); three primitives — Metadata (schemas, lineage, owners), Meaning (glossary, W3C RDF/OWL/DCAT), Memory (decisions, corrections, audit trail); native MCP server + AI SDK for agent integration; 150+ data connectors; schema-first with 700+ JSON Schema / RDF/JSON-LD specs; covers what a semantic layer does for BI consumers plus lineage, trust, and institutional memory |
 | **[NVIDIA Auto Ontology](./auto-ontology.md)** | Trial | Open-source Python framework (NVIDIA, Apache 2.0); generates enterprise ontologies from metadata schemas and query history; reconciles definitions across systems; exposes ontology to agents via MCP, CLI, and REST API; text-to-SQL agent grounds queries in certified term definitions; leads BIRD-Interact and BEAVER benchmarks; Apache Ossie compatible for portable semantic model exchange |
+| **[Timbr](https://timbr.ai/)** | Trial | SQL ontology-based semantic layer: models data as concepts, relationships, hierarchies, and rules rather than renamed columns; native support for LangChain/GraphRAG SDKs, NL2SQL, and autonomous agent context injection; SQL measures and OLAP cubes modeled alongside concepts; zero data movement (data virtualization); unified access via SQL, BI, REST, OpenAPI, and agents from one governed model; AI-driven modeling via "Solomon" assistant; differentiator vs. traditional semantic layers: logical relationships and inheritance defined once, reused everywhere without repeated joins |
+| **[PuppyGraph](https://www.puppygraph.com/)** | Trial | Distributed graph query engine that adds graph compute to existing tables in lakehouses, warehouses, and databases without data movement or a separate graph database; connect → model (map tables to labeled property graph) → query via openCypher or Gremlin; vectorized execution across leader and compute nodes; sources: Iceberg, ClickHouse, PostgreSQL, Databricks, Snowflake, BigQuery; MCP server for agent integration; built-in AI assistant proposes entity/relationship mappings; differentiator: no ETL pipeline, no second database, no sync lag |
+| **[DataHub](https://datahub.com/)** | Trial→Adopt | Enterprise context management platform built on DataHub Core (open source, 10,000+ GitHub users, 3,000+ companies, 3M+ downloads/month); unifies metric definitions, data products, domain ownership, runbooks, and SOPs; trusted lineage from pipeline to prompt; data quality signals delivered to agents at query time; MCP-native integration with Cortex, Genie, Cursor, Claude, LangChain, ADK, CrewAI; "context writes itself" via continuous derivation from query logs and lineage; reported: 119% more AI models in production, 91% faster data searches, 48% fewer data-related outages |
 | **OntoText** | Assess→Trial | Knowledge graph platform with rich semantic modeling |
 | **PoolParty** | Assess→Trial | Taxonomy/ontology management and semantic search |
 | **Sinequa** | Assess→Trial | Enterprise search with semantic enrichment |
 | **Semaphore** | Assess→Trial | Semantic metadata and classification platform |
+
+---
+
+## Forrester: Context Layers as the Next Evolution
+
+Forrester (2026) has proposed a formal definition that elevates the semantic layer concept into what they call a **context layer**:
+
+> A context layer is the next evolution of semantic layers and knowledge graphs, providing the foundation for neurosymbolic AI context engineering and agentic AI applications. It combines business semantics and governance of semantic layers with the ontological modeling of knowledge graphs. The context layer represents all enterprise knowledge across data, metadata, business concepts, policies, and processes through graph-based ontologies and linked context. In addition, it continuously incorporates runtime context such as events, decisions, actions, and outcomes, creating a living model of the enterprise that enables AI reasoning, automation, and decision intelligence.
+
+Forrester is developing a Landscape report (planned Q4 2026) followed by a Forrester Wave™ evaluation. They identify two emerging subcategories:
+1. Platform- and business-application-focused context layer capabilities from business application providers and hyperscalers
+2. General-purpose context layer capabilities from graph database, data catalog, metadata, semantic layer, and data lakehouse platform vendors
+
+**Relationship to this radar:** Timbr, OpenMetadata, DataHub, PuppyGraph, and JanusGraph all address pieces of this context layer definition. No single vendor currently covers the full definition; most enterprises will assemble a context layer from multiple tools mapped to different layers of the stack.
 
 ---
 
@@ -200,6 +217,9 @@ The **Open Semantic Interchange (OSI)** initiative, led by Snowflake with partne
 | JanusGraph | Semantic knowledge stack | Trial | Distributed graph database; storage layer for ontologies and knowledge graphs backing agent reasoning |
 | OpenMetadata | Semantic knowledge stack | Trial→Adopt | Open-source AI context platform; metadata + meaning + memory; native MCP server for agents; 150+ connectors |
 | NVIDIA Auto Ontology | Semantic knowledge stack | Trial | Generates enterprise ontologies from schemas/metadata; text-to-SQL agent; MCP server; Ossie-portable |
+| Timbr | Semantic knowledge stack | Trial | SQL ontology-based semantic layer; concepts/relationships/hierarchies/measures modeled natively; LangChain/GraphRAG/NL2SQL integration; zero data movement |
+| PuppyGraph | Semantic knowledge stack | Trial | Distributed graph query engine on existing tables; no data movement; openCypher/Gremlin; MCP for agents; sources: Iceberg, Snowflake, BigQuery, Databricks, PostgreSQL |
+| DataHub | Semantic knowledge stack | Trial→Adopt | Enterprise context platform (10K+ GitHub users); unified lineage, quality, governance; MCP-native; 119% more AI models in production |
 | OntoText / PoolParty / Sinequa / Semaphore | Semantic knowledge stack | Assess→Trial | Ontology/knowledge-graph semantics |
 | OSI (Open Semantic Interchange) | Cross-cutting standard | Assess→Trial | Vendor-neutral semantic model spec |
 
@@ -248,6 +268,10 @@ The **Open Semantic Interchange (OSI)** initiative, led by Snowflake with partne
 - [Introduction to Metric Views (part 1 of 3) — Databricks Community](https://community.databricks.com/t5/community-articles/introduction-to-metric-views-part-1-of-3/td-p/157647)
 - [How Looker's semantic layer enhances gen AI trustworthiness — Google Cloud](https://cloud.google.com/blog/products/business-intelligence/how-lookers-semantic-layer-enhances-gen-ai-trustworthiness)
 - [How to Connect Your Semantic Models to Microsoft Fabric — Pragmatic Works](https://pragmaticworks.com/blog/how-to-connect-your-semantic-models-to-microsoft-fabric-power-bi-tutorial)
+- [Timbr: Ontology-Based Semantic Layer](https://timbr.ai/timbr-core/ontology-based-semantic-layer/) — SQL ontology platform; concepts/relationships/hierarchies; LangChain/GraphRAG/NL2SQL integration; data virtualization
+- [PuppyGraph: How It Works](https://www.puppygraph.com/how-it-works) — distributed graph query engine on existing tables; no data movement; openCypher/Gremlin; MCP for agents
+- [DataHub: AI & Data Context Management Platform](https://datahub.com/) — enterprise context platform; unified lineage, quality, governance; MCP-native agent integration
+- [The Next Evolution of AI Will Rely on Context Layers — Forrester (2026)](https://www.forrester.com/blogs/the-next-evolution-of-ai-will-rely-on-context-layers/) — proposed definition of context layer as evolution of semantic layers and knowledge graphs; planned Forrester Wave evaluation
 - [A Guide to generative BI Topics with AWS QuickSight — Superluminar](https://superluminar.io/2025/10/10/a-guide-to-generative-bi-topics-with-aws-quicksight/)
 - [Snowflake's Semantic Layer: The Missing Link in Modernization — Hakkoda](https://hakkoda.io/resources/snowflake-semantic-layer/)
 - [Open Semantic Interchange (OSI) Further Expands Partner Ecosystem — Snowflake](https://www.snowflake.com/en/blog/osi-initiative-expands-partners/)

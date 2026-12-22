@@ -93,6 +93,44 @@ Wiki recommendation: choose approval policy explicitly according to risk and app
 
 These practices synthesize the workshop's examples and closing discussion; no numerical performance gain, savings estimate, or guaranteed success rate is claimed ([video](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz), especially 20:33–22:07, 29:28–31:05, 44:08–45:46, 53:05–58:13, and 1:21:00–1:23:19).
 
+## Cloudflare: Internal AI Engineering Stack at Scale
+
+Cloudflare's eleven-month iMARS (Internal MCP Agent/Server Rollout Squad) effort provides a detailed enterprise case study of building a software factory on top of shipping products. By April 2026, 93% of R&D and 60% of the company (3,683 users, 295 teams) used AI coding tools daily, with the 4-week rolling average of merge requests nearly doubling from Q4 baseline.
+
+### Three-Layer Architecture
+
+**Platform layer** — authentication, routing, and inference:
+- **Cloudflare Access** for zero-trust auth; every LLM request routes through **AI Gateway** for provider key management, cost tracking, and Zero Data Retention controls
+- A single proxy Worker (Hono app) serves a discovery endpoint (`opencode auth login https://opencode.internal.domain`) that configures providers, models, MCP servers, agents, commands, and permissions from one URL — no API keys on user laptops
+- **Anonymous user tracking**: the Worker maps email to UUID via D1; AI Gateway sees only the UUID, never the email, giving per-user cost analytics without exposing identity to model providers
+- **Code Mode** at the portal layer collapses 182+ tool definitions from 13 MCP servers into two portal-level tools (`portal_codemode_search` / `portal_codemode_execute`), eliminating per-request schema token overhead that previously consumed ~15,000 tokens per GitLab MCP invocation
+
+**Knowledge layer** — agents understand the system, not just the code:
+- **Backstage** service catalog: 2,055 services, 228 APIs with schema definitions, 1,302 databases, 375 teams — all queryable by agents via a Backstage MCP server (13 tools) through the portal
+- **AGENTS.md at scale**: a generator pipeline pulls entity metadata from Backstage, analyses repository structure to detect stack and conventions, maps to Engineering Codex standards, and opens a merge request per repo. ~3,900 repositories processed; kept current by the AI Code Reviewer flagging when repo changes suggest the AGENTS.md needs updating
+
+**Enforcement layer** — quality at every merge request:
+- **AI Code Reviewer**: every MR at Cloudflare gets an AI review via a GitLab CI component. A multi-agent coordinator classifies the MR by risk tier (trivial / lite / full) and delegates to specialist agents (code quality, security, Codex compliance, documentation, performance, release impact). Results posted as structured MR comments with severity levels. Workers AI handles ~15% of reviewer traffic (documentation review via Kimi K2.5); Opus 4.6 and GPT 5.4 handle security and architecture reviews
+- **Engineering Codex**: engineering standards as agent skills with progressive disclosure and hierarchical markdown files. Used both locally (engineers query by asking "how should I handle errors in my Rust service?") and by the reviewer (citing specific Codex rule IDs in MR feedback, turning AI suggestions into references to organisational standards)
+
+### Key Metrics (last 30 days at time of publication)
+
+| Layer | Metric | Value |
+|---|---|---|
+| Adoption | Active users | 3,683 (93% R&D) |
+| AI Gateway | Requests | 20.18M |
+| AI Gateway | Tokens | 241.37B |
+| Workers AI | Input tokens | 51.47B |
+| Code Reviewer | Gateway requests | 5.47M |
+| Code Reviewer | Tokens processed | 24.77B |
+
+**Cost insight:** A security agent processing 7B tokens/day on Kimi K2.5 via Workers AI costs 77% less than on a mid-tier proprietary model (~$2.4M/year equivalent avoided).
+
+**Lessons for factory builders:**
+- Centralise LLM routing through a single proxy Worker from day one — it gives you a control plane (per-user attribution, model catalog, permissions) that direct connections cannot add later
+- Structure catalog data before wiring agents to it — agents working without a service catalog are "working blind" on the code they can see, not the system around it
+- Keep AGENTS.md short, high-signal, and auto-updated from the same CI that reviews code
+
 ## See Also
 
 - [Warp Factories](warp-factories.md): documented factory stages, boundaries, and measured improvement.
@@ -123,3 +161,4 @@ These practices synthesize the workshop's examples and closing discussion; no nu
 - [Building your own software factory: Eric Zakariasson, Cursor](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz): user-provided canonical video, ingested from the full timestamped transcript including Q&A.
 - [Official AI Engineer talk page](https://ai.engineer/talks/rnDm57Py54A-building-your-own-software-factory): publisher-hosted article, chapter guide, and corrected-transcript resource.
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook): reference for the explicitly contrasted PR-approval model.
+- [The AI engineering stack we built internally — Cloudflare (Apr 2026)](https://blog.cloudflare.com/internal-ai-engineering-stack/): eleven-month iMARS effort; proxy Worker, MCP Portal, Backstage knowledge layer, AGENTS.md at scale, AI Code Reviewer, Engineering Codex as agent skills.

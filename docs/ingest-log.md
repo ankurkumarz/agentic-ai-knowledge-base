@@ -2460,3 +2460,44 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 |---|---|
 | `docs/SecurityFrameworks/agent-sandboxing.md` | Added kosa8 block under Cloud-Hosted Sandboxes, Comparison Summary row and References; bumped timestamp |
 | `docs/log.md` | Added 2026-11-29 update entry |
+
+## [2026-12-21] ingest | Batch: Agent engineering, coding & orchestration + Agent memory cluster | sections touched: AgentHarness, ReferenceArchitecture, SoftwareAIFactory, Architecture, MaturityModels, AgentMemory, AgenticTechStack, RAG, AllThingsAWS
+
+**Sources (agent engineering cluster):**
+- https://generativeprogrammer.com/p/12-agentic-harness-patterns-from
+- https://lethain.com/adopting-verification-pattern/
+- https://boristane.com/blog/self-improving-software-is-inevitable/
+- https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories
+- https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
+- https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
+- https://softwareengineeringdaily.com/podcasts/the-rise-of-the-software-factories/
+- https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/
+- https://blog.cloudflare.com/internal-ai-engineering-stack/
+- https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them/
+- https://www.bassimeledath.com/blog/levels-of-agentic-engineering
+
+**Sources (memory/knowledge cluster):**
+- https://hindsight.ai/oss/
+- https://timbr.ai/timbr-core/ontology-based-semantic-layer/
+- https://www.puppygraph.com/how-it-works
+- https://datahub.com/
+- https://www.forrester.com/blogs/the-next-evolution-of-ai-will-rely-on-context-layers/
+- https://www.progress.com/agentic-rag/features/rag-as-a-service
+
+**URLs not fetched (404 or inaccessible):** https://www.wix.engineering/post/we-ran-250-ai-agent-evals-to-find-out-if-skills-beat-docs-the-answer-is-more-complicated-than-it-ex
+
+**Files modified:**
+| File | Change |
+|---|---|
+| `docs/AgentHarness/harness-engineering.md` | Added 12-pattern section (memory/context, workflow/orchestration, tools/permissions, automation) + Verification Pattern section |
+| `docs/ReferenceArchitecture/self-learning-agents.md` | Added Software as Its Own Backpropagation Loop section; updated See Also and References |
+| `docs/SoftwareAIFactory/warp-factories.md` | Added Open Factory Spec section; added reference |
+| `docs/SoftwareAIFactory/ai-native-sdlc.md` | Added Anthropic FDE Methodology section (five phases, 13 steps, golden dataset, hillclimbing, shadow mode) |
+| `docs/SoftwareAIFactory/README.md` | Added FDE row to Playbooks table; added Industry Perspectives section (dim/dark/light factories, Uber, Port); updated References |
+| `docs/SoftwareAIFactory/building-your-own-software-factory.md` | Added Cloudflare internal AI stack case study; updated References |
+| `docs/Architecture/multi-agent-system.md` | Added Deep Insight section (8-agent hierarchy, 5 production challenges); updated References |
+| `docs/AllThingsAWS/README.md` | Added Deep Insight hub row |
+| `docs/MaturityModels/agentic-engineering-levels.md` | Added Level 7 in Depth section (Ralph loop, Dispatch, local vs. cloud, multi-model dispatch) |
+| `docs/AgentMemory/solutions.md` | Expanded Hindsight entry with five memory types, four-strategy retrieval, observation consolidation, Pages, decision models, benchmark table |
+| `docs/AgenticTechStack/semantic-data-layer-radar.md` | Added Timbr, PuppyGraph, DataHub to Semantic Knowledge Stack and Radar Summary Table; added Forrester Context Layer section |
+| `docs/RAG/Readme.md` | Added Progress Agentic RAG to RAG Engines list |

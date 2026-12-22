@@ -69,6 +69,7 @@ The α weight is tunable per query type: structural/relational queries push α �
 
 - [Contextual AI RAG Agents](https://contextual.ai): enterprise solution for building and deploying specialized RAG agents with Reranker
 - [Gigaspaces eRAG](https://www.gigaspaces.com/technology/erag-solution)
+- [Progress Agentic RAG](https://www.progress.com/agentic-rag/features/rag-as-a-service): RAG-as-a-Service platform; automatically indexes files and documents from any source; custom LLM selection, chunking, embedding, and retrieval strategy; ingest and retrieval agents; SOC2 Type2 / ISO 27001 certified; claims 95% faster AI-readiness vs. building in-house; API-first with no-code dashboard and embeddable widgets; OEM/white-label support
 
 ## Retrieval Approaches
 

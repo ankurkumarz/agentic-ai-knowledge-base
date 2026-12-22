@@ -142,6 +142,44 @@ Harnesses are an attempt to externalize and make explicit what human developer e
 | Harness coherence drift | Guides and sensors contradict each other as the harness grows | Treat harness as a system; periodically audit for conflicts; use agents to help maintain it |
 | Legacy codebase harnessability | Harness most needed where hardest to build | Prioritize highest-risk areas; introduce harnessability improvements incrementally |
 
+## 12 Agentic Harness Patterns (Claude Code Architecture)
+
+Analysis of the Claude Code source (Bilgin Ibryam, 2026) identified 12 reusable harness design patterns grouped into four categories. These patterns emerged from a production agent used by hundreds of thousands of developers and represent concrete implementations of the feedforward/feedback framework above.
+
+### Memory and Context Patterns
+
+| Pattern | Problem Solved | Trade-off |
+|---|---|---|
+| **Persistent Instruction File** | Each session starts blank; agent repeats the same mistakes | Single project-level config file (AGENTS.md / CLAUDE.md) loaded at session start. Maintenance burden: stale rules are worse than none |
+| **Hierarchical Instruction Scoping** | One file becomes a giant blob or stays too generic for specific directories | Loads instructions dynamically from org/user/project/parent/child directory scopes with import syntax. Risk: conflicting rules across scopes produce surprising behavior |
+| **Tiered Memory Architecture** | Loading all memory into context wastes tokens and buries useful information | Three layers: compact always-in-context index (≤200 lines), on-demand topic files, and disk-only full transcripts. Complexity: deciding what goes where and keeping index in sync |
+| **Background Memory Consolidation** (autoDream) | Memory degrades over time — duplicates accumulate, outdated facts contradict new ones | Background process deduplicates, prunes contradictions, and reorganizes during idle time. Risk: aggressive pruning may delete still-needed content |
+| **Multi-Stage Context Compaction** | Long sessions hit context window limits | Four progressive stages: HISTORY_SNIP → Microcompact → CONTEXT_COLLAPSE → Autocompact. Each stage is lossier; hallucination risk rises when earlier context was compacted |
+
+### Workflow and Orchestration Patterns
+
+| Pattern | Problem Solved | Trade-off |
+|---|---|---|
+| **Phased Exploration / Plan / Act** | Agent jumps straight to editing files based on incomplete understanding | Three-phase workflow with increasing write permissions: explore (read-only) → plan (discuss) → act (full tools). Speed cost: enforcing exploration adds turns before output |
+| **Context-Isolated Subagents** | Long session context polluted with irrelevant material from earlier phases | Separate agents with own context windows, system prompts, and restricted tool access per phase. Coordination overhead: nuance from earlier phases can get lost in handoffs |
+| **Parallel Worktree Agents** | Large tasks that could be independent still run sequentially | Parallel subagents each working in an isolated git worktree; parent's cached context reused by each fork at near-zero token cost. Merge complexity when parallel branches touch overlapping files |
+
+### Tools and Permissions Patterns
+
+| Pattern | Problem Solved | Trade-off |
+|---|---|---|
+| **Progressive Tool Disclosure** | Agent with 60+ tools spends more time deciding which to use than using them | Small default set (<20 tools); additional tools activate on demand. Expansion logic adds complexity; activating too late wastes turns |
+| **Layered Permission Gating** | Arbitrary shell commands are dangerous; blanket approval-asking causes fatigue | Deterministic pre-parsing and per-tool allow/ask/deny rules with pattern matching; auto-classifier approves low-risk commands automatically. Classifier cannot anticipate every safe or unsafe command |
+| **Purpose-Built File Tools** | General shell (`cat`, `sed`, `grep`) is harder to review and permission than typed tools | Dedicated FileReadTool, FileEditTool, GrepTool, GlobTool with typed inputs and constrained scope per tool. General shell remains a fallback for edge cases |
+
+### Automation Pattern
+
+| Pattern | Problem Solved | Trade-off |
+|---|---|---|
+| **Lifecycle Hooks** | Critical invariant behaviors (run formatter, validate commands) are skipped when left to model memory | 25+ hook points (PreToolUse, PostToolUse, SessionStart, CwdChanged, etc.) run outside the prompt entirely. Debugging difficulty: hook failures are harder to diagnose than prompt-level instructions |
+
+These patterns are independent of model generation and tool generation — memory tiering, context compaction, permission gating, and lifecycle hooks will remain relevant architectural decisions as underlying models and APIs evolve.
+
 ## Loop Invariants
 
 These should be enforced in harness code, not in prompts:
@@ -228,6 +266,28 @@ Two 2026 surveys (Meng et al., arXiv:2605.29682; Picrew et al., OpenReview TMLR)
 
 See [LLM Harness Survey](./llm-harness-survey.md) for the full survey context and harness completeness matrix.
 
+## The Verification Pattern
+
+The verification pattern (popularized by Imprint Engineering, 2026) is a feedback mechanism that makes the harness's self-checking steps explicit and auditable. It is distinct from tests and linters — it documents *that* verification happened and *where* it failed.
+
+**Core mechanism:** Each pull request must include a `verifications/{pr_num}.md` file describing every step the harness took to verify the change and explicitly noting what it could not verify. The harness cannot move a PR from draft to ready without this file.
+
+**Why it works:**
+- Forces the harness to self-drive verification rather than leaving it implicit
+- Generates a renewable source of data about where verification breaks down — that list becomes the roadmap for harness improvement
+- Enables a daily maintenance loop: review all verification files for gaps, auto-generate issues for unverified areas, tighten AI code review guidance based on accepted/rejected feedback
+
+**Five-step verification loop (Imprint Engineering):**
+1. Implement a change (agent-driven or human-initiated)
+2. Create a PR — blocked from ready until `verifications/{pr}.md` exists
+3. AI code review tool automatically reviews the PR
+4. Agent incorporates or explicitly dismisses feedback (using `/dismiss {reason}` syntax)
+5. Daily maintenance: update feature maps from verification gaps, generate follow-up issues
+
+**Explore vs. exploit tradeoff:** Centralizing the verification corpus raises the floor (everyone gets better PR review and consistent guidance) but can over-optimize for a team's current preferences. Treat misaligned guidance as "context poison" — eliminate duplicate guidance on any topic, then continue allowing some exploration for emerging best practices.
+
+**Relationship to feedback sensors:** The verification file is a feedback sensor optimized for LLM consumption. When the harness cannot complete a step, the resulting gap entry is a structured prompt injection that feeds directly into the next harness improvement cycle.
+
 ## Open Questions
 
 - How do we evaluate harness coverage and quality? (Analogous to code coverage and mutation testing for tests)
@@ -266,6 +326,8 @@ See [LLM Harness Survey](./llm-harness-survey.md) for the full survey context an
 - [Agent Harness Engineering: A Survey — picrew et al., OpenReview / TMLR submission (2026)](https://openreview.net/forum?id=3hXEPbG0dh) — ETCLOVG seven-layer taxonomy; nine empirically-grounded technical challenges; completeness matrix for 23+ systems
 - [Meta-Harness: End-to-End Optimization of Model Harnesses — Lee, Nair, Zhang, Lee, Khattab, Finn; arXiv:2603.28052 (March 2026)](https://arxiv.org/abs/2603.28052) — automated harness search via agentic proposer with filesystem access to execution traces; empirical evidence that harness optimization is model-independent
 - [Harness Engineering for Coding Agent Users — Birgitta Böckeler, martinfowler.com (April 2, 2026)](https://martinfowler.com/articles/harness-engineering.html) — feedforward/feedback framework, regulation categories, harnessability, and cybernetics framing
+- [12 Agentic Harness Patterns from Claude Code — Bilgin Ibryam, Generative Programmer (2026)](https://generativeprogrammer.com/p/12-agentic-harness-patterns-from) — 12 patterns in four categories derived from Claude Code source analysis; memory/context, workflow/orchestration, tools/permissions, automation
+- [Adopting the Verification Pattern — Lethain (2026)](https://lethain.com/adopting-verification-pattern/) — PR-level verification files, five-step verification loop, explore-vs-exploit tradeoff, feedback tool complement
 - [The Anatomy of an Agent Harness — Vivek Trivedy, LangChain (March 10, 2026)](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness) — foundational definition of Agent = Model + Harness
 - [Harness Engineering: Leveraging Codex in an Agent-First World — Ryan Lopopolo, OpenAI (February 11, 2026)](https://openai.com/index/harness-engineering) — real-world harness engineering at scale
 - [Code as Agent Harness: Toward Executable, Verifiable, and Stateful Agent Systems — Ning et al., arXiv:2605.18747 (May 2026)](https://arxiv.org/abs/2605.18747) — research survey formalizing harness mechanisms (planning, memory, tool use, iterative debugging, feedback-driven control) and multi-agent scaling via shared code artifacts

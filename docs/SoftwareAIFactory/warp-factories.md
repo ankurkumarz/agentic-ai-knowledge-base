@@ -74,6 +74,28 @@ The following questions are wiki synthesis based on the documented boundaries, n
 
 The infrastructure guide notes that self-hosting removes Warp-hosted compute charges and customer inference is billed by its provider, but platform charges still apply. No current price quote or total-cost estimate is asserted here ([metering boundaries](https://docs.warp.dev/factories/infrastructure-and-security/)).
 
+## Open Factory Spec
+
+Warp published the **Open Factory Spec (OFS)** in 2026 under MIT license — a declarative specification for defining software factories as code, independent of any specific implementation or vendor.
+
+**Core principle:** A software factory's definition (what it does, how it operates) is separated from the infrastructure that runs it (Warp or any other runtime). This mirrors infrastructure-as-code: just as IaC changed how teams provision infrastructure, factories-as-code changes how teams define the systems that build software.
+
+The spec centres on a `factory.yaml` entry point with supporting files covering:
+
+| Component | What it defines |
+|---|---|
+| **Agents** | Responsibilities, instructions, skills, model configurations |
+| **Workflows** | How work moves between agents, humans, and systems |
+| **Automations** | How work is initiated via events, schedules, integrations |
+| **Governance** | Permissions, execution environments, approval gates |
+| **Evaluation** | How factory performance is measured, benchmarked, improved |
+
+**Why version-control the factory itself:** When a factory's performance improves or regresses, teams need to understand what changed. A version-controlled factory + measured performance enables teams to evaluate which architectural decisions lead to better software, greater throughput, and lower costs — the same practices already applied to the software the factory produces.
+
+**Ecosystem intent:** The OFS is designed to enable sharing of factory architectures and components across teams. Engineering teams should be able to invest in building factories without locking into a single infrastructure provider; the knowledge and quality standards encoded in a factory should evolve independently of the infrastructure running it.
+
+Warp Factories is one implementation of the spec. The spec is published at [github.com/warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec).
+
 ## See Also
 
 - [Software AI Factory](README.md)
@@ -96,3 +118,4 @@ The infrastructure guide notes that self-hosting removes Warp-hosted compute cha
 - [How Warp Factories work](https://docs.warp.dev/factories/how-factories-work/): stages, editable checkpoints, advisory review, completion, and reviewed improvement.
 - [About factory infrastructure and security](https://docs.warp.dev/factories/infrastructure-and-security/): execution/inference/data boundaries, credentials, roles, and metering.
 - [Measure and improve a factory](https://docs.warp.dev/factories/measure-and-improve/): dashboard metric definitions and scorer/benchmark/improvement workflow.
+- [Introducing the Open Factory Spec](https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories): rationale for factories-as-code and the MIT-licensed OFS specification.

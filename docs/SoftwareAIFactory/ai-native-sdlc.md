@@ -122,6 +122,49 @@ Each play pairs a leading indicator (speed of the artifact move) with a lagging 
 | Detection of drift and silent regression | Monitoring often relies on human eyes or lagging dashboards | Deterministic script + Western Electric rules on a stable metric; response tiers in version-controlled `bands.yaml` |
 | Security scan freshness | Point-in-time scans go stale as code and models both change | Recurring scheduled scans; each finding validated with confidence rating; fixes through the normal PR gate |
 
+## Anthropic FDE Methodology: Idea to Production {#anthropic-fde-methodology-idea-to-production}
+
+Anthropic's forward deployed engineering (FDE) team publishes a five-phase, 13-step methodology for taking a single agent from idea to live production. This operationalises the AI-native SDLC at the enterprise level, adding pre-build prioritisation gates and a sustain phase that the artifact-chain playbook does not cover in detail.
+
+**Core insight:** The build itself is rarely the long pole. Environment setup, system access, expert availability, scope definition, and sign-off are. Teams shorten this by checking technical readiness before kickoff and naming SMEs with time actually allocated.
+
+| Phase | Steps | Key output |
+|---|---|---|
+| **1. Prioritise** | Is this agent-shaped? Is it ready to build? | Use-case placed in one of four buckets; dedicated team assigned only on double pass |
+| **2. Discover and design** | Discover the workflow; design agent architecture, agent platform, acceptance criteria | Agent Requirement Document (ARD); acceptance criteria agreed in writing with approvers before build |
+| **3. Build, evaluate, prove** | Prototype; create golden dataset evals; hillclimb; set up prod; shadow mode | Versioned agent releases; eval suite; production smoke test; shadow-mode data |
+| **4. Go live** | Go/no-go decision; finalize sign-off | Decision record with evidence; approval from business sponsor and governance stakeholders |
+| **5. Sustain** | Rollout; reduce human review as agent earns trust; named owner | Running agent with owner, runbooks, eval suite, and release process |
+
+### Is It Agent-Shaped? Checklist
+
+Before scoping an agent, Anthropic's FDE team asks whether a simpler solution (Claude product already covering the task, ML model, OR solver, plain code, or single API call) would be better. Only if none of those fit does the team proceed:
+
+**Technical shape:** Orchestration across multiple steps and systems? Judgment between cases? Steerability (can someone write an SOP in days)? Verifiable output? Definable trigger, inputs, and "done" state?
+
+**Commercial shape:** Measurable business value? Volume and frequency above automation ROI bar? Error tolerance and compensating controls in place? Durable for at least a year?
+
+### Golden Dataset and Hillclimbing
+
+The closer the eval data is to production, the better. Preferred starting point: a snapshot of every production system the agent reads for all cases in a period — not hand-picked historical cases. This front-loads production environment setup and avoids reworking the agent once it meets live data.
+
+Hillclimbing is the iterative process of refining agent instructions against a frozen eval set until acceptance criteria are met:
+1. Run the full set (several trials per case)
+2. Have SMEs read traces (tool calls, reasoning, intermediate results)
+3. Use Claude Code to cluster failures by root cause — fix most common mode first
+4. Patch the primitives (system prompt, tools, skills); rerun to confirm improvement and no regressions
+5. Repeat until the agent meets acceptance criteria on the golden dataset
+
+**Saturation warning:** Cap hillclimbing budget and stop rule before starting, as each round runs every case plus graders. Keep a held-out set that is never used for hillclimbing to catch over-tuning.
+
+### Shadow Mode
+
+With the production stack in place, run the agent on live cases alongside the current process without acting on its outputs. SMEs grade the agent and the current process on the same rubric. Errors found go back into the golden dataset for another hillclimbing round. Shadow mode also measures cost, latency, and surfaces integration issues that never appear in test environments.
+
+### A Repeatable Process is as Valuable as the Agent
+
+Each build produces reusable infrastructure: MCP servers, agent runtime, eval suite, acceptance criteria framework, runbooks, and a team that has been through the loop once. These assets carry over to subsequent builds, compressing delivery time for each new use case.
+
 ## See Also
 
 - [OpenAI's Agentic Software Factory](openai-software-factory.md): separate PR, rollout, and incident-action approval boundaries.
@@ -149,6 +192,7 @@ Each play pairs a leading indicator (speed of the artifact move) with a lagging 
 - [Inside OpenAI's agentic software factory](https://newsletter.pragmaticengineer.com/p/openai-software-factory): related internal-practice case study; does not replace Anthropic's human code-owner requirement.
 - [Building your own software factory](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz): related Cursor workshop; its delegated low-risk approval example is not the human code-owner gate described in this Anthropic playbook.
 - [The AI-native SDLC playbook — Anthropic](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — canonical source; Louis Claxton, Aug 21, 2026
+- [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) — Anthropic FDE team five-phase methodology; Abby Sticha et al.
 - [Claude Code settings reference](https://code.claude.com/docs/en/settings) — managed settings, permissions, sandbox keys referenced by the playbook
 - [Claude Code hooks guide](https://code.claude.com/docs/en/hooks-guide) — the approval-gate mechanism
 - [Claude Code skills docs](https://code.claude.com/docs/en/skills) — skill authoring and distribution

@@ -384,24 +384,54 @@ The official Redis project for agent memory. Provides two distinct memory tiers:
 
 #### Hindsight (Vectorize)
 **Type**: Open-source memory library (MIT) + managed cloud platform
-**Memory types served**: Semantic (world facts), Episodic (experiences), Conceptual (mental models)
+**Memory types served**: Semantic (world facts), Episodic (experiences), Conceptual (mental models / observations / pages)
 **GitHub**: [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) — ~14.4K stars
-**Docs**: [vectorize.io](https://vectorize.io)
+**Docs**: [hindsight.ai](https://hindsight.ai)
 
-Hindsight takes a biomimetic approach to agent memory, organizing knowledge into three structures modeled on human cognition: a *World* layer (persistent factual beliefs about users and entities), an *Experiences* store (episodic event records), and *Mental Models* (conceptual frameworks that shape inference). An LLM wrapper enables two-line integration — drop it in front of any existing agent without restructuring the codebase. Reports SOTA performance on LongMemEval. Adopted by Fortune 500 enterprises and AI startups via Hindsight Cloud (managed) or self-hosted deployment.
+Hindsight takes a biomimetic approach to agent memory, organizing knowledge into five typed structures: *World facts* (objective claims about entities), *Experience facts* (things the bank itself did), *Observations* (beliefs consolidated from many facts, with evidence and history), *Mental models* (user-curated summaries for frequently asked questions), and *Pages* (living documents the bank writes about itself in a folder tree). Facts are not a list — each is linked to the entities it mentions, enabling graph-traversal queries: "where does Alice work?" is answerable from two facts that were never stored together.
 
-**Why Trial**: 14.4K stars and credible enterprise adoption make it one of the better-validated open-source memory libraries outside of Mem0 and Graphiti. The three-layer biomimetic model covers semantic, episodic, and a distinct conceptual tier not found in most competitors. MIT license with a managed cloud option gives flexibility.
+**Three-method API**: `retain()` (extract and store), `recall()` (four-strategy parallel retrieval), `reflect()` (agentic reasoning loop over the bank, checks sources in priority order: mental models → observations → raw facts).
 
-**Best for**: Agents that need human-like recall across all three knowledge types. Particularly effective when conceptual reasoning (mental model updates) is as important as raw fact retrieval.
+**Multi-strategy retrieval (four parallel arms):**
+- Semantic (meaning-based, so "Alice's job" finds "Alice works as a software engineer")
+- Keyword/BM25 (names and technical terms that embeddings blur)
+- Graph (entity links; facts reachable in two hops even when sharing no words with the query)
+- Temporal (time expressions parsed into a window, filled by relevance across the range)
 
-**Limitations**: Vectorize.io is the primary backer — community breadth is smaller than Mem0 or Graphiti. The managed cloud creates vendor dependency for teams not self-hosting.
+Results are fused by rank (not score) so no single arm's scale dominates, then re-ranked by a cross-encoder, then cut to a token budget rather than a fixed top-k.
+
+**Observation consolidation** runs as a background worker: deduplicates overlapping facts, grounds each observation in source evidence with exact quotes, refines without overwriting (history preserved), and tracks freshness so stale observations are re-checked before `reflect()` trusts them.
+
+**Pages** are living markdown documents the bank writes about itself — synthesised from consolidated observations, browsable in a folder tree, mountable on disk via `hindsight fs mount` as ordinary markdown files. Never self-citing (no feedback loops between pages).
+
+**Decision models**: optional lightweight models handle small judgment calls inside recall, consolidation, and page refresh (sub-second), keeping the LLM reserved for writing tasks — same work, fewer LLM calls.
+
+**Benchmark performance (published):**
+
+| Benchmark | Hindsight | Next best |
+|---|---|---|
+| LongMemEval-S | 94.6% | 74.0% |
+| LoComo | 92.0% | 80.3% |
+| PersonaMem | 86.6% | 84.4% |
+| LifeBench | 71.5% | 61.0% |
+| BEAM (10M tokens) | 64.1% | 40.6% |
+
+**Integrations**: 20+ coding agent harnesses (Claude Code, Codex CLI, Cursor CLI, opencode, Copilot CLI) via one install wiring a per-repo memory bank. Personal agents: Hermes and OpenClaw install Hindsight as their memory provider.
+
+**Deployment options**: Hindsight Cloud (fully managed), Embedded (zero setup, runs locally), Bring-your-own PostgreSQL with pgvector.
+
+**Why Trial**: Highest published benchmark scores across all major memory benchmarks. The five-type memory model (including observations and pages) is more expressive than most competitors. 14.4K stars and credible enterprise adoption. MIT license with a managed cloud option. Benchmark numbers are self-reported; independent production case studies at scale remain limited.
+
+**Best for**: Agents that need to reason about facts linked across entities, track evolving beliefs (observations with history), and answer questions about their own accumulated knowledge (pages). Strong fit for coding agents (per-repo memory bank), personal assistants, and any use case where multi-hop graph retrieval outperforms pure semantic similarity.
+
+**Limitations**: Background consolidation adds latency; aggressive consolidation may merge facts that should stay distinct. The managed cloud creates vendor dependency for teams not self-hosting.
 
 | Dimension | Signal |
 |---|---|
-| Research | Biomimetic memory (World / Experiences / Mental Models) |
+| Research | Five-type typed memory; multi-strategy retrieval; observation consolidation with history |
 | GitHub stars | ~14.4K |
 | Open source | Yes (MIT) |
-| Production readiness | GA — managed cloud + self-hosted |
+| Production readiness | GA — managed cloud + self-hosted (PostgreSQL/pgvector) |
 | Backing | Vectorize.io |
 
 ---

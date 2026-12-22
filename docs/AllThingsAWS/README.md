@@ -36,6 +36,7 @@ Amazon Web Services offers a broad portfolio of agentic AI services spanning age
 | AgentCore Optimization | Continuous improvement loop for agents — AI-generated recommendations for system prompts and tool descriptions from real traces, immutable configuration bundles, and A/B testing via Gateway with statistical significance reporting | [AgentPlatforms/aws-agentcore.md](../AgentPlatforms/aws-agentcore.md) |
 | AgentCore Policy | Deterministic guardrail layer using natural language rules or Dogwood/Cedar policy language; intercepts every tool call before execution via AgentCore Gateway to enforce fine-grained agent access controls | [AgentPlatforms/aws-agentcore.md](../AgentPlatforms/aws-agentcore.md) |
 | AWS Agent Registry | Fully managed governed catalog for discovering and managing MCP servers, agents, tools, skills, and custom resources; hybrid semantic + keyword search; native MCP endpoint; cross-account sharing via AWS RAM; EventBridge notifications | [AgentPlatforms/aws-agentcore.md](../AgentPlatforms/aws-agentcore.md) |
+| Deep Insight (open source) | Production multi-agent data-analysis system: 8 agents (Coordinator/Planner/Supervisor/Coder/Validator/Reporter/Tracker), Strands Agents Graph+Agents-as-Tools patterns, per-agent model selection (Haiku/Opus/Sonnet), AgentCore runtime, Fargate ephemeral sandboxes, selective prompt caching; LG Electronics 288× productivity improvement | [Architecture/multi-agent-system.md](../Architecture/multi-agent-system.md) |
 
 ## See Also
 
