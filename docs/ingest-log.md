@@ -2501,3 +2501,11 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `docs/AgentMemory/solutions.md` | Expanded Hindsight entry with five memory types, four-strategy retrieval, observation consolidation, Pages, decision models, benchmark table |
 | `docs/AgenticTechStack/semantic-data-layer-radar.md` | Added Timbr, PuppyGraph, DataHub to Semantic Knowledge Stack and Radar Summary Table; added Forrester Context Layer section |
 | `docs/RAG/Readme.md` | Added Progress Agentic RAG to RAG Engines list |
+
+## [2026-12-23] update | Agentic AI Design Patterns infographic (user-provided) | sections touched: DesignPatterns
+
+| File | Change |
+|---|---|
+| `docs/assets/images/design-patterns-adp-overview.png` | New image asset (user-provided infographic of the 12 ADPs) |
+| `docs/DesignPatterns/system-theoretic-patterns.md` | Added overview infographic under the 12-pattern section |
+| `docs/log.md`, `docs/whats-new.md` | Logged update |
