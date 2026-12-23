@@ -5,6 +5,10 @@
 
 ---
 
+## 2026-12-23
+
+- **[Design Patterns](DesignPatterns/system-theoretic-patterns.md)** — Added an overview infographic of the 12 agentic design patterns, their four categories, and GoF mappings.
+
 ## 2026-12-21
 
 - **[Agent Harness](AgentHarness/harness-engineering.md)** — Added 12 harness patterns from Claude Code across four categories (memory/context, workflow/orchestration, tools/permissions, automation). Source: [Generative Programmer](https://generativeprogrammer.com/p/12-agentic-harness-patterns-from)

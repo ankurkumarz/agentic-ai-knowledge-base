@@ -62,6 +62,9 @@ The patterns are anchored to five problem classes identified from the literature
 
 Patterns are grouped into four categories that mirror the subsystem architecture.
 
+![Agentic AI Design Patterns: 12 ADPs in four categories, with GoF mappings](../assets/images/design-patterns-adp-overview.png)
+(Infographic summary of the 12 patterns, their four categories, and GoF mappings; a derived visual summary, not a figure from the paper.)
+
 ### Foundational Patterns — Building Understanding and State
 
 | Pattern | Subsystem | Intent | Core Problem Addressed |

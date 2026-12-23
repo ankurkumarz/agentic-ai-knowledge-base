@@ -2,6 +2,12 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-23
+
+* **Update**: [Agentic AI Design Patterns infographic] → DesignPatterns — user-provided image
+  * Created: `docs/assets/images/design-patterns-adp-overview.png`
+  * Extended: `docs/DesignPatterns/system-theoretic-patterns.md` (Added overview infographic of the 12 patterns, categories, and GoF mappings)
+
 ## 2026-12-21
 
 * **Ingest**: [12 Agentic Harness Patterns from Claude Code — Generative Programmer] → AgentHarness — https://generativeprogrammer.com/p/12-agentic-harness-patterns-from
