@@ -117,6 +117,21 @@ The key characteristic of this category: **the platform manages the agents**. Go
 
 ---
 
+### SPIRITT
+
+| Attribute | Detail |
+|---|---|
+| **Category** | AI workforce platform; operating system for AI transformation |
+| **Hosting** | Managed SaaS, your own cloud (BYOC), your own servers, or fully air-gapped |
+| **Pricing** | Free to start (signup credits plus daily credits); credit plans Starter $32/mo, Pro $256/mo, Max $1,024/mo; Enterprise custom |
+| **Agents** | Autonomous agents that code, ship and run sales, ops, admin and engineering work end to end; every workspace runs on its own isolated cloud computer |
+| **Integration** | 1,500+ apps; works inside apps with no API through its cloud computer |
+| **Governance** | Read / Write / Destructive rules per integration (allow, ask, never) with single-use approvals; budgets per organization, team, project, agent and task with hard stops; full audit trail; SSO (SAML/OIDC) |
+| **Best fit** | From a founder's first agent to company-wide rollouts that need enterprise controls |
+| **Open source?** | No |
+
+---
+
 ## Comparison Table
 
 | Platform | Category | Pricing model | Autonomy level | Open source? | Best fit |
@@ -128,6 +143,7 @@ The key characteristic of this category: **the platform manages the agents**. Go
 | **Tycoon** | Managed AI team | Subscription (undisclosed) | Medium | No | Solo founders, general ops |
 | **Ceres** | AI marketing team | SaaS (undisclosed) | Medium — marketing only | No | Marketing-focused dark-factory |
 | **Agentforce Vibes 2.0** | Enterprise multi-model | Contact sales | Medium-high — CRM-native | No | Salesforce shops |
+| **SPIRITT** | AI workforce / AI OS | Free; credit plans $32 to $1,024/mo; Enterprise custom | High: runs work end to end, with approvals and budgets | No | Founders to company-wide rollouts needing enterprise controls |
 
 ---
 
@@ -178,3 +194,4 @@ The managed SaaS platforms in this category differ from [Paperclip](paperclip.md
 - [Tycoon](https://tycoon.ai/) — managed AI team for founders
 - [Ceres — Agent Ceres](https://agentceres.com/) — managed AI marketing team
 - [Agentforce Vibes 2.0 — Salesforce](https://www.salesforce.com/agentforce/) — enterprise multi-model agent platform
+- [SPIRITT](https://spiritt.ai/): operating system for AI transformation (autonomous AI workforce)
