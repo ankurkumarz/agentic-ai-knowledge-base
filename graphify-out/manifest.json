@@ -1,1910 +1,1652 @@
 {
   "hooks/graph_hook.py": {
-    "mtime": 1793135542.8882985,
-    "seen": 1793680607.4501,
-    "ast_hash": "5e13403628081b38066b424b7edbbd30",
-    "semantic_hash": "5e13403628081b38066b424b7edbbd30"
+    "mtime": 1798225478.0498455,
+    "ast_hash": "fbdce8bb2678a76e16a27cba20d2925f",
+    "semantic_hash": "fbdce8bb2678a76e16a27cba20d2925f"
   },
   "okf-preview-indexes.py": {
-    "mtime": 1785615152.9932754,
-    "seen": 1789331742.240761,
-    "ast_hash": "c8eb1d5faaaef360eff609458efd57fa",
-    "semantic_hash": "c8eb1d5faaaef360eff609458efd57fa"
+    "mtime": 1798225478.0509877,
+    "ast_hash": "a5cfacc9fe73d9233371173a6429692e",
+    "semantic_hash": "a5cfacc9fe73d9233371173a6429692e"
   },
   "scripts/generate-okf-indexes.py": {
-    "mtime": 1785615666.7320244,
-    "seen": 1789331742.240762,
-    "ast_hash": "f908133b1314a622a1a00c9c73252db8",
-    "semantic_hash": "f908133b1314a622a1a00c9c73252db8"
+    "mtime": 1798225478.0520828,
+    "ast_hash": "cbbc4b7507d32d89d7acc49da74ca652",
+    "semantic_hash": "cbbc4b7507d32d89d7acc49da74ca652"
   },
   "scripts/migrate-ingest-log.py": {
-    "mtime": 1785614885.7354052,
-    "seen": 1789331742.240763,
-    "ast_hash": "7a136178825c8355bd12c97efafc94a2",
-    "semantic_hash": "7a136178825c8355bd12c97efafc94a2"
+    "mtime": 1798225478.0526507,
+    "ast_hash": "ceaad0267cf5e56ea55ef29f25887135",
+    "semantic_hash": "ceaad0267cf5e56ea55ef29f25887135"
   },
   "scripts/okf-frontmatter.py": {
-    "mtime": 1785614496.852955,
-    "seen": 1789331742.240763,
-    "ast_hash": "f5df6e263a7eb3a13aaac6e00f02e75f",
-    "semantic_hash": "f5df6e263a7eb3a13aaac6e00f02e75f"
+    "mtime": 1798225478.0531843,
+    "ast_hash": "acb649d9382ecb4678feffce0b7a07b2",
+    "semantic_hash": "acb649d9382ecb4678feffce0b7a07b2"
   },
   "scripts/okf-verify.py": {
-    "mtime": 1785620754.3033316,
-    "seen": 1789331742.240763,
-    "ast_hash": "5ce405b26e4dfadbbfd0fa7943834896",
-    "semantic_hash": "5ce405b26e4dfadbbfd0fa7943834896"
+    "mtime": 1798225478.0531843,
+    "ast_hash": "671c42afbbf7eff028b478eec3d4aba3",
+    "semantic_hash": "671c42afbbf7eff028b478eec3d4aba3"
   },
   "tests/run_tests.py": {
-    "mtime": 1767845791.5893354,
-    "seen": 1789331742.240764,
-    "ast_hash": "e4f37f422f03fb667ad5ee7f73c11a89",
-    "semantic_hash": "e4f37f422f03fb667ad5ee7f73c11a89"
+    "mtime": 1798225478.054395,
+    "ast_hash": "33bdd55dade50919e799709181b53a4e",
+    "semantic_hash": "33bdd55dade50919e799709181b53a4e"
   },
   "tests/test_mkdocs_config.py": {
-    "mtime": 1766713732.1440902,
-    "seen": 1789331742.240764,
-    "ast_hash": "343a2053ec55a76b34e46e00de3ba346",
-    "semantic_hash": "343a2053ec55a76b34e46e00de3ba346"
+    "mtime": 1798225478.054395,
+    "ast_hash": "2d7484271845637cd13ea6f5850f6938",
+    "semantic_hash": "2d7484271845637cd13ea6f5850f6938"
   },
   "tests/test_section_completeness.py": {
-    "mtime": 1767845715.5084832,
-    "seen": 1789331742.240764,
-    "ast_hash": "0cfb57911fa45e7ee1b9c6d0c73db8ff",
-    "semantic_hash": "0cfb57911fa45e7ee1b9c6d0c73db8ff"
+    "mtime": 1798225478.0549262,
+    "ast_hash": "5b8226cad4cd77a09e3810141cd94f70",
+    "semantic_hash": "5b8226cad4cd77a09e3810141cd94f70"
   },
   "tests/test_vendor_consistency.py": {
-    "mtime": 1766714013.1275053,
-    "seen": 1789331742.2407649,
-    "ast_hash": "12d28cf9af34c69fd90b732ec1bbc2c1",
-    "semantic_hash": "12d28cf9af34c69fd90b732ec1bbc2c1"
+    "mtime": 1798225478.0554576,
+    "ast_hash": "1646334391601187e6496c30cee8a01d",
+    "semantic_hash": "1646334391601187e6496c30cee8a01d"
   },
   "utils/convert-to-doc.py": {
-    "mtime": 1767404717.420523,
-    "seen": 1789331742.2407649,
-    "ast_hash": "a1aaae9ad698ce749a146ad9c2c4a834",
-    "semantic_hash": "a1aaae9ad698ce749a146ad9c2c4a834"
+    "mtime": 1798225478.0560787,
+    "ast_hash": "1f289a7e7fb3adacb1c7cdf558ef8531",
+    "semantic_hash": "1f289a7e7fb3adacb1c7cdf558ef8531"
   },
   "utils/doc2md.sh": {
-    "mtime": 1769717844.4356897,
-    "seen": 1789331742.240766,
-    "ast_hash": "0d03cea27226fadfd2c860ac4f8dc75a",
-    "semantic_hash": "0d03cea27226fadfd2c860ac4f8dc75a"
+    "mtime": 1798225478.0560787,
+    "ast_hash": "927919b1e9d8ac1b193bad7a1ce1add7",
+    "semantic_hash": "927919b1e9d8ac1b193bad7a1ce1add7"
   },
   "AGENTS.md": {
-    "mtime": 1793135542.868402,
-    "seen": 1793680607.45011,
-    "ast_hash": "b089ea2a687b7fd87ce6c88a2f013914",
-    "semantic_hash": "b089ea2a687b7fd87ce6c88a2f013914"
+    "mtime": 1798225477.6236706,
+    "ast_hash": "ab83afcdb0d3a34b570947aeb5e1a110",
+    "semantic_hash": "ab83afcdb0d3a34b570947aeb5e1a110"
   },
   "CLAUDE.md": {
-    "mtime": 1793135542.868402,
-    "seen": 1793680607.45011,
-    "ast_hash": "b089ea2a687b7fd87ce6c88a2f013914",
-    "semantic_hash": "b089ea2a687b7fd87ce6c88a2f013914"
+    "mtime": 1798225477.6236706,
+    "ast_hash": "bc5441b46c60dc9086061eb9793d0283",
+    "semantic_hash": "bc5441b46c60dc9086061eb9793d0283"
   },
   "GEMINI.md": {
-    "mtime": 1793135542.868402,
-    "seen": 1793680607.450111,
-    "ast_hash": "b089ea2a687b7fd87ce6c88a2f013914",
-    "semantic_hash": "b089ea2a687b7fd87ce6c88a2f013914"
+    "mtime": 1798225477.624657,
+    "ast_hash": "bc5441b46c60dc9086061eb9793d0283",
+    "semantic_hash": "bc5441b46c60dc9086061eb9793d0283"
   },
   "README.md": {
-    "mtime": 1793135542.8692832,
-    "seen": 1793680607.450111,
-    "ast_hash": "ac9377d56308c6b6f8f1ab3479dd7b1e",
-    "semantic_hash": "ac9377d56308c6b6f8f1ab3479dd7b1e"
+    "mtime": 1798225477.6258347,
+    "ast_hash": "5b5fa8daaee2daac41e7ad1d86116738",
+    "semantic_hash": "5b5fa8daaee2daac41e7ad1d86116738"
   },
   "docs/AICodingAgents/ai-coding-agents.md": {
-    "mtime": 1793135542.8703718,
-    "seen": 1793680607.450111,
-    "ast_hash": "ffb5c311bcff93fcc665436941dd6cce",
-    "semantic_hash": "ffb5c311bcff93fcc665436941dd6cce"
+    "mtime": 1798225477.6271198,
+    "ast_hash": "f3bfac1ebe65063411bcbd51049b9bf6",
+    "semantic_hash": "f3bfac1ebe65063411bcbd51049b9bf6"
   },
   "docs/AICodingAgents/claude-code.md": {
-    "mtime": 1793373079.8208735,
-    "seen": 1793680607.450112,
-    "ast_hash": "a22bc2fdab8ddb19c7b69cabc2c1cb20",
-    "semantic_hash": "a22bc2fdab8ddb19c7b69cabc2c1cb20"
+    "mtime": 1798225477.628128,
+    "ast_hash": "8ed663caed2c6a1ef5d18878adbdc675",
+    "semantic_hash": "8ed663caed2c6a1ef5d18878adbdc675"
   },
   "docs/AIGovernance/governance-best-practices.md": {
-    "mtime": 1785614337.4270303,
-    "seen": 1793680607.450113,
-    "ast_hash": "1a84fbfa7f9f7c740a3a3d4874ec0637",
-    "semantic_hash": "1a84fbfa7f9f7c740a3a3d4874ec0637"
+    "mtime": 1798225477.6291945,
+    "ast_hash": "fc2d38bdb0a32cb9f2cd6276d21dc08a",
+    "semantic_hash": "fc2d38bdb0a32cb9f2cd6276d21dc08a"
   },
   "docs/AIGovernance/governance-solutions.md": {
-    "mtime": 1785614337.4274106,
-    "seen": 1793680607.450113,
-    "ast_hash": "9b5f5e30695af1423cf1b679324186c4",
-    "semantic_hash": "9b5f5e30695af1423cf1b679324186c4"
+    "mtime": 1798225477.6291945,
+    "ast_hash": "d7f5d751efc327fbde28b9f26759c015",
+    "semantic_hash": "d7f5d751efc327fbde28b9f26759c015"
   },
   "docs/AIGovernance/governance-strategy.md": {
-    "mtime": 1793202099.2576413,
-    "seen": 1793680607.450114,
-    "ast_hash": "c05389dd888474c9640ed1dfb0d9122c",
-    "semantic_hash": "c05389dd888474c9640ed1dfb0d9122c"
+    "mtime": 1798225477.6306095,
+    "ast_hash": "af0d76997663d7050f1d2384e686fe61",
+    "semantic_hash": "af0d76997663d7050f1d2384e686fe61"
   },
   "docs/AgentHarness/agent-harness.md": {
-    "mtime": 1793373456.6308415,
-    "seen": 1793680607.450114,
-    "ast_hash": "d06c0ac57cca088cf0c118d6f519904f",
-    "semantic_hash": "d06c0ac57cca088cf0c118d6f519904f"
+    "mtime": 1798225477.6311147,
+    "ast_hash": "4f32571e655aac140b3d96cdedb167f6",
+    "semantic_hash": "4f32571e655aac140b3d96cdedb167f6"
   },
   "docs/AgentHarness/code-as-agent-harness.md": {
-    "mtime": 1785614337.4284978,
-    "seen": 1793680607.450115,
-    "ast_hash": "2c935b09711fd2be0494e98e1e6d4434",
-    "semantic_hash": "2c935b09711fd2be0494e98e1e6d4434"
+    "mtime": 1798225477.6318731,
+    "ast_hash": "aa90b36f9d1ae1014c650f707c05fb06",
+    "semantic_hash": "aa90b36f9d1ae1014c650f707c05fb06"
   },
   "docs/AgentHarness/harness-optimization.md": {
-    "mtime": 1785614337.4293156,
-    "seen": 1793680607.4501162,
-    "ast_hash": "1df5ed8212f0581dcb00c29f7721e63d",
-    "semantic_hash": "1df5ed8212f0581dcb00c29f7721e63d"
+    "mtime": 1798225477.6337936,
+    "ast_hash": "f224b798e0b17d207609cfd4e7c60022",
+    "semantic_hash": "f224b798e0b17d207609cfd4e7c60022"
   },
   "docs/AgentHarness/harness-self-evolution.md": {
-    "mtime": 1785614337.4295366,
-    "seen": 1793680607.4501162,
-    "ast_hash": "61e0a058c75da87792e0c4ccac1f6398",
-    "semantic_hash": "61e0a058c75da87792e0c4ccac1f6398"
+    "mtime": 1798225477.6337936,
+    "ast_hash": "c346d72b1b8a47ffc470ea344f94501c",
+    "semantic_hash": "c346d72b1b8a47ffc470ea344f94501c"
   },
   "docs/AgentHarness/llm-harness-survey.md": {
-    "mtime": 1785614337.42977,
-    "seen": 1793680607.4501162,
-    "ast_hash": "ed2d7262a0656ac276dc0585dd55b658",
-    "semantic_hash": "ed2d7262a0656ac276dc0585dd55b658"
+    "mtime": 1798225477.6343336,
+    "ast_hash": "816a1720fb46620a07512792a8efd792",
+    "semantic_hash": "816a1720fb46620a07512792a8efd792"
   },
   "docs/AgentHarness/loop-engineering.md": {
-    "mtime": 1793135542.8718367,
-    "seen": 1793680607.450117,
-    "ast_hash": "f7be3469555556994990bd652e51607c",
-    "semantic_hash": "f7be3469555556994990bd652e51607c"
+    "mtime": 1798225477.6350799,
+    "ast_hash": "786fc912fb5df7503fd0af6ea569291d",
+    "semantic_hash": "786fc912fb5df7503fd0af6ea569291d"
   },
   "docs/AgentHarness/pi-dev.md": {
-    "mtime": 1789339284.288965,
-    "seen": 1793680607.450117,
-    "ast_hash": "a67971c3de5a333e775d17063ce5f11f",
-    "semantic_hash": "a67971c3de5a333e775d17063ce5f11f"
+    "mtime": 1798225477.635586,
+    "ast_hash": "4520cd3971f801ef65ad0ed0aa159b60",
+    "semantic_hash": "4520cd3971f801ef65ad0ed0aa159b60"
   },
   "docs/AgentMemory/README.md": {
-    "mtime": 1793386694.135908,
-    "seen": 1793680607.4501178,
-    "ast_hash": "72248ac3dae0f633844acf26578a6479",
-    "semantic_hash": "72248ac3dae0f633844acf26578a6479"
+    "mtime": 1798225477.636658,
+    "ast_hash": "db0b82ef3555bc2715a7df5269e7f75e",
+    "semantic_hash": "db0b82ef3555bc2715a7df5269e7f75e"
   },
   "docs/AgentMemory/functional-tiers.md": {
-    "mtime": 1785614337.4311082,
-    "seen": 1793680607.4501178,
-    "ast_hash": "663c052440a06c2c2a1c63755c5c39c6",
-    "semantic_hash": "663c052440a06c2c2a1c63755c5c39c6"
+    "mtime": 1798225477.6373045,
+    "ast_hash": "4204bbe57a79c4f326839176fa07eea0",
+    "semantic_hash": "4204bbe57a79c4f326839176fa07eea0"
   },
   "docs/AgentMemory/ltm-strategies.md": {
-    "mtime": 1793386369.667727,
-    "seen": 1793680607.450119,
-    "ast_hash": "524bf01ab3dd558ba97c807da740dafb",
-    "semantic_hash": "524bf01ab3dd558ba97c807da740dafb"
+    "mtime": 1798225477.6382775,
+    "ast_hash": "79c6abcfe1fb02008ea57302b3f7bc13",
+    "semantic_hash": "79c6abcfe1fb02008ea57302b3f7bc13"
   },
   "docs/AgentMemory/research-papers.md": {
-    "mtime": 1785614337.4326153,
-    "seen": 1793680607.450119,
-    "ast_hash": "f290fe8703212d9786e6e80646b6f2a5",
-    "semantic_hash": "f290fe8703212d9786e6e80646b6f2a5"
+    "mtime": 1798225477.6387823,
+    "ast_hash": "a8e91151b90059d5c062fa101707d3e0",
+    "semantic_hash": "a8e91151b90059d5c062fa101707d3e0"
   },
   "docs/AgentMemory/short-term.md": {
-    "mtime": 1785614337.4329126,
-    "seen": 1793680607.45012,
-    "ast_hash": "f4e7e7e2dbc2e6229a71bd5305d4f9aa",
-    "semantic_hash": "f4e7e7e2dbc2e6229a71bd5305d4f9aa"
+    "mtime": 1798225477.6387823,
+    "ast_hash": "2c4c5dcf0a43f19a80f4832b40eab1a4",
+    "semantic_hash": "2c4c5dcf0a43f19a80f4832b40eab1a4"
   },
   "docs/AgentMemory/solutions.md": {
-    "mtime": 1785614337.433716,
-    "seen": 1793680607.45012,
-    "ast_hash": "2879cb6a10deeeccb2d6a10884acbf8c",
-    "semantic_hash": "2879cb6a10deeeccb2d6a10884acbf8c"
+    "mtime": 1798225477.6402943,
+    "ast_hash": "1395d5ccca2fbefe3c43e3fa462c4e89",
+    "semantic_hash": "1395d5ccca2fbefe3c43e3fa462c4e89"
   },
   "docs/AgentOps/README.md": {
-    "mtime": 1793135542.8724144,
-    "seen": 1793680607.45012,
-    "ast_hash": "209d1cf7da537672f0851a822e5e1f49",
-    "semantic_hash": "209d1cf7da537672f0851a822e5e1f49"
+    "mtime": 1798225477.6408076,
+    "ast_hash": "178b1eac1e7db13d16610e8e709e7c0b",
+    "semantic_hash": "178b1eac1e7db13d16610e8e709e7c0b"
   },
   "docs/AgentOps/agentic-ops-framework.md": {
-    "mtime": 1785614337.434717,
-    "seen": 1793680607.450121,
-    "ast_hash": "04eb21b7fff1e8d316878662090c0a98",
-    "semantic_hash": "04eb21b7fff1e8d316878662090c0a98"
+    "mtime": 1798225477.6408076,
+    "ast_hash": "f8a93977e3c84ac554e76fe54fe5c5d7",
+    "semantic_hash": "f8a93977e3c84ac554e76fe54fe5c5d7"
   },
   "docs/AgentOps/genops.md": {
-    "mtime": 1793135542.8729296,
-    "seen": 1793680607.4501219,
-    "ast_hash": "386c6f7e581c9a272acfd103ce068b48",
-    "semantic_hash": "386c6f7e581c9a272acfd103ce068b48"
+    "mtime": 1798225477.6418147,
+    "ast_hash": "2a3413dac90940d77a0ac8b4053558c8",
+    "semantic_hash": "2a3413dac90940d77a0ac8b4053558c8"
   },
   "docs/AgentOps/kagent.md": {
-    "mtime": 1785614337.4353662,
-    "seen": 1793680607.4501219,
-    "ast_hash": "83c9630a50b197c16072402046bc375f",
-    "semantic_hash": "83c9630a50b197c16072402046bc375f"
+    "mtime": 1798225477.642432,
+    "ast_hash": "ab9c59f30607977652f36b6b30ca9187",
+    "semantic_hash": "ab9c59f30607977652f36b6b30ca9187"
   },
   "docs/AgentOps/kaos.md": {
-    "mtime": 1785614337.4359467,
-    "seen": 1793680607.4501219,
-    "ast_hash": "6477ce7e8137ebcff67dfa49f904ae10",
-    "semantic_hash": "6477ce7e8137ebcff67dfa49f904ae10"
+    "mtime": 1798225477.642432,
+    "ast_hash": "0b8a5915a85b35ff38ab31ca9599d69b",
+    "semantic_hash": "0b8a5915a85b35ff38ab31ca9599d69b"
   },
   "docs/AgentPlatforms/README.md": {
-    "mtime": 1789411018.2070265,
-    "seen": 1793680607.450123,
-    "ast_hash": "fb77da08d6981e65d2148ecacee98a78",
-    "semantic_hash": "fb77da08d6981e65d2148ecacee98a78"
+    "mtime": 1798225477.6434386,
+    "ast_hash": "a932035ba57478d87abd5492b4fc84cd",
+    "semantic_hash": "a932035ba57478d87abd5492b4fc84cd"
   },
   "docs/AgentPlatforms/aws-agentcore.md": {
-    "mtime": 1785614337.4366195,
-    "seen": 1793680607.450124,
-    "ast_hash": "b15ea8798047359c4f2f60f672447504",
-    "semantic_hash": "b15ea8798047359c4f2f60f672447504"
+    "mtime": 1798225477.644439,
+    "ast_hash": "5d51f066f2cc747e40e6e83b545e0189",
+    "semantic_hash": "5d51f066f2cc747e40e6e83b545e0189"
   },
   "docs/AgentPlatforms/claude-managed-agents.md": {
-    "mtime": 1793135542.8736255,
-    "seen": 1793680607.450124,
-    "ast_hash": "d3137de36b9f145f0224ec505f1ee610",
-    "semantic_hash": "d3137de36b9f145f0224ec505f1ee610"
+    "mtime": 1798225477.6454382,
+    "ast_hash": "f0aaa5de9a2b831016fdff5675e97f27",
+    "semantic_hash": "f0aaa5de9a2b831016fdff5675e97f27"
   },
   "docs/AgentPlatforms/databricks-genie.md": {
-    "mtime": 1789326866.2727776,
-    "seen": 1793680607.450125,
-    "ast_hash": "ade5c356929f3b9f62221c74a3222e71",
-    "semantic_hash": "ade5c356929f3b9f62221c74a3222e71"
+    "mtime": 1798225477.6454382,
+    "ast_hash": "154c23263393b00f2b0d080ccd2337d2",
+    "semantic_hash": "154c23263393b00f2b0d080ccd2337d2"
   },
   "docs/AgentPlatforms/discovery-loop.md": {
-    "mtime": 1789326866.2730105,
-    "seen": 1793680607.450125,
-    "ast_hash": "de5af045a269f9873af14e4d5bb858e7",
-    "semantic_hash": "de5af045a269f9873af14e4d5bb858e7"
+    "mtime": 1798225477.6464376,
+    "ast_hash": "ec6cc6bac3f5735586c573100191b830",
+    "semantic_hash": "ec6cc6bac3f5735586c573100191b830"
   },
   "docs/AgentPlatforms/enterprise-platforms-2026.md": {
-    "mtime": 1789337184.3060012,
-    "seen": 1793680607.4501262,
-    "ast_hash": "a9c893f47c5cf3bfb4e6bd537df35bdf",
-    "semantic_hash": "a9c893f47c5cf3bfb4e6bd537df35bdf"
+    "mtime": 1798225477.6464376,
+    "ast_hash": "09f2e7f466ce5a958c99a5dded132081",
+    "semantic_hash": "09f2e7f466ce5a958c99a5dded132081"
   },
   "docs/AgentPlatforms/gemini-enterprise-agent-platform.md": {
-    "mtime": 1793135542.874014,
-    "seen": 1793680607.4501262,
-    "ast_hash": "194dbb0fb0e082c8f7e238206516ca0b",
-    "semantic_hash": "194dbb0fb0e082c8f7e238206516ca0b"
+    "mtime": 1798225477.6474385,
+    "ast_hash": "aab6299523e7359476bc5cab1a444a06",
+    "semantic_hash": "aab6299523e7359476bc5cab1a444a06"
   },
   "docs/AgentPlatforms/hermes-agent.md": {
-    "mtime": 1785614337.4383771,
-    "seen": 1793680607.4501262,
-    "ast_hash": "82518a7c513a280faf83ef6999c8af15",
-    "semantic_hash": "82518a7c513a280faf83ef6999c8af15"
+    "mtime": 1798225477.6474385,
+    "ast_hash": "6941cf3e2ec4ebe5136145fe98f92103",
+    "semantic_hash": "6941cf3e2ec4ebe5136145fe98f92103"
   },
   "docs/AgentPlatforms/lifeos.md": {
-    "mtime": 1789326866.274014,
-    "seen": 1793680607.4501271,
-    "ast_hash": "2eb662d367fd58d990bcaa123ee11fd1",
-    "semantic_hash": "2eb662d367fd58d990bcaa123ee11fd1"
+    "mtime": 1798225477.6474385,
+    "ast_hash": "036283a42337677eb181b3602f12e7e4",
+    "semantic_hash": "036283a42337677eb181b3602f12e7e4"
   },
   "docs/AgentPlatforms/microsoft-azure.md": {
-    "mtime": 1785614337.43862,
-    "seen": 1793680607.4501271,
-    "ast_hash": "7b427ddd8abbc49ac2499d14105665a3",
-    "semantic_hash": "7b427ddd8abbc49ac2499d14105665a3"
+    "mtime": 1798225477.648439,
+    "ast_hash": "849bd4a32e3427b698f6978da089fdac",
+    "semantic_hash": "849bd4a32e3427b698f6978da089fdac"
   },
   "docs/AgentPlatforms/microsoft-fabric-databases-2026.md": {
-    "mtime": 1785614337.4388924,
-    "seen": 1793680607.4501278,
-    "ast_hash": "37ce5a9bf53a0af9042a08fc1f68b713",
-    "semantic_hash": "37ce5a9bf53a0af9042a08fc1f68b713"
+    "mtime": 1798225477.6489446,
+    "ast_hash": "7b687ae310c8bfac0e5974dc50930d88",
+    "semantic_hash": "7b687ae310c8bfac0e5974dc50930d88"
   },
   "docs/AgentPlatforms/openclaw.md": {
-    "mtime": 1785614337.4392111,
-    "seen": 1793680607.4501278,
-    "ast_hash": "3b6829a6c9c40d187bd85c4ee6c71632",
-    "semantic_hash": "3b6829a6c9c40d187bd85c4ee6c71632"
+    "mtime": 1798225477.6489446,
+    "ast_hash": "ca19cb2941eea6d1e2132e397e7405e4",
+    "semantic_hash": "ca19cb2941eea6d1e2132e397e7405e4"
   },
   "docs/AgentPlatforms/openhuman.md": {
-    "mtime": 1785614337.4394796,
-    "seen": 1793680607.4501278,
-    "ast_hash": "ec8d1d4ee4b5ceccabce9e9dbed55b41",
-    "semantic_hash": "ec8d1d4ee4b5ceccabce9e9dbed55b41"
+    "mtime": 1798225477.6489446,
+    "ast_hash": "810b37a591e7d00425b45b76c0db4f5a",
+    "semantic_hash": "810b37a591e7d00425b45b76c0db4f5a"
   },
   "docs/AgentPlatforms/saas-platforms.md": {
-    "mtime": 1789410996.0901067,
-    "seen": 1793680607.4501288,
-    "ast_hash": "0ec78a02162babd75d646955e4c1fd63",
-    "semantic_hash": "0ec78a02162babd75d646955e4c1fd63"
+    "mtime": 1798225477.6499517,
+    "ast_hash": "dff6d1a4efb2b5d30ee1513aaa8aa370",
+    "semantic_hash": "dff6d1a4efb2b5d30ee1513aaa8aa370"
   },
   "docs/AgenticFrameworks/README.md": {
-    "mtime": 1789410946.4629653,
-    "seen": 1793680607.45013,
-    "ast_hash": "e7b9c023a49bc293ebb8e23fb8d49533",
-    "semantic_hash": "e7b9c023a49bc293ebb8e23fb8d49533"
+    "mtime": 1798225477.6519513,
+    "ast_hash": "e77356c056ff0bc2cf0df73c1a042518",
+    "semantic_hash": "e77356c056ff0bc2cf0df73c1a042518"
   },
   "docs/AgenticFrameworks/autogen.md": {
-    "mtime": 1785614337.4409528,
-    "seen": 1793680607.45013,
-    "ast_hash": "2ed3dce564028d6abfee61ad22c31611",
-    "semantic_hash": "2ed3dce564028d6abfee61ad22c31611"
+    "mtime": 1798225477.6519513,
+    "ast_hash": "881da9cb6fc8818935d2b83817cf98f6",
+    "semantic_hash": "881da9cb6fc8818935d2b83817cf98f6"
   },
   "docs/AgenticFrameworks/autogpt.md": {
-    "mtime": 1785614337.44142,
-    "seen": 1793680607.45013,
-    "ast_hash": "e634ea05ab8ba90226374e25cd2533e5",
-    "semantic_hash": "e634ea05ab8ba90226374e25cd2533e5"
+    "mtime": 1798225477.6529517,
+    "ast_hash": "2ea17b6f8a531046f9fa62b52e3448ec",
+    "semantic_hash": "2ea17b6f8a531046f9fa62b52e3448ec"
   },
   "docs/AgenticFrameworks/aws-strands.md": {
-    "mtime": 1785614337.4418757,
-    "seen": 1793680607.450131,
-    "ast_hash": "eb0ab0f451aa42b8dfe4e768654bdfb8",
-    "semantic_hash": "eb0ab0f451aa42b8dfe4e768654bdfb8"
+    "mtime": 1798225477.6529517,
+    "ast_hash": "1a17f6568b949cb329cd43771e4be701",
+    "semantic_hash": "1a17f6568b949cb329cd43771e4be701"
   },
   "docs/AgenticFrameworks/crewai.md": {
-    "mtime": 1785614337.442523,
-    "seen": 1793680607.450131,
-    "ast_hash": "668c0608633f596b20246c6714c10532",
-    "semantic_hash": "668c0608633f596b20246c6714c10532"
+    "mtime": 1798225477.6529517,
+    "ast_hash": "bd6567c9befc316228d8d51c03b9a6d5",
+    "semantic_hash": "bd6567c9befc316228d8d51c03b9a6d5"
   },
   "docs/AgenticFrameworks/eve.md": {
-    "mtime": 1785614337.4427853,
-    "seen": 1793680607.450131,
-    "ast_hash": "c47f4e0ab54b0f66d115dc34300c85f3",
-    "semantic_hash": "c47f4e0ab54b0f66d115dc34300c85f3"
+    "mtime": 1798225477.6539507,
+    "ast_hash": "634dd671a1fd196229fb881f9cdb4b37",
+    "semantic_hash": "634dd671a1fd196229fb881f9cdb4b37"
   },
   "docs/AgenticFrameworks/flue.md": {
-    "mtime": 1785614337.443071,
-    "seen": 1793680607.450132,
-    "ast_hash": "625aa403d31eea44be6085be93a5f7f7",
-    "semantic_hash": "625aa403d31eea44be6085be93a5f7f7"
+    "mtime": 1798225477.6539507,
+    "ast_hash": "bfdf750e554ca36fc8db36ad5cb4da20",
+    "semantic_hash": "bfdf750e554ca36fc8db36ad5cb4da20"
   },
   "docs/AgenticFrameworks/freephdlabor.md": {
-    "mtime": 1789326866.2759378,
-    "seen": 1793680607.450132,
-    "ast_hash": "3971e2853973978011305d3f09a6c705",
-    "semantic_hash": "3971e2853973978011305d3f09a6c705"
+    "mtime": 1798225477.6539507,
+    "ast_hash": "20155bbd589279129b271fa2af517674",
+    "semantic_hash": "20155bbd589279129b271fa2af517674"
   },
   "docs/AgenticFrameworks/google-adk.md": {
-    "mtime": 1785614337.4435966,
-    "seen": 1793680607.450133,
-    "ast_hash": "059b92fa8c287f625772d78045542742",
-    "semantic_hash": "059b92fa8c287f625772d78045542742"
+    "mtime": 1798225477.6549509,
+    "ast_hash": "90281485a81fe0ebea64d3ab73283daa",
+    "semantic_hash": "90281485a81fe0ebea64d3ab73283daa"
   },
   "docs/AgenticFrameworks/haystack.md": {
-    "mtime": 1785614337.4438562,
-    "seen": 1793680607.450133,
-    "ast_hash": "2370f7198c5d769899d25f0acfae69f0",
-    "semantic_hash": "2370f7198c5d769899d25f0acfae69f0"
+    "mtime": 1798225477.6549509,
+    "ast_hash": "5f52c9abd274e0f61ba45135886a11f3",
+    "semantic_hash": "5f52c9abd274e0f61ba45135886a11f3"
   },
   "docs/AgenticFrameworks/langchain.md": {
-    "mtime": 1785614337.4441009,
-    "seen": 1793680607.450133,
-    "ast_hash": "20d991b414c736f337b41054d2d515b3",
-    "semantic_hash": "20d991b414c736f337b41054d2d515b3"
+    "mtime": 1798225477.6549509,
+    "ast_hash": "694a12ee707392864cdf6bc8c8571ff2",
+    "semantic_hash": "694a12ee707392864cdf6bc8c8571ff2"
   },
   "docs/AgenticFrameworks/langgraph.md": {
-    "mtime": 1785614337.4443357,
-    "seen": 1793680607.450134,
-    "ast_hash": "6810fe2c678390a3da7f55770cdd4f08",
-    "semantic_hash": "6810fe2c678390a3da7f55770cdd4f08"
+    "mtime": 1798225477.6549509,
+    "ast_hash": "f0037cbcb1e2f3def1c7df7fcea5d06c",
+    "semantic_hash": "f0037cbcb1e2f3def1c7df7fcea5d06c"
   },
   "docs/AgenticFrameworks/llamaindex.md": {
-    "mtime": 1789326866.2763875,
-    "seen": 1793680607.450134,
-    "ast_hash": "85ca6fc10aef29e71d78fa6143e6d8c9",
-    "semantic_hash": "85ca6fc10aef29e71d78fa6143e6d8c9"
+    "mtime": 1798225477.655951,
+    "ast_hash": "28333e24d38310a9d8cf9df628649fd1",
+    "semantic_hash": "28333e24d38310a9d8cf9df628649fd1"
   },
   "docs/AgenticFrameworks/mastra.md": {
-    "mtime": 1785614337.4449518,
-    "seen": 1793680607.450134,
-    "ast_hash": "0c44eb806012471b9c2ce5d5508ad9b8",
-    "semantic_hash": "0c44eb806012471b9c2ce5d5508ad9b8"
+    "mtime": 1798225477.655951,
+    "ast_hash": "53f2229e5d885d56eebc268a21c426bb",
+    "semantic_hash": "53f2229e5d885d56eebc268a21c426bb"
   },
   "docs/AgenticFrameworks/microsoft-framework.md": {
-    "mtime": 1785614337.445294,
-    "seen": 1793680607.450135,
-    "ast_hash": "97ad3a4e1dba046530d7802bb49d32f2",
-    "semantic_hash": "97ad3a4e1dba046530d7802bb49d32f2"
+    "mtime": 1798225477.655951,
+    "ast_hash": "532b8bfe6902a8ab8bbbdc6315f0eca9",
+    "semantic_hash": "532b8bfe6902a8ab8bbbdc6315f0eca9"
   },
   "docs/AgenticFrameworks/pydantic-ai.md": {
-    "mtime": 1785621459.0577548,
-    "seen": 1793680607.450135,
-    "ast_hash": "af7a7692509d9286cc52f89f93c14cea",
-    "semantic_hash": "af7a7692509d9286cc52f89f93c14cea"
+    "mtime": 1798225477.6569505,
+    "ast_hash": "aeee45eadc020ed81e1d9a4c8546e48f",
+    "semantic_hash": "aeee45eadc020ed81e1d9a4c8546e48f"
   },
   "docs/AgenticFrameworks/semantic-kernel.md": {
-    "mtime": 1785614337.44575,
-    "seen": 1793680607.450136,
-    "ast_hash": "fa968cf0c6825814e7caa349fbafb689",
-    "semantic_hash": "fa968cf0c6825814e7caa349fbafb689"
+    "mtime": 1798225477.6569505,
+    "ast_hash": "493f98e894648531e9a0bffbf8628c81",
+    "semantic_hash": "493f98e894648531e9a0bffbf8628c81"
   },
   "docs/AgenticFrameworks/solutions.md": {
-    "mtime": 1789339284.268574,
-    "seen": 1793680607.450136,
-    "ast_hash": "2b4f2fe7bde2c216edd2213edd2467b6",
-    "semantic_hash": "2b4f2fe7bde2c216edd2213edd2467b6"
+    "mtime": 1798225477.6579506,
+    "ast_hash": "fa646292db344d3461635e89572f6aa0",
+    "semantic_hash": "fa646292db344d3461635e89572f6aa0"
   },
   "docs/AgenticFrameworks/spring-ai.md": {
-    "mtime": 1785621459.056409,
-    "seen": 1793680607.450136,
-    "ast_hash": "baebef0fab1a8d5e6b6d1327169b59cb",
-    "semantic_hash": "baebef0fab1a8d5e6b6d1327169b59cb"
+    "mtime": 1798225477.6579506,
+    "ast_hash": "1c1360dcb9bd15b188122a24a8e34402",
+    "semantic_hash": "1c1360dcb9bd15b188122a24a8e34402"
   },
   "docs/AgenticTechStack/README.md": {
-    "mtime": 1793373442.2500355,
-    "seen": 1793680607.4501371,
-    "ast_hash": "5b4ccf883571edd136c4f2d97b32b966",
-    "semantic_hash": "5b4ccf883571edd136c4f2d97b32b966"
+    "mtime": 1798225477.6589515,
+    "ast_hash": "29b02c082488534efde03feaf8a9f69e",
+    "semantic_hash": "29b02c082488534efde03feaf8a9f69e"
   },
   "docs/AgenticTechStack/semantic-data-layer-radar.md": {
-    "mtime": 1789326866.2768538,
-    "seen": 1793680607.4501371,
-    "ast_hash": "7d2596eec30345ec38b4186f52826e72",
-    "semantic_hash": "7d2596eec30345ec38b4186f52826e72"
+    "mtime": 1798225477.6599522,
+    "ast_hash": "0b77ef8faa90d6fb84588f4560ccab4d",
+    "semantic_hash": "0b77ef8faa90d6fb84588f4560ccab4d"
   },
   "docs/AgenticTechStack/thoughtworks-radar-vol34.md": {
-    "mtime": 1785614337.4473765,
-    "seen": 1793680607.4501371,
-    "ast_hash": "d79c8134ee970700995cc286d5a37035",
-    "semantic_hash": "d79c8134ee970700995cc286d5a37035"
+    "mtime": 1798225477.6614602,
+    "ast_hash": "95a489d14d32a03e258c6cc1942838a0",
+    "semantic_hash": "95a489d14d32a03e258c6cc1942838a0"
   },
   "docs/AllThingsAWS/README.md": {
-    "mtime": 1789339284.3012462,
-    "seen": 1793680607.450138,
-    "ast_hash": "d71649cc3716f99ee3993fe27003cc98",
-    "semantic_hash": "d71649cc3716f99ee3993fe27003cc98"
+    "mtime": 1798225477.6619835,
+    "ast_hash": "1da0151262f39215bd3bab65ee417666",
+    "semantic_hash": "1da0151262f39215bd3bab65ee417666"
   },
   "docs/AllThingsAnthropic/README.md": {
-    "mtime": 1793135542.874281,
-    "seen": 1793680607.450138,
-    "ast_hash": "1b8ef1f017b6232f54c981db17c8d5c6",
-    "semantic_hash": "1b8ef1f017b6232f54c981db17c8d5c6"
+    "mtime": 1798225477.662992,
+    "ast_hash": "8401ea0015da1f76a42c2875fbb37bda",
+    "semantic_hash": "8401ea0015da1f76a42c2875fbb37bda"
   },
   "docs/AllThingsGoogle/README.md": {
-    "mtime": 1793372456.411645,
-    "seen": 1793680607.450138,
-    "ast_hash": "907e105b5322b541e962fa0f2b41aacf",
-    "semantic_hash": "907e105b5322b541e962fa0f2b41aacf"
+    "mtime": 1798225477.662992,
+    "ast_hash": "a85164859a93aef604c3fc3f9c8ad8e9",
+    "semantic_hash": "a85164859a93aef604c3fc3f9c8ad8e9"
   },
   "docs/AllThingsMicrosoft/README.md": {
-    "mtime": 1785614337.4974353,
-    "seen": 1793680607.4501388,
-    "ast_hash": "bce76646a13e125725b14938d11ac93e",
-    "semantic_hash": "bce76646a13e125725b14938d11ac93e"
+    "mtime": 1798225477.6639917,
+    "ast_hash": "2968c39aa1f70364f5108a3fb3b87cdc",
+    "semantic_hash": "2968c39aa1f70364f5108a3fb3b87cdc"
   },
   "docs/AllThingsOpenAI/README.md": {
-    "mtime": 1793135542.8746955,
-    "seen": 1793680607.4501388,
-    "ast_hash": "7ee1b8db10c1b8286c31e12458358b91",
-    "semantic_hash": "7ee1b8db10c1b8286c31e12458358b91"
+    "mtime": 1798225477.6639917,
+    "ast_hash": "12bcb57e9d54ce6ba427ca3e113635d6",
+    "semantic_hash": "12bcb57e9d54ce6ba427ca3e113635d6"
   },
   "docs/Architecture/12-factor-agents.md": {
-    "mtime": 1785614337.4482698,
-    "seen": 1793680607.4501388,
-    "ast_hash": "5381b20854db1a7a0c64de482c6665a6",
-    "semantic_hash": "5381b20854db1a7a0c64de482c6665a6"
+    "mtime": 1798225477.664993,
+    "ast_hash": "f1cd4d2de2155b07d70747cc785d2aa6",
+    "semantic_hash": "f1cd4d2de2155b07d70747cc785d2aa6"
   },
   "docs/Architecture/components-selection.md": {
-    "mtime": 1785614337.448521,
-    "seen": 1793680607.45014,
-    "ast_hash": "0ab02823582d92c8fc611695df2d7199",
-    "semantic_hash": "0ab02823582d92c8fc611695df2d7199"
+    "mtime": 1798225477.6656935,
+    "ast_hash": "320e88a343285af769214c5fa1762812",
+    "semantic_hash": "320e88a343285af769214c5fa1762812"
   },
   "docs/Architecture/dataset-engineering.md": {
-    "mtime": 1785614337.4489355,
-    "seen": 1793680607.45014,
-    "ast_hash": "c23ac4e7f419748badf8ed6788c8982c",
-    "semantic_hash": "c23ac4e7f419748badf8ed6788c8982c"
+    "mtime": 1798225477.6656935,
+    "ast_hash": "036281309b99bf187094e950933de896",
+    "semantic_hash": "036281309b99bf187094e950933de896"
   },
   "docs/Architecture/finetuning.md": {
-    "mtime": 1785614337.4491744,
-    "seen": 1793680607.45014,
-    "ast_hash": "891473388f26185274b6cc76e8d008b5",
-    "semantic_hash": "891473388f26185274b6cc76e8d008b5"
+    "mtime": 1798225477.666704,
+    "ast_hash": "d78d630fc6b1f205de4cf64148c5468b",
+    "semantic_hash": "d78d630fc6b1f205de4cf64148c5468b"
   },
   "docs/Architecture/inference-optimization.md": {
-    "mtime": 1793135542.874905,
-    "seen": 1793680607.450141,
-    "ast_hash": "9761e5cd532aa3bfef2c30837f81e91b",
-    "semantic_hash": "9761e5cd532aa3bfef2c30837f81e91b"
+    "mtime": 1798225477.666704,
+    "ast_hash": "2edb681d751a8bbd1bc0aec4a7c70fbe",
+    "semantic_hash": "2edb681d751a8bbd1bc0aec4a7c70fbe"
   },
   "docs/Architecture/multi-agent-system.md": {
-    "mtime": 1793137109.8274028,
-    "seen": 1793680607.450141,
-    "ast_hash": "596b4576816193b6c7b8e32155608509",
-    "semantic_hash": "596b4576816193b6c7b8e32155608509"
+    "mtime": 1798225477.6677043,
+    "ast_hash": "b949ef857a64945539b3a4a91b73e6f3",
+    "semantic_hash": "b949ef857a64945539b3a4a91b73e6f3"
   },
   "docs/Benchmarks/Readme.md": {
-    "mtime": 1785614337.4508104,
-    "seen": 1793680607.450141,
-    "ast_hash": "4c12d1f86a10ae7f5e0171fb844008a4",
-    "semantic_hash": "4c12d1f86a10ae7f5e0171fb844008a4"
+    "mtime": 1798225477.668704,
+    "ast_hash": "2a09342e25c9e47e072876370ef54575",
+    "semantic_hash": "2a09342e25c9e47e072876370ef54575"
   },
   "docs/Benchmarks/agent-benchmarks.md": {
-    "mtime": 1789337086.1254823,
-    "seen": 1793680607.450142,
-    "ast_hash": "24e4ac64337bf0441b3e755d7cf25f36",
-    "semantic_hash": "24e4ac64337bf0441b3e755d7cf25f36"
+    "mtime": 1798225477.668704,
+    "ast_hash": "388817c0177379b81b0ae1e0be2076b3",
+    "semantic_hash": "388817c0177379b81b0ae1e0be2076b3"
   },
   "docs/Benchmarks/llm-benchmarks.md": {
-    "mtime": 1789336655.5023377,
-    "seen": 1793680607.450142,
-    "ast_hash": "8e60b85060fa7f553e3f8a7fed00512d",
-    "semantic_hash": "8e60b85060fa7f553e3f8a7fed00512d"
+    "mtime": 1798225477.6697037,
+    "ast_hash": "0449edc2e5808302ce808418a05ec699",
+    "semantic_hash": "0449edc2e5808302ce808418a05ec699"
   },
   "docs/Concepts/agent-definition.md": {
-    "mtime": 1785614337.4522967,
-    "seen": 1793680607.450144,
-    "ast_hash": "e18b88db06845943c2598fed60b37f6b",
-    "semantic_hash": "e18b88db06845943c2598fed60b37f6b"
+    "mtime": 1798225477.6707036,
+    "ast_hash": "8a20d7ebd9a7aff8b571ebbc1030eaa7",
+    "semantic_hash": "8a20d7ebd9a7aff8b571ebbc1030eaa7"
   },
   "docs/ContextEngineering/README.md": {
-    "mtime": 1785614337.454699,
-    "seen": 1793680607.4501472,
-    "ast_hash": "c69dbdf4810aa76296b15c30628578ec",
-    "semantic_hash": "c69dbdf4810aa76296b15c30628578ec"
+    "mtime": 1798225477.6727035,
+    "ast_hash": "c834b91868dc76f0d89caf0716fd2205",
+    "semantic_hash": "c834b91868dc76f0d89caf0716fd2205"
   },
   "docs/ContextEngineering/anthropic.md": {
-    "mtime": 1785614337.4550936,
-    "seen": 1793680607.450148,
-    "ast_hash": "4c9f2c2b1e4fe87509fb71788422201f",
-    "semantic_hash": "4c9f2c2b1e4fe87509fb71788422201f"
+    "mtime": 1798225477.6742125,
+    "ast_hash": "935c6e2e3b3e313f62c1c8436d9d140d",
+    "semantic_hash": "935c6e2e3b3e313f62c1c8436d9d140d"
   },
   "docs/ContextEngineering/challenges.md": {
-    "mtime": 1785614337.4554234,
-    "seen": 1793680607.450149,
-    "ast_hash": "fa81391b3d534cfdaf3bbb3d91fd9c57",
-    "semantic_hash": "fa81391b3d534cfdaf3bbb3d91fd9c57"
+    "mtime": 1798225477.6749847,
+    "ast_hash": "31a10e799f91e968ec6d02abf5652927",
+    "semantic_hash": "31a10e799f91e968ec6d02abf5652927"
   },
   "docs/ContextEngineering/context-graph.md": {
-    "mtime": 1785614337.4557538,
-    "seen": 1793680607.450149,
-    "ast_hash": "c0e8fbce8f29fa37f3535357bc0b52dc",
-    "semantic_hash": "c0e8fbce8f29fa37f3535357bc0b52dc"
+    "mtime": 1798225477.6749847,
+    "ast_hash": "65d999faf6644a5de5f4e01721e9e3ff",
+    "semantic_hash": "65d999faf6644a5de5f4e01721e9e3ff"
   },
   "docs/ContextEngineering/devin.md": {
-    "mtime": 1785614337.4559708,
-    "seen": 1793680607.450149,
-    "ast_hash": "fc53b6ceb9acd97df4bfcdd9f370504b",
-    "semantic_hash": "fc53b6ceb9acd97df4bfcdd9f370504b"
+    "mtime": 1798225477.675661,
+    "ast_hash": "ec90a21f6dbc8c1da6fac9b1f61695b4",
+    "semantic_hash": "ec90a21f6dbc8c1da6fac9b1f61695b4"
   },
   "docs/ContextEngineering/efficiency-frontier.md": {
-    "mtime": 1785614337.4561915,
-    "seen": 1793680607.4501498,
-    "ast_hash": "0ee80c8652fb946b813661a1732be470",
-    "semantic_hash": "0ee80c8652fb946b813661a1732be470"
+    "mtime": 1798225477.675661,
+    "ast_hash": "2ec4fb963b8ce14dcf039ad418bc8c4a",
+    "semantic_hash": "2ec4fb963b8ce14dcf039ad418bc8c4a"
   },
   "docs/ContextEngineering/langgraph.md": {
-    "mtime": 1785614337.456382,
-    "seen": 1793680607.4501498,
-    "ast_hash": "ab23a05810fa2159a8eaa9dd9333eb20",
-    "semantic_hash": "ab23a05810fa2159a8eaa9dd9333eb20"
+    "mtime": 1798225477.6764877,
+    "ast_hash": "ba51b7508afdf1e5ad05c85c5fa4b02a",
+    "semantic_hash": "ba51b7508afdf1e5ad05c85c5fa4b02a"
   },
   "docs/ContextEngineering/manus.md": {
-    "mtime": 1785614337.456577,
-    "seen": 1793680607.4501498,
-    "ast_hash": "709942d16ab8a5abc340718179099b3c",
-    "semantic_hash": "709942d16ab8a5abc340718179099b3c"
+    "mtime": 1798225477.6764877,
+    "ast_hash": "f72173a2d20e1f22845f6039638cda46",
+    "semantic_hash": "f72173a2d20e1f22845f6039638cda46"
   },
   "docs/ContextEngineering/strategies.md": {
-    "mtime": 1793385867.9741507,
-    "seen": 1793680607.450151,
-    "ast_hash": "6d9f6ef5b16ee66cff1cf168dbc56eff",
-    "semantic_hash": "6d9f6ef5b16ee66cff1cf168dbc56eff"
+    "mtime": 1798225477.6775997,
+    "ast_hash": "4ea7b5a15d4350abbad2f42b05f56027",
+    "semantic_hash": "4ea7b5a15d4350abbad2f42b05f56027"
   },
   "docs/DesignPatterns/arsanjani-patterns.md": {
-    "mtime": 1785614337.4573758,
-    "seen": 1793680607.450151,
-    "ast_hash": "8394332f6fe1c452c740ab3cce982eab",
-    "semantic_hash": "8394332f6fe1c452c740ab3cce982eab"
+    "mtime": 1798225477.678103,
+    "ast_hash": "13d639fcd95b127a92fe02b733fec1c7",
+    "semantic_hash": "13d639fcd95b127a92fe02b733fec1c7"
   },
   "docs/DesignPatterns/event-driven-patterns.md": {
-    "mtime": 1785614337.457671,
-    "seen": 1793680607.450152,
-    "ast_hash": "cb0cfd0eebcfc143a332667824735808",
-    "semantic_hash": "cb0cfd0eebcfc143a332667824735808"
+    "mtime": 1798225477.6795015,
+    "ast_hash": "0e203bdfbb11a359eeb534f726d11e16",
+    "semantic_hash": "0e203bdfbb11a359eeb534f726d11e16"
   },
   "docs/DesignPatterns/openai-patterns.md": {
-    "mtime": 1785614337.458302,
-    "seen": 1793680607.4501529,
-    "ast_hash": "be3f1af3c57ff0a0f41946813394b920",
-    "semantic_hash": "be3f1af3c57ff0a0f41946813394b920"
+    "mtime": 1798225477.6803224,
+    "ast_hash": "e10d114432a03c1dd7e0ac2051755c5d",
+    "semantic_hash": "e10d114432a03c1dd7e0ac2051755c5d"
   },
   "docs/EvaluationFrameworks/Readme.md": {
-    "mtime": 1793135542.8758245,
-    "seen": 1793680607.4501529,
-    "ast_hash": "344af4cc02b77739d1ee01beabe3543b",
-    "semantic_hash": "344af4cc02b77739d1ee01beabe3543b"
+    "mtime": 1798225477.6813855,
+    "ast_hash": "a871729c9bcade6b9a16e47afd68866e",
+    "semantic_hash": "a871729c9bcade6b9a16e47afd68866e"
   },
   "docs/EvaluationFrameworks/ai-as-judge.md": {
-    "mtime": 1785614337.4956698,
-    "seen": 1793680607.4501529,
-    "ast_hash": "1929dc48e10b74f90c7f5e757640b741",
-    "semantic_hash": "1929dc48e10b74f90c7f5e757640b741"
+    "mtime": 1798225477.6822748,
+    "ast_hash": "5d96a693ac4e5cccb78b2aa0c2cc4585",
+    "semantic_hash": "5d96a693ac4e5cccb78b2aa0c2cc4585"
   },
   "docs/EvaluationFrameworks/llm-frameworks.md": {
-    "mtime": 1789336575.6232057,
-    "seen": 1793680607.450154,
-    "ast_hash": "baa21ccc44417e0e68e4452eb085863a",
-    "semantic_hash": "baa21ccc44417e0e68e4452eb085863a"
+    "mtime": 1798225477.6830866,
+    "ast_hash": "d68575adf1fbb0462a593cd2950277fb",
+    "semantic_hash": "d68575adf1fbb0462a593cd2950277fb"
   },
   "docs/EvaluationFrameworks/platforms.md": {
-    "mtime": 1793135542.8768573,
-    "seen": 1793680607.450155,
-    "ast_hash": "09ec9e7ca71eed17cd66e7a29e61d2b2",
-    "semantic_hash": "09ec9e7ca71eed17cd66e7a29e61d2b2"
+    "mtime": 1798225477.6841276,
+    "ast_hash": "8c3f624994f94130a2a67e8a2a626f21",
+    "semantic_hash": "8c3f624994f94130a2a67e8a2a626f21"
   },
   "docs/EvaluationFrameworks/tech-radar.md": {
-    "mtime": 1785614404.3269782,
-    "seen": 1793680607.450155,
-    "ast_hash": "c8e6f41e4583857eb3bf43827845d557",
-    "semantic_hash": "c8e6f41e4583857eb3bf43827845d557"
+    "mtime": 1798225477.6846917,
+    "ast_hash": "576f914de4c6d82deaf100c614628e7f",
+    "semantic_hash": "576f914de4c6d82deaf100c614628e7f"
   },
   "docs/Introduction/README.md": {
-    "mtime": 1785614337.4586399,
-    "seen": 1793680607.450156,
-    "ast_hash": "c3ab2e56e623ee8665f35048250ed3bd",
-    "semantic_hash": "c3ab2e56e623ee8665f35048250ed3bd"
+    "mtime": 1798225477.6852336,
+    "ast_hash": "83587ba482db90ac3825ff476c8fceec",
+    "semantic_hash": "83587ba482db90ac3825ff476c8fceec"
   },
   "docs/Introduction/disclaimer.md": {
-    "mtime": 1785614337.4588618,
-    "seen": 1793680607.450156,
-    "ast_hash": "27d1eb5af1c706c0313c775db42ef5fe",
-    "semantic_hash": "27d1eb5af1c706c0313c775db42ef5fe"
+    "mtime": 1798225477.6852336,
+    "ast_hash": "89dc86778dc7189d6d0fa4466abd9860",
+    "semantic_hash": "89dc86778dc7189d6d0fa4466abd9860"
   },
   "docs/Marketplace/Readme.md": {
-    "mtime": 1785614337.4591312,
-    "seen": 1793680607.4501572,
-    "ast_hash": "4a1908600f157d4d256bb37811e56915",
-    "semantic_hash": "4a1908600f157d4d256bb37811e56915"
+    "mtime": 1798225477.6858325,
+    "ast_hash": "2c1f04c40dc82b4782906c7bb7438269",
+    "semantic_hash": "2c1f04c40dc82b4782906c7bb7438269"
   },
   "docs/Marketplace/agentops.md": {
-    "mtime": 1785614337.4594533,
-    "seen": 1793680607.4501572,
-    "ast_hash": "b2c9c0b2978bea3a3f1b734316f3794d",
-    "semantic_hash": "b2c9c0b2978bea3a3f1b734316f3794d"
+    "mtime": 1798225477.6858325,
+    "ast_hash": "c6e49a5187d2ec2333730295622fff23",
+    "semantic_hash": "c6e49a5187d2ec2333730295622fff23"
   },
   "docs/Marketplace/anthropic-marketplace.md": {
-    "mtime": 1793135542.8775067,
-    "seen": 1793680607.4501572,
-    "ast_hash": "eeb63ca99d25431ed36e4aa5f73d0c8b",
-    "semantic_hash": "eeb63ca99d25431ed36e4aa5f73d0c8b"
+    "mtime": 1798225477.6868405,
+    "ast_hash": "d5a84a54785cde3494a8038318d1a98b",
+    "semantic_hash": "d5a84a54785cde3494a8038318d1a98b"
   },
   "docs/Marketplace/aws-marketplace.md": {
-    "mtime": 1785614337.4598746,
-    "seen": 1793680607.450158,
-    "ast_hash": "ae550336c714b05512271c489b6f5de6",
-    "semantic_hash": "ae550336c714b05512271c489b6f5de6"
+    "mtime": 1798225477.6868405,
+    "ast_hash": "028733e724024de67c969df486803453",
+    "semantic_hash": "028733e724024de67c969df486803453"
   },
   "docs/Marketplace/google-cloud-marketplace.md": {
-    "mtime": 1785614337.460078,
-    "seen": 1793680607.450158,
-    "ast_hash": "e8744e7f805c819fc2a889244d4ab597",
-    "semantic_hash": "e8744e7f805c819fc2a889244d4ab597"
+    "mtime": 1798225477.687438,
+    "ast_hash": "dbfe0e38de5e01b0f5830b2410dc9fb9",
+    "semantic_hash": "dbfe0e38de5e01b0f5830b2410dc9fb9"
   },
   "docs/MaturityModels/README.md": {
-    "mtime": 1785614337.4604015,
-    "seen": 1793680607.450159,
-    "ast_hash": "33b5b61d69351099c01febb0e883ffbe",
-    "semantic_hash": "33b5b61d69351099c01febb0e883ffbe"
+    "mtime": 1798225477.6887023,
+    "ast_hash": "18456c817a80b2ead4a8b0df2c25abb2",
+    "semantic_hash": "18456c817a80b2ead4a8b0df2c25abb2"
   },
   "docs/MaturityModels/agentic-engineering-levels.md": {
-    "mtime": 1785614337.4607341,
-    "seen": 1793680607.450159,
-    "ast_hash": "f155f6647f6200c651cdc9261c999a4b",
-    "semantic_hash": "f155f6647f6200c651cdc9261c999a4b"
+    "mtime": 1798225477.6887023,
+    "ast_hash": "fae5d1e162e0c2a03f67c4559854e20a",
+    "semantic_hash": "fae5d1e162e0c2a03f67c4559854e20a"
   },
   "docs/MaturityModels/arsanjani-genai-maturity.md": {
-    "mtime": 1785614337.460962,
-    "seen": 1793680607.450159,
-    "ast_hash": "acadac2a84b33757ec1bbc80f677437a",
-    "semantic_hash": "acadac2a84b33757ec1bbc80f677437a"
+    "mtime": 1798225477.689209,
+    "ast_hash": "f765e3d442d587396037c37f2c0812b8",
+    "semantic_hash": "f765e3d442d587396037c37f2c0812b8"
   },
   "docs/MaturityModels/aws-genai.md": {
-    "mtime": 1785614337.4611645,
-    "seen": 1793680607.45016,
-    "ast_hash": "a77e07d6bd328abf23965c8f9b2906a7",
-    "semantic_hash": "a77e07d6bd328abf23965c8f9b2906a7"
+    "mtime": 1798225477.6898425,
+    "ast_hash": "afdf98237744a7daf7d1ad512326d2ca",
+    "semantic_hash": "afdf98237744a7daf7d1ad512326d2ca"
   },
   "docs/MaturityModels/aws.md": {
-    "mtime": 1785614337.4613264,
-    "seen": 1793680607.45016,
-    "ast_hash": "ed53ec381103b16128e8457406497e5d",
-    "semantic_hash": "ed53ec381103b16128e8457406497e5d"
+    "mtime": 1798225477.6904404,
+    "ast_hash": "5cfc9b437696c735e329594806f66a77",
+    "semantic_hash": "5cfc9b437696c735e329594806f66a77"
   },
   "docs/MaturityModels/gartner.md": {
-    "mtime": 1785614337.461514,
-    "seen": 1793680607.45016,
-    "ast_hash": "c3836db000f6a3a022a91bd97b41f01f",
-    "semantic_hash": "c3836db000f6a3a022a91bd97b41f01f"
+    "mtime": 1798225477.6907876,
+    "ast_hash": "2190a2a00bc21f9e9fad77ab286e2f37",
+    "semantic_hash": "2190a2a00bc21f9e9fad77ab286e2f37"
   },
   "docs/MaturityModels/google.md": {
-    "mtime": 1785614337.4618137,
-    "seen": 1793680607.450161,
-    "ast_hash": "2e8fa19d27e6848fd1aa8526f2f2c51d",
-    "semantic_hash": "2e8fa19d27e6848fd1aa8526f2f2c51d"
+    "mtime": 1798225477.691293,
+    "ast_hash": "381fd72126311009b9ef659fb383b680",
+    "semantic_hash": "381fd72126311009b9ef659fb383b680"
   },
   "docs/MaturityModels/idc.md": {
-    "mtime": 1785614337.4620242,
-    "seen": 1793680607.450161,
-    "ast_hash": "d28a405c967c0a6d07c629ac5ec83a94",
-    "semantic_hash": "d28a405c967c0a6d07c629ac5ec83a94"
+    "mtime": 1798225477.691293,
+    "ast_hash": "eb2e8b2230c53a228916e97bcb82b5ce",
+    "semantic_hash": "eb2e8b2230c53a228916e97bcb82b5ce"
   },
   "docs/Observability/Readme.md": {
-    "mtime": 1793135542.8777642,
-    "seen": 1793680607.450161,
-    "ast_hash": "15d7b51470bbdc4caa517ab67d5997fc",
-    "semantic_hash": "15d7b51470bbdc4caa517ab67d5997fc"
+    "mtime": 1798225477.6923,
+    "ast_hash": "4a90a6bb929b4eebfad86c63d1cf6bbf",
+    "semantic_hash": "4a90a6bb929b4eebfad86c63d1cf6bbf"
   },
   "docs/Observability/goals.md": {
-    "mtime": 1785614337.4626272,
-    "seen": 1793680607.450162,
-    "ast_hash": "930cc6f465fa9c5b5be8cbadcfe3adce",
-    "semantic_hash": "930cc6f465fa9c5b5be8cbadcfe3adce"
+    "mtime": 1798225477.6923,
+    "ast_hash": "5337147d9985bb5074524a43087b74f3",
+    "semantic_hash": "5337147d9985bb5074524a43087b74f3"
   },
   "docs/Observability/solutions.md": {
-    "mtime": 1789335992.4296393,
-    "seen": 1793680607.450162,
-    "ast_hash": "0f8727f69d7d3bf7e605680be9dbefee",
-    "semantic_hash": "0f8727f69d7d3bf7e605680be9dbefee"
+    "mtime": 1798225477.6937802,
+    "ast_hash": "a333720c260abb7bc14c200781ef81e2",
+    "semantic_hash": "a333720c260abb7bc14c200781ef81e2"
   },
   "docs/Observability/tech-radar.md": {
-    "mtime": 1785614337.492304,
-    "seen": 1793680607.450163,
-    "ast_hash": "9790eb0993fcd6e96e8e5e8cd1440f96",
-    "semantic_hash": "9790eb0993fcd6e96e8e5e8cd1440f96"
+    "mtime": 1798225477.6937802,
+    "ast_hash": "2ec124ad8237b74e447070173ecbfc4a",
+    "semantic_hash": "2ec124ad8237b74e447070173ecbfc4a"
   },
   "docs/ProductionBestPractices/README.md": {
-    "mtime": 1793135542.87817,
-    "seen": 1793680607.450163,
-    "ast_hash": "0b9645b2d9a784502fe11c7cc6c0e320",
-    "semantic_hash": "0b9645b2d9a784502fe11c7cc6c0e320"
+    "mtime": 1798225477.6945138,
+    "ast_hash": "5b5a9d4b110677703dfcd9f82cfdf0a2",
+    "semantic_hash": "5b5a9d4b110677703dfcd9f82cfdf0a2"
   },
   "docs/ProductionBestPractices/context-engineering.md": {
-    "mtime": 1793202616.7082958,
-    "seen": 1793680607.450163,
-    "ast_hash": "c7328c6d01916a3f0c672d8858a7d995",
-    "semantic_hash": "c7328c6d01916a3f0c672d8858a7d995"
+    "mtime": 1798225477.69502,
+    "ast_hash": "093bb1f879b9687789c1d28c77cd9055",
+    "semantic_hash": "093bb1f879b9687789c1d28c77cd9055"
   },
   "docs/ProductionBestPractices/cost-management.md": {
-    "mtime": 1793135542.8786528,
-    "seen": 1793680607.450164,
-    "ast_hash": "de8f7fee38ab015122ad40a5fe9fdea4",
-    "semantic_hash": "de8f7fee38ab015122ad40a5fe9fdea4"
+    "mtime": 1798225477.6960266,
+    "ast_hash": "d07373f91d8e4008520a756adb975e39",
+    "semantic_hash": "d07373f91d8e4008520a756adb975e39"
   },
   "docs/ProductionBestPractices/deployment.md": {
-    "mtime": 1793202006.5960207,
-    "seen": 1793680607.450164,
-    "ast_hash": "5d94a68486ab574bae9701df6f96f939",
-    "semantic_hash": "5d94a68486ab574bae9701df6f96f939"
+    "mtime": 1798225477.6960266,
+    "ast_hash": "1712c753726bc0f3e16677658813aa87",
+    "semantic_hash": "1712c753726bc0f3e16677658813aa87"
   },
   "docs/ProductionBestPractices/observability.md": {
-    "mtime": 1793135542.8793314,
-    "seen": 1793680607.450164,
-    "ast_hash": "172b109b8b3cc0d9d4faa5a36f2ecd01",
-    "semantic_hash": "172b109b8b3cc0d9d4faa5a36f2ecd01"
+    "mtime": 1798225477.6970272,
+    "ast_hash": "bf53e660a2316e7e9d6988a2dbd05911",
+    "semantic_hash": "bf53e660a2316e7e9d6988a2dbd05911"
   },
   "docs/ProductionBestPractices/security.md": {
-    "mtime": 1793202030.2419393,
-    "seen": 1793680607.450165,
-    "ast_hash": "4f177f1f5c98dbd7bdb0715f6c5323c9",
-    "semantic_hash": "4f177f1f5c98dbd7bdb0715f6c5323c9"
+    "mtime": 1798225477.6970272,
+    "ast_hash": "599dde60e6b642e1430c48739d0045de",
+    "semantic_hash": "599dde60e6b642e1430c48739d0045de"
   },
   "docs/ProductionBestPractices/state-memory.md": {
-    "mtime": 1793202050.3910985,
-    "seen": 1793680607.450165,
-    "ast_hash": "985db3f63d636bc7d9cd3a1839ce5a8c",
-    "semantic_hash": "985db3f63d636bc7d9cd3a1839ce5a8c"
+    "mtime": 1798225477.698027,
+    "ast_hash": "a5134ac965fec79a58c4b1707bd1e6e3",
+    "semantic_hash": "a5134ac965fec79a58c4b1707bd1e6e3"
   },
   "docs/ProductionBestPractices/testing-evaluations.md": {
-    "mtime": 1793202620.5352423,
-    "seen": 1793680607.450165,
-    "ast_hash": "8ca4c68a651b0b197b40f63222836796",
-    "semantic_hash": "8ca4c68a651b0b197b40f63222836796"
+    "mtime": 1798225477.698027,
+    "ast_hash": "a4d96d5f026393595f9012d7a03174a3",
+    "semantic_hash": "a4d96d5f026393595f9012d7a03174a3"
   },
   "docs/PromptEngineering/README.md": {
-    "mtime": 1789326866.2794917,
-    "seen": 1793680607.450166,
-    "ast_hash": "94d59ef23a6f85455c1a060b89bbecc1",
-    "semantic_hash": "94d59ef23a6f85455c1a060b89bbecc1"
+    "mtime": 1798225477.6990273,
+    "ast_hash": "d44be611572222a9bd451fc890502725",
+    "semantic_hash": "d44be611572222a9bd451fc890502725"
   },
   "docs/PromptEngineering/gepa.md": {
-    "mtime": 1785614337.4665735,
-    "seen": 1793680607.450166,
-    "ast_hash": "f93db1cf51b6c72ce1456ba6a80c3d1d",
-    "semantic_hash": "f93db1cf51b6c72ce1456ba6a80c3d1d"
+    "mtime": 1798225477.699533,
+    "ast_hash": "3891cfd04597014361b07158ad6e2afd",
+    "semantic_hash": "3891cfd04597014361b07158ad6e2afd"
   },
   "docs/PromptEngineering/skillopt.md": {
-    "mtime": 1785621467.0229428,
-    "seen": 1793680607.450166,
-    "ast_hash": "bdf83427a3c950aa39a2de0c9835cd84",
-    "semantic_hash": "bdf83427a3c950aa39a2de0c9835cd84"
+    "mtime": 1798225477.699533,
+    "ast_hash": "2300ffce52068d51c9a3134ed4c65966",
+    "semantic_hash": "2300ffce52068d51c9a3134ed4c65966"
   },
   "docs/RAG/Readme.md": {
-    "mtime": 1793386732.7450664,
-    "seen": 1793680607.450167,
-    "ast_hash": "24f48a5a6a88ca9f380b178351f0f4ae",
-    "semantic_hash": "24f48a5a6a88ca9f380b178351f0f4ae"
+    "mtime": 1798225477.7015395,
+    "ast_hash": "1f38805062fe89e44771daa099780f74",
+    "semantic_hash": "1f38805062fe89e44771daa099780f74"
   },
   "docs/RAG/search-as-code.md": {
-    "mtime": 1785614337.4676478,
-    "seen": 1793680607.450167,
-    "ast_hash": "09d691af208201d08fdbc989896a672e",
-    "semantic_hash": "09d691af208201d08fdbc989896a672e"
+    "mtime": 1798225477.70254,
+    "ast_hash": "2cdd946194e916c866ede29c2ebfb995",
+    "semantic_hash": "2cdd946194e916c866ede29c2ebfb995"
   },
   "docs/ReferenceArchitecture/README.md": {
-    "mtime": 1785614337.4680371,
-    "seen": 1793680607.4501681,
-    "ast_hash": "042205ac18e27d62265f3753fa2c2497",
-    "semantic_hash": "042205ac18e27d62265f3753fa2c2497"
+    "mtime": 1798225477.70254,
+    "ast_hash": "3296b2b18f18fddaa3a486ebd43127d2",
+    "semantic_hash": "3296b2b18f18fddaa3a486ebd43127d2"
   },
   "docs/ReferenceArchitecture/agent0.md": {
-    "mtime": 1785614337.4683156,
-    "seen": 1793680607.4501681,
-    "ast_hash": "5b8989ea39de4a31903903ce0317f0a7",
-    "semantic_hash": "5b8989ea39de4a31903903ce0317f0a7"
+    "mtime": 1798225477.70254,
+    "ast_hash": "97cbcc59ddf7a1a31a6eab6261f0f4c1",
+    "semantic_hash": "97cbcc59ddf7a1a31a6eab6261f0f4c1"
   },
   "docs/ReferenceArchitecture/ai-assistant-architecture.md": {
-    "mtime": 1785614337.468691,
-    "seen": 1793680607.450169,
-    "ast_hash": "43f2f377243573b5197ce2974384291b",
-    "semantic_hash": "43f2f377243573b5197ce2974384291b"
+    "mtime": 1798225477.7035396,
+    "ast_hash": "abe74cb77e4ef577bc60da9941355a8f",
+    "semantic_hash": "abe74cb77e4ef577bc60da9941355a8f"
   },
   "docs/ReferenceArchitecture/ai-assistant.md": {
-    "mtime": 1785614337.4690225,
-    "seen": 1793680607.450169,
-    "ast_hash": "d8a63940372aed1dc13ffe6cc556f102",
-    "semantic_hash": "d8a63940372aed1dc13ffe6cc556f102"
+    "mtime": 1798225477.7035396,
+    "ast_hash": "125d23f6e07a5d82ae7d6be446db6573",
+    "semantic_hash": "125d23f6e07a5d82ae7d6be446db6573"
   },
   "docs/ReferenceArchitecture/ai-automation.md": {
-    "mtime": 1785614337.4693627,
-    "seen": 1793680607.450169,
-    "ast_hash": "ba81bd6c59d0b6eef66340dd01e2948e",
-    "semantic_hash": "ba81bd6c59d0b6eef66340dd01e2948e"
+    "mtime": 1798225477.7045398,
+    "ast_hash": "759f6a52d1b465f52289301130a665e0",
+    "semantic_hash": "759f6a52d1b465f52289301130a665e0"
   },
   "docs/ReferenceArchitecture/ai-engineering-architecture.md": {
-    "mtime": 1785614337.469626,
-    "seen": 1793680607.45017,
-    "ast_hash": "aae1fb027840320117c6697736423754",
-    "semantic_hash": "aae1fb027840320117c6697736423754"
+    "mtime": 1798225477.7045398,
+    "ast_hash": "3cb01641f404199dfb26fb11cbd85caa",
+    "semantic_hash": "3cb01641f404199dfb26fb11cbd85caa"
   },
   "docs/ReferenceArchitecture/langmanus.md": {
-    "mtime": 1785614337.469948,
-    "seen": 1793680607.45017,
-    "ast_hash": "78643a0fada3addd13b2721c9e5b0545",
-    "semantic_hash": "78643a0fada3addd13b2721c9e5b0545"
+    "mtime": 1798225477.7055395,
+    "ast_hash": "04e9d1f5184334eecf5e71b115a41933",
+    "semantic_hash": "04e9d1f5184334eecf5e71b115a41933"
   },
   "docs/ReferenceArchitecture/rag-architecture.md": {
-    "mtime": 1793135542.8808594,
-    "seen": 1793680607.450171,
-    "ast_hash": "464d05899b1f34bfb164dc35f7e9f252",
-    "semantic_hash": "464d05899b1f34bfb164dc35f7e9f252"
+    "mtime": 1798225477.7055395,
+    "ast_hash": "021e05b374516f583f3063e0e83ab478",
+    "semantic_hash": "021e05b374516f583f3063e0e83ab478"
   },
   "docs/ReferenceArchitecture/self-learning-agents.md": {
-    "mtime": 1789326866.2800517,
-    "seen": 1793680607.450171,
-    "ast_hash": "223ebe11a6f374597135744d6f01d935",
-    "semantic_hash": "223ebe11a6f374597135744d6f01d935"
+    "mtime": 1798225477.706854,
+    "ast_hash": "d1fadb9ea3ac5c735dba3487e651c40d",
+    "semantic_hash": "d1fadb9ea3ac5c735dba3487e651c40d"
   },
   "docs/ReferenceArchitecture/specialized-blueprints.md": {
-    "mtime": 1785614337.4708407,
-    "seen": 1793680607.450171,
-    "ast_hash": "feeb15361a0f857ae4a9fb57e12bd937",
-    "semantic_hash": "feeb15361a0f857ae4a9fb57e12bd937"
+    "mtime": 1798225477.706854,
+    "ast_hash": "26aed013aee553f51bcaaf6492fcea87",
+    "semantic_hash": "26aed013aee553f51bcaaf6492fcea87"
   },
   "docs/SecurityFrameworks/Readme.md": {
-    "mtime": 1789326866.280751,
-    "seen": 1793680607.450172,
-    "ast_hash": "4deecd7ef6f3757d8da5061fa0cb1297",
-    "semantic_hash": "4deecd7ef6f3757d8da5061fa0cb1297"
+    "mtime": 1798225477.707857,
+    "ast_hash": "0ae6d4ee47dc1dfd901ac525e4060466",
+    "semantic_hash": "0ae6d4ee47dc1dfd901ac525e4060466"
   },
   "docs/SecurityFrameworks/agent-governance-toolkit.md": {
-    "mtime": 1793135542.8811278,
-    "seen": 1793680607.450172,
-    "ast_hash": "d80fd39fc7806e8dc32e000176189aef",
-    "semantic_hash": "d80fd39fc7806e8dc32e000176189aef"
+    "mtime": 1798225477.707857,
+    "ast_hash": "1bba6802ae6f153e578e5597cbd19a93",
+    "semantic_hash": "1bba6802ae6f153e578e5597cbd19a93"
   },
   "docs/SecurityFrameworks/agent-sandboxing.md": {
-    "mtime": 1793135542.8816867,
-    "seen": 1793680607.450173,
-    "ast_hash": "c444cd99056330791b2a6cbe3f5f308e",
-    "semantic_hash": "c444cd99056330791b2a6cbe3f5f308e"
+    "mtime": 1798225477.708857,
+    "ast_hash": "fcf8ffcac393edba391a0729150bd2cd",
+    "semantic_hash": "fcf8ffcac393edba391a0729150bd2cd"
   },
   "docs/SecurityFrameworks/agentic-ai-red-teaming-guide.md": {
-    "mtime": 1789326866.2821307,
-    "seen": 1793680607.450173,
-    "ast_hash": "494e25a4c272907c618d3ca475fdfa15",
-    "semantic_hash": "494e25a4c272907c618d3ca475fdfa15"
+    "mtime": 1798225477.709856,
+    "ast_hash": "17799bf635b9c4e8a48e3470aec2f4d6",
+    "semantic_hash": "17799bf635b9c4e8a48e3470aec2f4d6"
   },
   "docs/SecurityFrameworks/anthropic-sandbox-runtime.md": {
-    "mtime": 1793135542.8819566,
-    "seen": 1793680607.4501739,
-    "ast_hash": "fb84843516ed89d1eb76f966f58e5519",
-    "semantic_hash": "fb84843516ed89d1eb76f966f58e5519"
+    "mtime": 1798225477.709856,
+    "ast_hash": "c3ee92aa947fe80c49627ed27ec0aa65",
+    "semantic_hash": "c3ee92aa947fe80c49627ed27ec0aa65"
   },
   "docs/SecurityFrameworks/google-saif.md": {
-    "mtime": 1785614337.4731464,
-    "seen": 1793680607.4501739,
-    "ast_hash": "50d4d0a0b44ab9d373c143aba2bd0766",
-    "semantic_hash": "50d4d0a0b44ab9d373c143aba2bd0766"
+    "mtime": 1798225477.7108552,
+    "ast_hash": "f33766b4ae86ae86a2e173618fe7c2f1",
+    "semantic_hash": "f33766b4ae86ae86a2e173618fe7c2f1"
   },
   "docs/SecurityFrameworks/learn-prompt-hacking.md": {
-    "mtime": 1789326866.2824283,
-    "seen": 1793680607.450175,
-    "ast_hash": "f2f8283c54dffd06388b0c3a6f0a63e4",
-    "semantic_hash": "f2f8283c54dffd06388b0c3a6f0a63e4"
+    "mtime": 1798225477.7108552,
+    "ast_hash": "ab3aacc300318cc994a6784bdfdbcdd9",
+    "semantic_hash": "ab3aacc300318cc994a6784bdfdbcdd9"
   },
   "docs/SecurityFrameworks/nist-ai-rmf.md": {
-    "mtime": 1789337184.2943065,
-    "seen": 1793680607.450175,
-    "ast_hash": "60ecb67f0a78ae1ef56da4c4a32c4253",
-    "semantic_hash": "60ecb67f0a78ae1ef56da4c4a32c4253"
+    "mtime": 1798225477.711856,
+    "ast_hash": "5b5d6f335b273873e3a32ff76ac249fd",
+    "semantic_hash": "5b5d6f335b273873e3a32ff76ac249fd"
   },
   "docs/SecurityFrameworks/skill-scanners.md": {
-    "mtime": 1785614337.4738824,
-    "seen": 1793680607.450175,
-    "ast_hash": "84ad48b1bcfb693c3ffdb6e673e6fb21",
-    "semantic_hash": "84ad48b1bcfb693c3ffdb6e673e6fb21"
+    "mtime": 1798225477.7128568,
+    "ast_hash": "e4378bd8d143b16c3c9eb041de5019ac",
+    "semantic_hash": "e4378bd8d143b16c3c9eb041de5019ac"
   },
   "docs/Standards/README.md": {
-    "mtime": 1789328499.2761652,
-    "seen": 1789331742.2407749,
-    "ast_hash": "3ef04c43bf98699c7c2834336e315c53",
-    "semantic_hash": "3ef04c43bf98699c7c2834336e315c53"
+    "mtime": 1798225477.7183561,
+    "ast_hash": "f25363e1252f800794ed714c33c32d93",
+    "semantic_hash": "f25363e1252f800794ed714c33c32d93"
   },
   "docs/Standards/agent-client-protocol.md": {
-    "mtime": 1789339284.2816331,
-    "seen": 1793680607.45018,
-    "ast_hash": "fb7a9e232649380d3e286b9129eeaa86",
-    "semantic_hash": "fb7a9e232649380d3e286b9129eeaa86"
+    "mtime": 1798225477.7193604,
+    "ast_hash": "b441f42ee569d1f6c009d7ea4f94515f",
+    "semantic_hash": "b441f42ee569d1f6c009d7ea4f94515f"
   },
   "docs/Standards/agent2agent.md": {
-    "mtime": 1785614337.4747431,
-    "seen": 1793680607.45018,
-    "ast_hash": "f2078b68b87ac5713c29cbef3568fde3",
-    "semantic_hash": "f2078b68b87ac5713c29cbef3568fde3"
+    "mtime": 1798225477.7193604,
+    "ast_hash": "e122e7d7aae7950424b1c2985ebe5fbd",
+    "semantic_hash": "e122e7d7aae7950424b1c2985ebe5fbd"
   },
   "docs/Standards/agentic-ai-foundation.md": {
-    "mtime": 1789328519.4017797,
-    "seen": 1793680607.45018,
-    "ast_hash": "26beb75bc2c721d5e1c46f9b7b7abbca",
-    "semantic_hash": "26beb75bc2c721d5e1c46f9b7b7abbca"
+    "mtime": 1798225477.72036,
+    "ast_hash": "76c8acfb086ed180a9f923e9be8a988d",
+    "semantic_hash": "76c8acfb086ed180a9f923e9be8a988d"
   },
   "docs/Standards/agents-md.md": {
-    "mtime": 1785614337.4754403,
-    "seen": 1793680607.450181,
-    "ast_hash": "7a944b888184ccdf01dbd8c925828f0d",
-    "semantic_hash": "7a944b888184ccdf01dbd8c925828f0d"
+    "mtime": 1798225477.72036,
+    "ast_hash": "dbe63089bcccd062ea91d98f6561801f",
+    "semantic_hash": "dbe63089bcccd062ea91d98f6561801f"
   },
   "docs/Standards/aidlc.md": {
-    "mtime": 1793135542.8833544,
-    "seen": 1793680607.450181,
-    "ast_hash": "dedfd63e8d6803b857d6d04983a30649",
-    "semantic_hash": "dedfd63e8d6803b857d6d04983a30649"
+    "mtime": 1798225477.7213602,
+    "ast_hash": "340f05b4cb1af971baa709c4c6f5921c",
+    "semantic_hash": "340f05b4cb1af971baa709c4c6f5921c"
   },
   "docs/Standards/csa.md": {
-    "mtime": 1785614337.4761426,
-    "seen": 1793680607.450181,
-    "ast_hash": "da3bebc77259b09977b5cd07c1212a68",
-    "semantic_hash": "da3bebc77259b09977b5cd07c1212a68"
+    "mtime": 1798225477.7213602,
+    "ast_hash": "f0189fe4f0da1c11950417efd7b8f1c4",
+    "semantic_hash": "f0189fe4f0da1c11950417efd7b8f1c4"
   },
   "docs/Standards/k8s-agent-sandbox.md": {
-    "mtime": 1793135542.8836043,
-    "seen": 1793680607.450182,
-    "ast_hash": "5b125c6449c992a854678f2f860a2a24",
-    "semantic_hash": "5b125c6449c992a854678f2f860a2a24"
+    "mtime": 1798225477.72236,
+    "ast_hash": "bbf785e0c6d1746c16eed4cf5b7b4bf4",
+    "semantic_hash": "bbf785e0c6d1746c16eed4cf5b7b4bf4"
   },
   "docs/Standards/mcp.md": {
-    "mtime": 1785614337.4765782,
-    "seen": 1793680607.450182,
-    "ast_hash": "f7813ad66efc0f2f0632523367e4fd59",
-    "semantic_hash": "f7813ad66efc0f2f0632523367e4fd59"
+    "mtime": 1798225477.7233603,
+    "ast_hash": "29e590d7804596e8a56b61ff20d7cdc9",
+    "semantic_hash": "29e590d7804596e8a56b61ff20d7cdc9"
   },
   "docs/Standards/open-knowledge-format.md": {
-    "mtime": 1785614337.47679,
-    "seen": 1793680607.450183,
-    "ast_hash": "bec406ed0d33f5d83c48526fb4312398",
-    "semantic_hash": "bec406ed0d33f5d83c48526fb4312398"
+    "mtime": 1798225477.72436,
+    "ast_hash": "4b3c675605c8474beb7f21c52aff7c9c",
+    "semantic_hash": "4b3c675605c8474beb7f21c52aff7c9c"
   },
   "docs/Standards/openspec.md": {
-    "mtime": 1793135542.8844738,
-    "seen": 1793680607.450183,
-    "ast_hash": "15f35325dbe0c1a2be919fdd2d353664",
-    "semantic_hash": "15f35325dbe0c1a2be919fdd2d353664"
+    "mtime": 1798225477.72536,
+    "ast_hash": "ae1a50e9b67a979362072058860def00",
+    "semantic_hash": "ae1a50e9b67a979362072058860def00"
   },
   "docs/Standards/skills.md": {
-    "mtime": 1793135542.8848157,
-    "seen": 1793680607.4501839,
-    "ast_hash": "c2740656b924c7f544f129007656b1c8",
-    "semantic_hash": "c2740656b924c7f544f129007656b1c8"
+    "mtime": 1798225477.72536,
+    "ast_hash": "137a4d66601a2f90d001629092a0f180",
+    "semantic_hash": "137a4d66601a2f90d001629092a0f180"
   },
   "docs/Wizard/README.md": {
-    "mtime": 1785614337.4776142,
-    "seen": 1793680607.450185,
-    "ast_hash": "884d90f2b11ac9bbf868916f27b99434",
-    "semantic_hash": "884d90f2b11ac9bbf868916f27b99434"
+    "mtime": 1798225477.72636,
+    "ast_hash": "f30debd5ec9ef05f0466b4417c8d3313",
+    "semantic_hash": "f30debd5ec9ef05f0466b4417c8d3313"
   },
   "docs/WorkflowBuilders/README.md": {
-    "mtime": 1785614337.4778397,
-    "seen": 1793680607.450185,
-    "ast_hash": "003201f58e4954426691d6bc0cd6ba9d",
-    "semantic_hash": "003201f58e4954426691d6bc0cd6ba9d"
+    "mtime": 1798225477.72736,
+    "ast_hash": "ee09ca561b4c2c8d601a8e1d60be147f",
+    "semantic_hash": "ee09ca561b4c2c8d601a8e1d60be147f"
   },
   "docs/WorkflowBuilders/business-process.md": {
-    "mtime": 1785614337.4783514,
-    "seen": 1793680607.450185,
-    "ast_hash": "ed9bef1de96046a7fca8fdc3fccf5a69",
-    "semantic_hash": "ed9bef1de96046a7fca8fdc3fccf5a69"
+    "mtime": 1798225477.7283602,
+    "ast_hash": "07eec1acf2c491eed3a5437b8d23adb9",
+    "semantic_hash": "07eec1acf2c491eed3a5437b8d23adb9"
   },
   "docs/WorkflowBuilders/claude-orchestration-guide.md": {
-    "mtime": 1785614337.478579,
-    "seen": 1793680607.450186,
-    "ast_hash": "462e2bbe09feefc6e94953e0944d3101",
-    "semantic_hash": "462e2bbe09feefc6e94953e0944d3101"
+    "mtime": 1798225477.7286856,
+    "ast_hash": "2bb7b6d79e27053378984b08a5e42404",
+    "semantic_hash": "2bb7b6d79e27053378984b08a5e42404"
   },
   "docs/WorkflowBuilders/dynamic-workflows.md": {
-    "mtime": 1785614337.4788177,
-    "seen": 1793680607.450186,
-    "ast_hash": "0db45d95302506a276a0039ff981bfa8",
-    "semantic_hash": "0db45d95302506a276a0039ff981bfa8"
+    "mtime": 1798225477.7291882,
+    "ast_hash": "0cfc77f108c878380584f3ff9869c83a",
+    "semantic_hash": "0cfc77f108c878380584f3ff9869c83a"
   },
   "docs/WorkflowBuilders/open-source.md": {
-    "mtime": 1785614337.4792414,
-    "seen": 1793680607.450186,
-    "ast_hash": "af740279cb69e432597f910a94ad37a4",
-    "semantic_hash": "af740279cb69e432597f910a94ad37a4"
+    "mtime": 1798225477.7297242,
+    "ast_hash": "470d3ff8ae47e71fb4eb0486d8233ac6",
+    "semantic_hash": "470d3ff8ae47e71fb4eb0486d8233ac6"
   },
   "docs/WorkflowBuilders/orchestration.md": {
-    "mtime": 1785614337.4795685,
-    "seen": 1793680607.450187,
-    "ast_hash": "8be2511fdcdc8f64159601c74a35381e",
-    "semantic_hash": "8be2511fdcdc8f64159601c74a35381e"
+    "mtime": 1798225477.7302718,
+    "ast_hash": "41897f0270ebb7e843d8a5c7f9b72faf",
+    "semantic_hash": "41897f0270ebb7e843d8a5c7f9b72faf"
   },
   "docs/WorkflowBuilders/self-hosted.md": {
-    "mtime": 1785614337.4799395,
-    "seen": 1793680607.450187,
-    "ast_hash": "3e4ec24487689b985b32abed07f925ba",
-    "semantic_hash": "3e4ec24487689b985b32abed07f925ba"
+    "mtime": 1798225477.7306285,
+    "ast_hash": "6dab5653360bf101f8fe541466fe647d",
+    "semantic_hash": "6dab5653360bf101f8fe541466fe647d"
   },
   "docs/graph.md": {
-    "mtime": 1778467981.9652877,
-    "seen": 1793680607.450187,
-    "ast_hash": "2a67837bdab56dfb36a7065ee9a72d97",
-    "semantic_hash": "2a67837bdab56dfb36a7065ee9a72d97"
+    "mtime": 1798225478.0306392,
+    "ast_hash": "75d5e876606bcd5de6dcd9b0cfba63ab",
+    "semantic_hash": "75d5e876606bcd5de6dcd9b0cfba63ab"
   },
   "docs/index.md": {
-    "mtime": 1793202113.860457,
-    "seen": 1793680607.450188,
-    "ast_hash": "a7e4e5ae4821a2bba8198a32a77868c0",
-    "semantic_hash": "a7e4e5ae4821a2bba8198a32a77868c0"
+    "mtime": 1798225478.0316386,
+    "ast_hash": "598d308435ce212602b143bf85d681d1",
+    "semantic_hash": "598d308435ce212602b143bf85d681d1"
   },
   "docs/ingest-log.md": {
-    "mtime": 1793373472.260394,
-    "seen": 1793680607.450188,
-    "ast_hash": "3f4442fdf77cfc440d979b2ff8c1273e",
-    "semantic_hash": "3f4442fdf77cfc440d979b2ff8c1273e"
+    "mtime": 1798225478.0346453,
+    "ast_hash": "8fce1b7ad95f1ad904e13bd2f8063e5c",
+    "semantic_hash": "8fce1b7ad95f1ad904e13bd2f8063e5c"
   },
   "mkdocs.yml": {
-    "mtime": 1793386722.4143174,
-    "seen": 1793680607.45019,
-    "ast_hash": "ec968f4469424e57b3938e77500da46c",
-    "semantic_hash": "ec968f4469424e57b3938e77500da46c"
+    "mtime": 1798225478.0509877,
+    "ast_hash": "f9a0b91581242e552b102d2eda33a36f",
+    "semantic_hash": "f9a0b91581242e552b102d2eda33a36f"
   },
   ".readthedocs.yaml": {
-    "mtime": 1766705874.6242354,
-    "seen": 1793680607.450109,
-    "ast_hash": "3c20250d5440eb1b7be5ce4ca59186b6",
-    "semantic_hash": "3c20250d5440eb1b7be5ce4ca59186b6"
+    "mtime": 1798225477.622929,
+    "ast_hash": "c166bb1e3cab3504147edc7e0954ae69",
+    "semantic_hash": "c166bb1e3cab3504147edc7e0954ae69"
   },
   "docs/AIGovernance/overview.md": {
-    "mtime": 1785614337.4244099,
-    "seen": 1793680607.450114,
-    "ast_hash": "4ac689994e0fb4736c8d610bf5681845",
-    "semantic_hash": "4ac689994e0fb4736c8d610bf5681845"
+    "mtime": 1798225477.6311147,
+    "ast_hash": "8f2d4e6844602eff074d867cc40e5629",
+    "semantic_hash": "8f2d4e6844602eff074d867cc40e5629"
   },
   "docs/AgentHarness/harness-engineering.md": {
-    "mtime": 1793135542.8714561,
-    "seen": 1793680607.450115,
-    "ast_hash": "1814a4d8ad1ec438a3c4cdc4138d3776",
-    "semantic_hash": "1814a4d8ad1ec438a3c4cdc4138d3776"
+    "mtime": 1798225477.6331575,
+    "ast_hash": "d8fa37a0b8ad584a259cdb0f3bf4748e",
+    "semantic_hash": "d8fa37a0b8ad584a259cdb0f3bf4748e"
   },
   "docs/Observability/otel-genai-conventions.md": {
-    "mtime": 1789328445.735154,
-    "seen": 1793680607.450162,
-    "ast_hash": "d09a55d430e896467426923665d97884",
-    "semantic_hash": "d09a55d430e896467426923665d97884"
+    "mtime": 1798225477.6932745,
+    "ast_hash": "25d672fae83086ecc945bab28078dc80",
+    "semantic_hash": "25d672fae83086ecc945bab28078dc80"
   },
   "docs/Standards/design-md.md": {
-    "mtime": 1789328379.0729957,
-    "seen": 1793680607.450181,
-    "ast_hash": "560b698bf220fc9e16de2db39107abfc",
-    "semantic_hash": "560b698bf220fc9e16de2db39107abfc"
+    "mtime": 1798225477.72236,
+    "ast_hash": "55a95133479b84cb3211e31bdf110ad3",
+    "semantic_hash": "55a95133479b84cb3211e31bdf110ad3"
   },
   "docs/Standards/nist-ai-agent-standards.md": {
-    "mtime": 1793135542.8839238,
-    "seen": 1793680607.450182,
-    "ast_hash": "a679340e802083138aee8144229844a3",
-    "semantic_hash": "a679340e802083138aee8144229844a3"
+    "mtime": 1798225477.7233603,
+    "ast_hash": "45c2697798bc62822b77eac30b975864",
+    "semantic_hash": "45c2697798bc62822b77eac30b975864"
   },
   "docs/Standards/w3c-agent-protocol.md": {
-    "mtime": 1789328348.8662748,
-    "seen": 1793680607.4501839,
-    "ast_hash": "e10a53b6a22235e29abe18f5bcb8a814",
-    "semantic_hash": "e10a53b6a22235e29abe18f5bcb8a814"
+    "mtime": 1798225477.72636,
+    "ast_hash": "e5b639aa0f5cee7648e01633890dd163",
+    "semantic_hash": "e5b639aa0f5cee7648e01633890dd163"
   },
   "docs/log.md": {
-    "mtime": 1793386745.2558641,
-    "seen": 1793680607.450188,
-    "ast_hash": "d11cebcb61cc801ce1a43734f664d204",
-    "semantic_hash": "d11cebcb61cc801ce1a43734f664d204"
+    "mtime": 1798225478.0356455,
+    "ast_hash": "35a611c8747dfae6a4bf70de64efe7a7",
+    "semantic_hash": "35a611c8747dfae6a4bf70de64efe7a7"
   },
   "llm-wiki.md": {
-    "mtime": 1777329165.980998,
-    "seen": 1793680607.450189,
-    "ast_hash": "7953122eebc7aca33db25cd86a89a19a",
-    "semantic_hash": "7953122eebc7aca33db25cd86a89a19a"
+    "mtime": 1798225478.0504732,
+    "ast_hash": "606c4161aeefa561caf79e4f40b10232",
+    "semantic_hash": "606c4161aeefa561caf79e4f40b10232"
   },
   "requirements.txt": {
-    "mtime": 1778467981.9670868,
-    "seen": 1793680607.45019,
-    "ast_hash": "009121db6c1cf6d885e6404e176084e0",
-    "semantic_hash": "009121db6c1cf6d885e6404e176084e0"
-  },
-  "docs/assets/graph-data.json": {
-    "mtime": 1777507744.6098926,
-    "seen": 1789331742.240758,
-    "ast_hash": "8790418c21dff6235c25404c75f4df96",
-    "semantic_hash": "8790418c21dff6235c25404c75f4df96"
+    "mtime": 1798225478.0515373,
+    "ast_hash": "63a8dce5bdcdde17d9bfeb5cc63c3d89",
+    "semantic_hash": "63a8dce5bdcdde17d9bfeb5cc63c3d89"
   },
   "docs/Concepts/README.md": {
-    "mtime": 1785614337.4520092,
-    "seen": 1789331742.240769,
-    "ast_hash": "b5af82a747715b699305319c69a2ad6e",
-    "semantic_hash": "b5af82a747715b699305319c69a2ad6e"
+    "mtime": 1798225477.6707036,
+    "ast_hash": "de42925fd3dc743f193a427e8a46c37b",
+    "semantic_hash": "de42925fd3dc743f193a427e8a46c37b"
   },
   "docs/Concepts/agent-foundational.md": {
-    "mtime": 1785614337.4525454,
-    "seen": 1789331742.240769,
-    "ast_hash": "27b8247c3178f7c461c765da786f552b",
-    "semantic_hash": "27b8247c3178f7c461c765da786f552b"
+    "mtime": 1798225477.6707036,
+    "ast_hash": "ef75a88d33673bc4b2fa29ebf6294a41",
+    "semantic_hash": "ef75a88d33673bc4b2fa29ebf6294a41"
   },
   "docs/Concepts/agent-types.md": {
-    "mtime": 1785614337.452826,
-    "seen": 1789331742.24077,
-    "ast_hash": "cc1ba161b300de0dd82fa64b86b6742a",
-    "semantic_hash": "cc1ba161b300de0dd82fa64b86b6742a"
+    "mtime": 1798225477.6717038,
+    "ast_hash": "ba2d4cc8c7d80aba2a9db798e9152d83",
+    "semantic_hash": "ba2d4cc8c7d80aba2a9db798e9152d83"
   },
   "docs/Concepts/ai-engineering.md": {
-    "mtime": 1785614337.4531457,
-    "seen": 1789331742.24077,
-    "ast_hash": "25a1d5b6c127d201ea5bd746e19da81b",
-    "semantic_hash": "25a1d5b6c127d201ea5bd746e19da81b"
+    "mtime": 1798225477.6717038,
+    "ast_hash": "677756a531d83584c2aad2c93dfa858a",
+    "semantic_hash": "677756a531d83584c2aad2c93dfa858a"
   },
   "docs/Concepts/ai-predictions-2026.md": {
-    "mtime": 1785614337.4533856,
-    "seen": 1789331742.240771,
-    "ast_hash": "40874a6f10abbe82d2b62ff114222e63",
-    "semantic_hash": "40874a6f10abbe82d2b62ff114222e63"
+    "mtime": 1798225477.6717038,
+    "ast_hash": "3a243ee87d90243c0b9cd9eca3be3872",
+    "semantic_hash": "3a243ee87d90243c0b9cd9eca3be3872"
   },
   "docs/Concepts/foundation-models.md": {
-    "mtime": 1793135542.8750985,
-    "seen": 1793680607.450146,
-    "ast_hash": "c9b55e9b730bc47a57ec2ddd334fb884",
-    "semantic_hash": "c9b55e9b730bc47a57ec2ddd334fb884"
+    "mtime": 1798225477.6727035,
+    "ast_hash": "2598441db935118249c1c17148f1e83c",
+    "semantic_hash": "2598441db935118249c1c17148f1e83c"
   },
   "docs/Concepts/references.md": {
-    "mtime": 1785614337.4540446,
-    "seen": 1789331742.240772,
-    "ast_hash": "ce872b2402105b9721db40836b3e7f77",
-    "semantic_hash": "ce872b2402105b9721db40836b3e7f77"
+    "mtime": 1798225477.6727035,
+    "ast_hash": "b07b2a5af0c1c2d66c8dd9bbc0039d51",
+    "semantic_hash": "b07b2a5af0c1c2d66c8dd9bbc0039d51"
   },
   "docs/DesignPatterns/Readme.md": {
-    "mtime": 1785614337.4570189,
-    "seen": 1789331742.2407732,
-    "ast_hash": "c56d1a5c9aa1cbccbd5985f1294d5b11",
-    "semantic_hash": "c56d1a5c9aa1cbccbd5985f1294d5b11"
+    "mtime": 1798225477.678103,
+    "ast_hash": "64e908662fa9a579e92330e86607e659",
+    "semantic_hash": "64e908662fa9a579e92330e86607e659"
   },
   "docs/DesignPatterns/gartner-patterns.md": {
-    "mtime": 1785614337.4580002,
-    "seen": 1789331742.2407732,
-    "ast_hash": "1af01df5fe597ccccc8dde0e94cbbc22",
-    "semantic_hash": "1af01df5fe597ccccc8dde0e94cbbc22"
+    "mtime": 1798225477.6795015,
+    "ast_hash": "4c50df67b9d27a435424f1dd1fef1e7a",
+    "semantic_hash": "4c50df67b9d27a435424f1dd1fef1e7a"
   },
   "docs/requirements.txt": {
-    "mtime": 1766705874.6310654,
-    "seen": 1789331742.2407749,
-    "ast_hash": "351162774c99fcfcc043538875d589f9",
-    "semantic_hash": "351162774c99fcfcc043538875d589f9"
+    "mtime": 1798225478.0356455,
+    "ast_hash": "58d1454849d83bda16a5f4049ec27cb1",
+    "semantic_hash": "58d1454849d83bda16a5f4049ec27cb1"
   },
   "docs/AICodingAgents/maxwell.md": {
-    "mtime": 1793135542.8709006,
-    "seen": 1793680607.450112,
-    "ast_hash": "231f84596e9db980c231027384efd1cb",
-    "semantic_hash": "231f84596e9db980c231027384efd1cb"
+    "mtime": 1798225477.6286886,
+    "ast_hash": "693f13ad910b896672f4dc75ed626657",
+    "semantic_hash": "693f13ad910b896672f4dc75ed626657"
   },
   "docs/AgentMemory/knowledge-graph-memory.md": {
-    "mtime": 1793386011.1255574,
-    "seen": 1793680607.450119,
-    "ast_hash": "6496b28ffd8b92edf6c67aaf81b3cc78",
-    "semantic_hash": "6496b28ffd8b92edf6c67aaf81b3cc78"
+    "mtime": 1798225477.6379435,
+    "ast_hash": "86da84c4fc4cd460e1c69bdfa5af1eae",
+    "semantic_hash": "86da84c4fc4cd460e1c69bdfa5af1eae"
   },
   "docs/AgentOps/ai-native-sdlc.md": {
-    "mtime": 1793135542.872569,
-    "seen": 1793680607.450121,
-    "ast_hash": "ea5b71ff21f547076e99241f4242d274",
-    "semantic_hash": "ea5b71ff21f547076e99241f4242d274"
+    "mtime": 1798225477.6418147,
+    "ast_hash": "48a647d1ee765ce90dcb96efa78caa97",
+    "semantic_hash": "48a647d1ee765ce90dcb96efa78caa97"
   },
   "docs/AgentPlatforms/agent-company-platforms.md": {
-    "mtime": 1789410857.0976949,
-    "seen": 1793680607.450123,
-    "ast_hash": "24aab8d973d6887ce438caed3e115158",
-    "semantic_hash": "24aab8d973d6887ce438caed3e115158"
+    "mtime": 1798225477.6434386,
+    "ast_hash": "f14f91830eb8db35b6bed4e3be3c0e07",
+    "semantic_hash": "f14f91830eb8db35b6bed4e3be3c0e07"
   },
   "docs/AgentPlatforms/agent-workforce-saas.md": {
-    "mtime": 1789410898.5563445,
-    "seen": 1793680607.450124,
-    "ast_hash": "df7c5ceb0bb8ec9db7ccf189bd838203",
-    "semantic_hash": "df7c5ceb0bb8ec9db7ccf189bd838203"
+    "mtime": 1798225477.644439,
+    "ast_hash": "d5b9ddbbdc69a001cbea9aef2d7400dc",
+    "semantic_hash": "d5b9ddbbdc69a001cbea9aef2d7400dc"
   },
   "docs/AgentPlatforms/paperclip.md": {
-    "mtime": 1793373020.7227156,
-    "seen": 1793680607.4501288,
-    "ast_hash": "031ea157e576eafd1e26debbf92ec1ac",
-    "semantic_hash": "031ea157e576eafd1e26debbf92ec1ac"
+    "mtime": 1798225477.6499517,
+    "ast_hash": "2cefc18fb0ff1539c6a3bed5136d85cf",
+    "semantic_hash": "2cefc18fb0ff1539c6a3bed5136d85cf"
   },
   "docs/AgentSkills/catalog.md": {
-    "mtime": 1791683245.532785,
-    "seen": 1793680607.4501288,
-    "ast_hash": "9ce2df6c835c9b763d90019da81fa2be",
-    "semantic_hash": "9ce2df6c835c9b763d90019da81fa2be"
+    "mtime": 1798225477.6509511,
+    "ast_hash": "ed4733858780f6c19b1cb41b9e9263bd",
+    "semantic_hash": "ed4733858780f6c19b1cb41b9e9263bd"
   },
   "docs/Benchmarks/rag-benchmarks.md": {
-    "mtime": 1789336642.9181483,
-    "seen": 1793680607.4501429,
-    "ast_hash": "b44f664edcc7c4106413ba1487d822a7",
-    "semantic_hash": "b44f664edcc7c4106413ba1487d822a7"
+    "mtime": 1798225477.6697037,
+    "ast_hash": "80b586bf775dc79f474c386dfd36e267",
+    "semantic_hash": "80b586bf775dc79f474c386dfd36e267"
   },
   "docs/ContextEngineering/cache-engineering.md": {
-    "mtime": 1793385839.9211752,
-    "seen": 1793680607.450148,
-    "ast_hash": "fb3309486f2bd184950b2edf085ea88d",
-    "semantic_hash": "fb3309486f2bd184950b2edf085ea88d"
+    "mtime": 1798225477.6742125,
+    "ast_hash": "86ab846cdb817043e6e85985fc82aa5a",
+    "semantic_hash": "86ab846cdb817043e6e85985fc82aa5a"
   },
   "docs/EvaluationFrameworks/agent-evals-design.md": {
-    "mtime": 1793135542.8763032,
-    "seen": 1793680607.4501529,
-    "ast_hash": "07fd7ca82372fb66cd81fec7f6826034",
-    "semantic_hash": "07fd7ca82372fb66cd81fec7f6826034"
+    "mtime": 1798225477.6817725,
+    "ast_hash": "233c02ce498a7c9ad31d159c43dec128",
+    "semantic_hash": "233c02ce498a7c9ad31d159c43dec128"
   },
   "docs/EvaluationFrameworks/llm-eval-metrics.md": {
-    "mtime": 1789336563.089724,
-    "seen": 1793680607.450154,
-    "ast_hash": "678f6d048231ba121f05738f646ae7de",
-    "semantic_hash": "678f6d048231ba121f05738f646ae7de"
+    "mtime": 1798225477.6825838,
+    "ast_hash": "461818b1a7b4f33b29f5c8db0a19b125",
+    "semantic_hash": "461818b1a7b4f33b29f5c8db0a19b125"
   },
   "docs/EvaluationFrameworks/openenv.md": {
-    "mtime": 1793135542.8764076,
-    "seen": 1793680607.450155,
-    "ast_hash": "4224fdf7c615e79ea34590390ff0acb0",
-    "semantic_hash": "4224fdf7c615e79ea34590390ff0acb0"
+    "mtime": 1798225477.6836245,
+    "ast_hash": "b28a5fc30c8242a85fca79b3a2853e43",
+    "semantic_hash": "b28a5fc30c8242a85fca79b3a2853e43"
   },
   "docs/Marketplace/knowledge-work-plugins.md": {
-    "mtime": 1793135542.8775907,
-    "seen": 1793680607.450158,
-    "ast_hash": "969e7a717c82de403697f2c4ccb96ce7",
-    "semantic_hash": "969e7a717c82de403697f2c4ccb96ce7"
+    "mtime": 1798225477.6877508,
+    "ast_hash": "c5f4ab613873e7705a571369a0a11986",
+    "semantic_hash": "c5f4ab613873e7705a571369a0a11986"
   },
   "docs/RAG/chunking-strategies.md": {
-    "mtime": 1793135542.8805134,
-    "seen": 1793680607.450167,
-    "ast_hash": "cd663e834f0aa7a2e274f8f52cf55a1a",
-    "semantic_hash": "cd663e834f0aa7a2e274f8f52cf55a1a"
+    "mtime": 1798225477.7015395,
+    "ast_hash": "24135b38854ffddcc2fd8f68af4dbfa3",
+    "semantic_hash": "24135b38854ffddcc2fd8f68af4dbfa3"
   },
   "docs/SecurityFrameworks/agent-identity.md": {
-    "mtime": 1793135542.8812199,
-    "seen": 1793680607.450173,
-    "ast_hash": "5fed6a20c402fc711545dd9f524aee8b",
-    "semantic_hash": "5fed6a20c402fc711545dd9f524aee8b"
+    "mtime": 1798225477.708857,
+    "ast_hash": "48bcc1c4f70e7d920883f3e19e32b8a9",
+    "semantic_hash": "48bcc1c4f70e7d920883f3e19e32b8a9"
   },
   "docs/SecurityFrameworks/berkeley-agentic-ai-risk-profile.md": {
-    "mtime": 1793135542.882089,
-    "seen": 1793680607.4501739,
-    "ast_hash": "e33cbd9e1260c7a45fb50b7fa0bb3dbe",
-    "semantic_hash": "e33cbd9e1260c7a45fb50b7fa0bb3dbe"
+    "mtime": 1798225477.7108552,
+    "ast_hash": "f866cfc6dee095ed6a5a92dbc46cf213",
+    "semantic_hash": "f866cfc6dee095ed6a5a92dbc46cf213"
   },
   "docs/SecurityFrameworks/openshell.md": {
-    "mtime": 1793135542.8821802,
-    "seen": 1793680607.450175,
-    "ast_hash": "eb81e574a2923670b1ecfa7ac1ae8858",
-    "semantic_hash": "eb81e574a2923670b1ecfa7ac1ae8858"
+    "mtime": 1798225477.711856,
+    "ast_hash": "f1bdcb26d58fdd62685eeade3eb7020e",
+    "semantic_hash": "f1bdcb26d58fdd62685eeade3eb7020e"
   },
   "docs/SoftwareAIFactory/README.md": {
-    "mtime": 1793135542.8823774,
-    "seen": 1793680607.450176,
-    "ast_hash": "c69fb06de1c31ce8e66c0012d917c573",
-    "semantic_hash": "c69fb06de1c31ce8e66c0012d917c573"
+    "mtime": 1798225477.7138553,
+    "ast_hash": "6965bed21f56b11d188a0848cfb88edc",
+    "semantic_hash": "6965bed21f56b11d188a0848cfb88edc"
   },
   "docs/SoftwareAIFactory/ai-native-sdlc.md": {
-    "mtime": 1793135542.8825443,
-    "seen": 1793680607.450176,
-    "ast_hash": "103f351023974bd85ca1e8495f3bed60",
-    "semantic_hash": "103f351023974bd85ca1e8495f3bed60"
+    "mtime": 1798225477.7148569,
+    "ast_hash": "3c601b7c83fc4dc67832ece65039d048",
+    "semantic_hash": "3c601b7c83fc4dc67832ece65039d048"
   },
   "docs/SoftwareAIFactory/building-the-agentic-enterprise.md": {
-    "mtime": 1793202609.9046185,
-    "seen": 1793680607.450176,
-    "ast_hash": "dccc6851bcc29d143d5756fb7d3366d3",
-    "semantic_hash": "dccc6851bcc29d143d5756fb7d3366d3"
+    "mtime": 1798225477.7148569,
+    "ast_hash": "49350d7b1caa77d4e091139325a3ae39",
+    "semantic_hash": "49350d7b1caa77d4e091139325a3ae39"
   },
   "docs/SoftwareAIFactory/building-your-own-software-factory.md": {
-    "mtime": 1793135542.8826604,
-    "seen": 1793680607.450177,
-    "ast_hash": "df6693e7744c740c6a59e9ef4a68f6a1",
-    "semantic_hash": "df6693e7744c740c6a59e9ef4a68f6a1"
+    "mtime": 1798225477.7158537,
+    "ast_hash": "c866e570c3d3d8590d768367d3b38692",
+    "semantic_hash": "c866e570c3d3d8590d768367d3b38692"
   },
   "docs/SoftwareAIFactory/devin.md": {
-    "mtime": 1793135542.8827493,
-    "seen": 1793680607.450177,
-    "ast_hash": "a968973a76eb5a65b49e0eedb8b9d1fe",
-    "semantic_hash": "a968973a76eb5a65b49e0eedb8b9d1fe"
+    "mtime": 1798225477.7158537,
+    "ast_hash": "89cd19261aea818a3ba5812d9ee2bb69",
+    "semantic_hash": "89cd19261aea818a3ba5812d9ee2bb69"
   },
   "docs/SoftwareAIFactory/factory-ai.md": {
-    "mtime": 1793135542.8828256,
-    "seen": 1793680607.4501781,
-    "ast_hash": "9515308068bd0e827dafcc801bbd6f96",
-    "semantic_hash": "9515308068bd0e827dafcc801bbd6f96"
+    "mtime": 1798225477.7158537,
+    "ast_hash": "38ede5da44e66ab7dee9c64e9e8e1317",
+    "semantic_hash": "38ede5da44e66ab7dee9c64e9e8e1317"
   },
   "docs/SoftwareAIFactory/openai-software-factory.md": {
-    "mtime": 1793135542.8829195,
-    "seen": 1793680607.4501781,
-    "ast_hash": "c1fc971bbe514e1d68b6330e93087a43",
-    "semantic_hash": "c1fc971bbe514e1d68b6330e93087a43"
+    "mtime": 1798225477.7168534,
+    "ast_hash": "9ae1d2f9fa31ca966b5aa4eaa2c9e7da",
+    "semantic_hash": "9ae1d2f9fa31ca966b5aa4eaa2c9e7da"
   },
   "docs/SoftwareAIFactory/openhands.md": {
-    "mtime": 1793135542.8829978,
-    "seen": 1793680607.4501781,
-    "ast_hash": "b1b322e4606f65f2c1ed881aa992b4b2",
-    "semantic_hash": "b1b322e4606f65f2c1ed881aa992b4b2"
+    "mtime": 1798225477.7168534,
+    "ast_hash": "20ab859fc7131a73f0cbc00c667cd090",
+    "semantic_hash": "20ab859fc7131a73f0cbc00c667cd090"
   },
   "docs/SoftwareAIFactory/warp-factories.md": {
-    "mtime": 1793135542.8831074,
-    "seen": 1793680607.450179,
-    "ast_hash": "57f258414dc8e748ee3a955ccfe29958",
-    "semantic_hash": "57f258414dc8e748ee3a955ccfe29958"
+    "mtime": 1798225477.7168534,
+    "ast_hash": "b160b444a3091b21a0550ebab7053bd0",
+    "semantic_hash": "b160b444a3091b21a0550ebab7053bd0"
   },
   "docs/Standards/open-responses.md": {
-    "mtime": 1793135542.8839962,
-    "seen": 1793680607.450183,
-    "ast_hash": "d68866ebc5016b990c8f3ea2d8c55787",
-    "semantic_hash": "d68866ebc5016b990c8f3ea2d8c55787"
+    "mtime": 1798225477.72436,
+    "ast_hash": "029390049992a8063ad6a346c2f39751",
+    "semantic_hash": "029390049992a8063ad6a346c2f39751"
   },
   "docs/Standards/spiffe-spire.md": {
-    "mtime": 1793135542.8849618,
-    "seen": 1793680607.4501839,
-    "ast_hash": "fc68131da9a25443f318bef8d8402c32",
-    "semantic_hash": "fc68131da9a25443f318bef8d8402c32"
+    "mtime": 1798225477.72536,
+    "ast_hash": "ee927ae22541dbc319bcecfb1148969b",
+    "semantic_hash": "ee927ae22541dbc319bcecfb1148969b"
   },
   "docs/assets/images/Letta-Context.JPG": {
-    "mtime": 1783622403.8673475,
-    "seen": 1793680607.45019,
+    "mtime": 1798225477.7331915,
     "ast_hash": "ac3a7c48945e4e5ed5c7eada12a9a696",
     "semantic_hash": "ac3a7c48945e4e5ed5c7eada12a9a696"
   },
   "docs/assets/images/Untitled design.jpeg": {
-    "mtime": 1783622403.867916,
-    "seen": 1793680607.450191,
+    "mtime": 1798225477.7348049,
     "ast_hash": "ac3a7c48945e4e5ed5c7eada12a9a696",
     "semantic_hash": "ac3a7c48945e4e5ed5c7eada12a9a696"
   },
   "docs/assets/images/agent-definition-diagram.png": {
-    "mtime": 1767845369.680148,
-    "seen": 1793680607.450191,
+    "mtime": 1798225477.7359836,
     "ast_hash": "732cc7177f8b50ac4b2253a1321d454c",
     "semantic_hash": "732cc7177f8b50ac4b2253a1321d454c"
   },
   "docs/assets/images/agent-memory-architecture.png": {
-    "mtime": 1767849910.4965549,
-    "seen": 1793680607.450191,
+    "mtime": 1798225477.7401545,
     "ast_hash": "e8b2466ccb6e45cee1205fecfc0d0d7c",
     "semantic_hash": "e8b2466ccb6e45cee1205fecfc0d0d7c"
   },
   "docs/assets/images/agent-types-comparison.jpeg": {
-    "mtime": 1767845376.0445237,
-    "seen": 1793680607.450192,
+    "mtime": 1798225477.7426615,
     "ast_hash": "5a7216b48eda2873de91501a10946739",
     "semantic_hash": "5a7216b48eda2873de91501a10946739"
   },
   "docs/assets/images/agent0-framework-overview.png": {
-    "mtime": 1767849669.1275115,
-    "seen": 1793680607.450192,
+    "mtime": 1798225477.7467122,
     "ast_hash": "37edce1cf6dfe265f407a17e660bffeb",
     "semantic_hash": "37edce1cf6dfe265f407a17e660bffeb"
   },
   "docs/assets/images/agent0-vl-multimodal.png": {
-    "mtime": 1767849679.342847,
-    "seen": 1793680607.450192,
+    "mtime": 1798225477.7502272,
     "ast_hash": "4c15a24f8953d76af1636f88856cd1a9",
     "semantic_hash": "4c15a24f8953d76af1636f88856cd1a9"
   },
   "docs/assets/images/agentic-header.png": {
-    "mtime": 1766705874.6279228,
-    "seen": 1793680607.450193,
+    "mtime": 1798225477.7512279,
     "ast_hash": "995808624155c918e77e0abf08b5e17d",
     "semantic_hash": "995808624155c918e77e0abf08b5e17d"
   },
   "docs/assets/images/agentic-mesh-patterns.png": {
-    "mtime": 1767845556.8430288,
-    "seen": 1793680607.450193,
+    "mtime": 1798225477.7542262,
     "ast_hash": "cf1d134aa5eb46f0024de48fe1045310",
     "semantic_hash": "cf1d134aa5eb46f0024de48fe1045310"
   },
   "docs/assets/images/agentops-genops-platform-components.jpeg": {
-    "mtime": 1767918238.0695684,
-    "seen": 1793680607.450193,
+    "mtime": 1798225477.757226,
     "ast_hash": "ec63164d0789bfc46964604831a54724",
     "semantic_hash": "ec63164d0789bfc46964604831a54724"
   },
   "docs/assets/images/agentops-genops-team-diagram.jpeg": {
-    "mtime": 1767918232.3420343,
-    "seen": 1793680607.450194,
+    "mtime": 1798225477.7592263,
     "ast_hash": "39955d923e2ced73e6fce96a0175980a",
     "semantic_hash": "39955d923e2ced73e6fce96a0175980a"
   },
   "docs/assets/images/agentops-google-cloud-perspective.png": {
-    "mtime": 1767918226.075728,
-    "seen": 1793680607.450194,
+    "mtime": 1798225477.7637365,
     "ast_hash": "e696ddaabc3d427f82a0be458dc45429",
     "semantic_hash": "e696ddaabc3d427f82a0be458dc45429"
   },
   "docs/assets/images/architecture-agentic-mesh-patterns.png": {
-    "mtime": 1767919337.3290296,
-    "seen": 1793680607.450194,
+    "mtime": 1798225477.766245,
     "ast_hash": "cf1d134aa5eb46f0024de48fe1045310",
     "semantic_hash": "cf1d134aa5eb46f0024de48fe1045310"
   },
   "docs/assets/images/architecture-components-overview.png": {
-    "mtime": 1767919337.2886412,
-    "seen": 1793680607.4501948,
+    "mtime": 1798225477.7677388,
     "ast_hash": "b6a09927faab4f8776e062c18a3dfee2",
     "semantic_hash": "b6a09927faab4f8776e062c18a3dfee2"
   },
   "docs/assets/images/architecture-components.png": {
-    "mtime": 1767845513.7905416,
-    "seen": 1793680607.4501948,
+    "mtime": 1798225477.7677388,
     "ast_hash": "b6a09927faab4f8776e062c18a3dfee2",
     "semantic_hash": "b6a09927faab4f8776e062c18a3dfee2"
   },
   "docs/assets/images/architecture-design-patterns-selection.png": {
-    "mtime": 1767919337.2971778,
-    "seen": 1793680607.4501948,
+    "mtime": 1798225477.771162,
     "ast_hash": "2dedfeeeb1a5c5dbb15ba76ae7f66da8",
     "semantic_hash": "2dedfeeeb1a5c5dbb15ba76ae7f66da8"
   },
   "docs/assets/images/architecture-multi-agent-system.png": {
-    "mtime": 1767919337.3137279,
-    "seen": 1793680607.450196,
+    "mtime": 1798225477.7731671,
     "ast_hash": "67d69172805f520735c398f52dd27726",
     "semantic_hash": "67d69172805f520735c398f52dd27726"
   },
   "docs/assets/images/architecture-openai-agentic-patterns.jpeg": {
-    "mtime": 1767919337.3053,
-    "seen": 1793680607.450196,
+    "mtime": 1798225477.7756777,
     "ast_hash": "ffef96d92ff0e776061f17e25638616d",
     "semantic_hash": "ffef96d92ff0e776061f17e25638616d"
   },
   "docs/assets/images/autogen-architecture.png": {
-    "mtime": 1767846859.6158588,
-    "seen": 1793680607.450196,
+    "mtime": 1798225477.7766771,
     "ast_hash": "817e2ea1221b5dfed6f968dd2c962045",
     "semantic_hash": "817e2ea1221b5dfed6f968dd2c962045"
   },
   "docs/assets/images/bestpractices-microsoft-12-lessons.png": {
-    "mtime": 1767918646.977694,
-    "seen": 1793680607.450197,
+    "mtime": 1798225477.7802546,
     "ast_hash": "40d86d25e87529063d60411761ea75e5",
     "semantic_hash": "40d86d25e87529063d60411761ea75e5"
   },
   "docs/assets/images/concepts-agent-definition-diagram.png": {
-    "mtime": 1767919337.271425,
-    "seen": 1793680607.450197,
+    "mtime": 1798225477.7807596,
     "ast_hash": "732cc7177f8b50ac4b2253a1321d454c",
     "semantic_hash": "732cc7177f8b50ac4b2253a1321d454c"
   },
   "docs/assets/images/concepts-agent-types-comparison.jpeg": {
-    "mtime": 1767919337.2805502,
-    "seen": 1793680607.450197,
+    "mtime": 1798225477.783548,
     "ast_hash": "5a7216b48eda2873de91501a10946739",
     "semantic_hash": "5a7216b48eda2873de91501a10946739"
   },
   "docs/assets/images/crewai-framework-overview.png": {
-    "mtime": 1767846872.0356827,
-    "seen": 1793680607.450198,
+    "mtime": 1798225477.7879975,
     "ast_hash": "44769a49bec0e57a67d56e008ff45732",
     "semantic_hash": "44769a49bec0e57a67d56e008ff45732"
   },
   "docs/assets/images/design-patterns-overview.png": {
-    "mtime": 1767845527.9030933,
-    "seen": 1793680607.450198,
+    "mtime": 1798225477.8133762,
     "ast_hash": "2dedfeeeb1a5c5dbb15ba76ae7f66da8",
     "semantic_hash": "2dedfeeeb1a5c5dbb15ba76ae7f66da8"
   },
   "docs/assets/images/frameworks-autogen-architecture.png": {
-    "mtime": 1767919337.385005,
-    "seen": 1793680607.450198,
+    "mtime": 1798225477.8143778,
     "ast_hash": "817e2ea1221b5dfed6f968dd2c962045",
     "semantic_hash": "817e2ea1221b5dfed6f968dd2c962045"
   },
   "docs/assets/images/frameworks-autogpt-platform-components.png": {
-    "mtime": 1767919337.4043746,
-    "seen": 1793680607.450198,
+    "mtime": 1798225477.8163788,
     "ast_hash": "06bf747f2abd5bc35c40024f77734e41",
     "semantic_hash": "06bf747f2abd5bc35c40024f77734e41"
   },
   "docs/assets/images/frameworks-crewai-framework-overview.png": {
-    "mtime": 1767919337.4123657,
-    "seen": 1793680607.4501991,
+    "mtime": 1798225477.8203776,
     "ast_hash": "44769a49bec0e57a67d56e008ff45732",
     "semantic_hash": "44769a49bec0e57a67d56e008ff45732"
   },
   "docs/assets/images/frameworks-google-adk-architecture.png": {
-    "mtime": 1767919337.352853,
-    "seen": 1793680607.4501991,
+    "mtime": 1798225477.8223028,
     "ast_hash": "fe24d0e5247c35d30fb22cfb93c53168",
     "semantic_hash": "fe24d0e5247c35d30fb22cfb93c53168"
   },
   "docs/assets/images/frameworks-haystack-architecture.png": {
-    "mtime": 1767919337.4419885,
-    "seen": 1793680607.4501991,
+    "mtime": 1798225477.8223028,
     "ast_hash": "d7a80fe2581c05ad5ade774e346ae1ba",
     "semantic_hash": "d7a80fe2581c05ad5ade774e346ae1ba"
   },
   "docs/assets/images/frameworks-langchain-architecture.png": {
-    "mtime": 1767919337.337775,
-    "seen": 1793680607.4502,
+    "mtime": 1798225477.8237264,
     "ast_hash": "55c725103eca5bba986154a6167c8e4e",
     "semantic_hash": "55c725103eca5bba986154a6167c8e4e"
   },
   "docs/assets/images/frameworks-langgraph-platform.png": {
-    "mtime": 1767919337.3451843,
-    "seen": 1793680607.4502,
+    "mtime": 1798225477.8247344,
     "ast_hash": "78dd3d52c32ff2c8248728c8ba55688b",
     "semantic_hash": "78dd3d52c32ff2c8248728c8ba55688b"
   },
   "docs/assets/images/frameworks-llamaindex-overview.png": {
-    "mtime": 1767919337.3980126,
-    "seen": 1793680607.4502,
+    "mtime": 1798225477.8277335,
     "ast_hash": "36466a14c6f60eb85a808dde752694f4",
     "semantic_hash": "36466a14c6f60eb85a808dde752694f4"
   },
   "docs/assets/images/frameworks-microsoft-agent-framework.png": {
-    "mtime": 1767919337.3657272,
-    "seen": 1793680607.450201,
+    "mtime": 1798225477.8418171,
     "ast_hash": "962398e597d251939e01ad1390639547",
     "semantic_hash": "962398e597d251939e01ad1390639547"
   },
   "docs/assets/images/frameworks-microsoft-agent-overview.png": {
-    "mtime": 1767919337.3729565,
-    "seen": 1793680607.450201,
+    "mtime": 1798225477.8441737,
     "ast_hash": "1571271ad936f2f9cfe73b2c2801ac84",
     "semantic_hash": "1571271ad936f2f9cfe73b2c2801ac84"
   },
   "docs/assets/images/frameworks-microsoft-agent-release.jpeg": {
-    "mtime": 1767919337.3791633,
-    "seen": 1793680607.450201,
+    "mtime": 1798225477.8447235,
     "ast_hash": "223eeba009ac6282956367d11a9ac225",
     "semantic_hash": "223eeba009ac6282956367d11a9ac225"
   },
   "docs/assets/images/frameworks-pydantic-ai-components.png": {
-    "mtime": 1767919337.419438,
-    "seen": 1793680607.450201,
+    "mtime": 1798225477.846877,
     "ast_hash": "4c7252bb8eb3e9060612cf95cd2b5814",
     "semantic_hash": "4c7252bb8eb3e9060612cf95cd2b5814"
   },
   "docs/assets/images/frameworks-semantic-kernel-architecture.png": {
-    "mtime": 1767919337.3920863,
-    "seen": 1793680607.4502022,
+    "mtime": 1798225477.8485136,
     "ast_hash": "fbaa3edf484c5f3a7edc49cef21489d0",
     "semantic_hash": "fbaa3edf484c5f3a7edc49cef21489d0"
   },
   "docs/assets/images/frameworks-spring-ai-agentic-systems.jpeg": {
-    "mtime": 1767919337.430287,
-    "seen": 1793680607.4502022,
+    "mtime": 1798225477.8495786,
     "ast_hash": "45c34b20c0afdbab3549cc93524c0d04",
     "semantic_hash": "45c34b20c0afdbab3549cc93524c0d04"
   },
   "docs/assets/images/frameworks-strands-agentic-loop.png": {
-    "mtime": 1767919337.3592288,
-    "seen": 1793680607.4502022,
+    "mtime": 1798225477.8515844,
     "ast_hash": "bd160ce2eee4feaf7c2453f74efb7850",
     "semantic_hash": "bd160ce2eee4feaf7c2453f74efb7850"
   },
   "docs/assets/images/google-adk-architecture.png": {
-    "mtime": 1767994618.261137,
-    "seen": 1793680607.450203,
+    "mtime": 1798225477.853583,
     "ast_hash": "01524d26a1f546cf7a239e7d78bbbb0a",
     "semantic_hash": "01524d26a1f546cf7a239e7d78bbbb0a"
   },
   "docs/assets/images/langchain-architecture.png": {
-    "mtime": 1767846819.260409,
-    "seen": 1793680607.450203,
+    "mtime": 1798225477.853583,
     "ast_hash": "55c725103eca5bba986154a6167c8e4e",
     "semantic_hash": "55c725103eca5bba986154a6167c8e4e"
   },
   "docs/assets/images/langgraph-platform.png": {
-    "mtime": 1767846829.422043,
-    "seen": 1793680607.450204,
+    "mtime": 1798225477.85459,
     "ast_hash": "78dd3d52c32ff2c8248728c8ba55688b",
     "semantic_hash": "78dd3d52c32ff2c8248728c8ba55688b"
   },
   "docs/assets/images/langmanus-hierarchical-architecture.png": {
-    "mtime": 1767849650.2357883,
-    "seen": 1793680607.450204,
+    "mtime": 1798225477.8568976,
     "ast_hash": "c69450017ae8bd2697552f74fb18e557",
     "semantic_hash": "c69450017ae8bd2697552f74fb18e557"
   },
   "docs/assets/images/marketplace-agentops-screenshot.png": {
-    "mtime": 1767918551.2560296,
-    "seen": 1793680607.450204,
+    "mtime": 1798225477.8874233,
     "ast_hash": "edb76c11cd7d162d8a1c7d9fa597b10f",
     "semantic_hash": "edb76c11cd7d162d8a1c7d9fa597b10f"
   },
   "docs/assets/images/maturity-aws-genai-capabilities-chart.jpeg": {
-    "mtime": 1767918438.0813072,
-    "seen": 1793680607.4502048,
+    "mtime": 1798225477.8894956,
     "ast_hash": "5eb91bc8725f738ef51526c66399b212",
     "semantic_hash": "5eb91bc8725f738ef51526c66399b212"
   },
   "docs/assets/images/maturity-aws-genai-detailed-chart.png": {
-    "mtime": 1767918431.8593607,
-    "seen": 1793680607.4502048,
+    "mtime": 1798225477.8935127,
     "ast_hash": "0f39abf7a6fab45d438dfdf1bf32691c",
     "semantic_hash": "0f39abf7a6fab45d438dfdf1bf32691c"
   },
   "docs/assets/images/maturity-aws-genai-levels.png": {
-    "mtime": 1767918405.5836208,
-    "seen": 1793680607.4502048,
+    "mtime": 1798225477.8945148,
     "ast_hash": "aaa12a80d609e406b80a3e2e46ba8d84",
     "semantic_hash": "aaa12a80d609e406b80a3e2e46ba8d84"
   },
   "docs/assets/images/maturity-aws-genai-table.png": {
-    "mtime": 1767918419.2747416,
-    "seen": 1793680607.450206,
+    "mtime": 1798225477.897513,
     "ast_hash": "66170a7daf314948dba20421f371a718",
     "semantic_hash": "66170a7daf314948dba20421f371a718"
   },
   "docs/assets/images/maturity-idc-agentic-evolution.jpeg": {
-    "mtime": 1767918445.0203707,
-    "seen": 1793680607.450206,
+    "mtime": 1798225477.898515,
     "ast_hash": "1bb38d52c9afdc1f13244c72b57dd85e",
     "semantic_hash": "1bb38d52c9afdc1f13244c72b57dd85e"
   },
   "docs/assets/images/mem0-architecture.png": {
-    "mtime": 1767849960.1581535,
-    "seen": 1793680607.450206,
+    "mtime": 1798225477.9010265,
     "ast_hash": "543fe167746f349154523057fbe6b0ea",
     "semantic_hash": "543fe167746f349154523057fbe6b0ea"
   },
   "docs/assets/images/memory-architecture-overview.png": {
-    "mtime": 1767919337.6543107,
-    "seen": 1793680607.450206,
+    "mtime": 1798225477.9055426,
     "ast_hash": "e8b2466ccb6e45cee1205fecfc0d0d7c",
     "semantic_hash": "e8b2466ccb6e45cee1205fecfc0d0d7c"
   },
   "docs/assets/images/memory-mem0-architecture.png": {
-    "mtime": 1767919337.6616392,
-    "seen": 1793680607.450207,
+    "mtime": 1798225477.9085398,
     "ast_hash": "543fe167746f349154523057fbe6b0ea",
     "semantic_hash": "543fe167746f349154523057fbe6b0ea"
   },
   "docs/assets/images/microsoft-agent-framework.png": {
-    "mtime": 1767846847.1866941,
-    "seen": 1793680607.450207,
+    "mtime": 1798225477.9095397,
     "ast_hash": "962398e597d251939e01ad1390639547",
     "semantic_hash": "962398e597d251939e01ad1390639547"
   },
   "docs/assets/images/microsoft-agent-overview.png": {
-    "mtime": 1767846853.3356786,
-    "seen": 1793680607.450207,
+    "mtime": 1798225477.9125192,
     "ast_hash": "1571271ad936f2f9cfe73b2c2801ac84",
     "semantic_hash": "1571271ad936f2f9cfe73b2c2801ac84"
   },
   "docs/assets/images/multi-agent-architecture.png": {
-    "mtime": 1767845543.9438498,
-    "seen": 1793680607.450208,
+    "mtime": 1798225477.9144175,
     "ast_hash": "67d69172805f520735c398f52dd27726",
     "semantic_hash": "67d69172805f520735c398f52dd27726"
   },
   "docs/assets/images/nvidia-video-summarizer-architecture.png": {
-    "mtime": 1767849709.045015,
-    "seen": 1793680607.450208,
+    "mtime": 1798225477.9155781,
     "ast_hash": "c1b17caabd1aff0ed8668046a081a28f",
     "semantic_hash": "c1b17caabd1aff0ed8668046a081a28f"
   },
   "docs/assets/images/observability-ai-systems-overview.png": {
-    "mtime": 1767918167.8257143,
-    "seen": 1793680607.450208,
+    "mtime": 1798225477.9232557,
     "ast_hash": "4ea398c651a982cbf05cc253e26586ef",
     "semantic_hash": "4ea398c651a982cbf05cc253e26586ef"
   },
   "docs/assets/images/observability-structure-diagram.png": {
-    "mtime": 1767918173.774699,
-    "seen": 1793680607.450208,
+    "mtime": 1798225477.9270043,
     "ast_hash": "0273a3b91ba48422e30d3f0fe03b5a85",
     "semantic_hash": "0273a3b91ba48422e30d3f0fe03b5a85"
   },
   "docs/assets/images/openai-agentic-patterns.jpeg": {
-    "mtime": 1767845534.6114779,
-    "seen": 1793680607.4502091,
+    "mtime": 1798225477.9287994,
     "ast_hash": "ffef96d92ff0e776061f17e25638616d",
     "semantic_hash": "ffef96d92ff0e776061f17e25638616d"
   },
   "docs/assets/images/platforms-agent-tech-stack-overview.png": {
-    "mtime": 1767919337.4554274,
-    "seen": 1793680607.4502091,
+    "mtime": 1798225477.93224,
     "ast_hash": "6174c612a762dcdadc688a032f1d8dbd",
     "semantic_hash": "6174c612a762dcdadc688a032f1d8dbd"
   },
   "docs/assets/images/platforms-aws-agentcore-architecture.png": {
-    "mtime": 1767919337.4771833,
-    "seen": 1793680607.4502091,
+    "mtime": 1798225477.9378686,
     "ast_hash": "0ec218509c8c4acaace6b22489a20808",
     "semantic_hash": "0ec218509c8c4acaace6b22489a20808"
   },
   "docs/assets/images/platforms-aws-agentcore-detailed.png": {
-    "mtime": 1767919337.4856198,
-    "seen": 1793680607.45021,
+    "mtime": 1798225477.9468713,
     "ast_hash": "f6e1e7bbd8f12882d11da5fe47bd6a64",
     "semantic_hash": "f6e1e7bbd8f12882d11da5fe47bd6a64"
   },
   "docs/assets/images/platforms-eclipse-lmos-reference-architecture.jpg": {
-    "mtime": 1767919337.4951043,
-    "seen": 1793680607.45021,
+    "mtime": 1798225477.9478712,
     "ast_hash": "bf3815b8079ace5c1001cba0f1b7f23f",
     "semantic_hash": "bf3815b8079ace5c1001cba0f1b7f23f"
   },
   "docs/assets/images/platforms-google-vertex-agent-builder.png": {
-    "mtime": 1767919337.4638872,
-    "seen": 1793680607.45021,
+    "mtime": 1798225477.9503803,
     "ast_hash": "054db06f00d361b4ff84d49f70d1556b",
     "semantic_hash": "054db06f00d361b4ff84d49f70d1556b"
   },
   "docs/assets/images/rag-comprehensive-architecture.png": {
-    "mtime": 1767849699.7541633,
-    "seen": 1793680607.450211,
+    "mtime": 1798225477.9627666,
     "ast_hash": "92f5ed8a91e7358fffe77b1b3898d119",
     "semantic_hash": "92f5ed8a91e7358fffe77b1b3898d119"
   },
   "docs/assets/images/reference-agent0-framework-overview.png": {
-    "mtime": 1767919337.5741112,
-    "seen": 1793680607.450211,
+    "mtime": 1798225477.9668224,
     "ast_hash": "37edce1cf6dfe265f407a17e660bffeb",
     "semantic_hash": "37edce1cf6dfe265f407a17e660bffeb"
   },
   "docs/assets/images/reference-agent0-vl-multimodal.png": {
-    "mtime": 1767919337.584681,
-    "seen": 1793680607.450211,
+    "mtime": 1798225477.970262,
     "ast_hash": "4c15a24f8953d76af1636f88856cd1a9",
     "semantic_hash": "4c15a24f8953d76af1636f88856cd1a9"
   },
   "docs/assets/images/reference-langmanus-hierarchical-architecture.png": {
-    "mtime": 1767919337.5675106,
-    "seen": 1793680607.450212,
+    "mtime": 1798225477.9720254,
     "ast_hash": "c69450017ae8bd2697552f74fb18e557",
     "semantic_hash": "c69450017ae8bd2697552f74fb18e557"
   },
   "docs/assets/images/reference-nvidia-video-summarizer-architecture.png": {
-    "mtime": 1767919337.6471453,
-    "seen": 1793680607.450212,
+    "mtime": 1798225477.973996,
     "ast_hash": "c1b17caabd1aff0ed8668046a081a28f",
     "semantic_hash": "c1b17caabd1aff0ed8668046a081a28f"
   },
   "docs/assets/images/reference-rag-comprehensive-architecture.png": {
-    "mtime": 1767919337.629316,
-    "seen": 1793680607.450212,
+    "mtime": 1798225477.9756842,
     "ast_hash": "92f5ed8a91e7358fffe77b1b3898d119",
     "semantic_hash": "92f5ed8a91e7358fffe77b1b3898d119"
   },
   "docs/assets/images/reference-second-brain-agentic-flow.png": {
-    "mtime": 1767919337.6042452,
-    "seen": 1793680607.4502132,
+    "mtime": 1798225477.979592,
     "ast_hash": "d5514952b79d98b3a18fb236a33b356e",
     "semantic_hash": "d5514952b79d98b3a18fb236a33b356e"
   },
   "docs/assets/images/second-brain-agentic-flow.png": {
-    "mtime": 1767849688.2735457,
-    "seen": 1793680607.4502132,
+    "mtime": 1798225477.983596,
     "ast_hash": "d5514952b79d98b3a18fb236a33b356e",
     "semantic_hash": "d5514952b79d98b3a18fb236a33b356e"
   },
   "docs/assets/images/security-aws-scoping-matrix.png": {
-    "mtime": 1767918117.7549875,
-    "seen": 1793680607.4502132,
+    "mtime": 1798225477.987592,
     "ast_hash": "354d16928c443ef6e2dda6409ffc776f",
     "semantic_hash": "354d16928c443ef6e2dda6409ffc776f"
   },
   "docs/assets/images/security-google-agent-risks-principles.png": {
-    "mtime": 1767918094.6228087,
-    "seen": 1793680607.450214,
+    "mtime": 1798225477.9895916,
     "ast_hash": "7f584b89042b99d344c99ba53fd363b9",
     "semantic_hash": "7f584b89042b99d344c99ba53fd363b9"
   },
   "docs/assets/images/security-google-saif-framework.png": {
-    "mtime": 1767918110.6221564,
-    "seen": 1793680607.450214,
+    "mtime": 1798225477.9915917,
     "ast_hash": "66a66e5caf0ed679ddebd272d80152e1",
     "semantic_hash": "66a66e5caf0ed679ddebd272d80152e1"
   },
   "docs/assets/images/security-google-three-layers-defense.png": {
-    "mtime": 1767918101.6111994,
-    "seen": 1793680607.450214,
+    "mtime": 1798225477.9951038,
     "ast_hash": "81533b44cb62880b00b8a759321a1aae",
     "semantic_hash": "81533b44cb62880b00b8a759321a1aae"
   },
   "docs/assets/images/security-nist-ai-rmf-circular-diagram.png": {
-    "mtime": 1767918071.556189,
-    "seen": 1793680607.4502149,
+    "mtime": 1798225477.9971018,
     "ast_hash": "c9f014eafa18d201c3d62228e31c8efa",
     "semantic_hash": "c9f014eafa18d201c3d62228e31c8efa"
   },
   "docs/assets/images/security-nist-ai-rmf-framework-diagram.png": {
-    "mtime": 1767918087.732022,
-    "seen": 1793680607.4502149,
+    "mtime": 1798225478.0083523,
     "ast_hash": "78a4c48eb66b083f278a8d0a32fc6458",
     "semantic_hash": "78a4c48eb66b083f278a8d0a32fc6458"
   },
   "docs/assets/images/security-nist-ai-rmf-overview.png": {
-    "mtime": 1767918055.0901012,
-    "seen": 1793680607.4502149,
+    "mtime": 1798225478.0116174,
     "ast_hash": "bb5b706061b99c5f776d0ed3c860222d",
     "semantic_hash": "bb5b706061b99c5f776d0ed3c860222d"
   },
   "docs/assets/images/semantic-kernel-architecture.png": {
-    "mtime": 1767846865.9366431,
-    "seen": 1793680607.450216,
+    "mtime": 1798225478.0132709,
     "ast_hash": "fbaa3edf484c5f3a7edc49cef21489d0",
     "semantic_hash": "fbaa3edf484c5f3a7edc49cef21489d0"
   },
   "docs/assets/images/standards-a2a-mcp-integration.png": {
-    "mtime": 1767919337.5353665,
-    "seen": 1793680607.450216,
+    "mtime": 1798225478.0143747,
     "ast_hash": "e722d62757c2581a0811cae6ac9ee8f6",
     "semantic_hash": "e722d62757c2581a0811cae6ac9ee8f6"
   },
   "docs/assets/images/standards-a2a-vs-mcp-overview.png": {
-    "mtime": 1767919337.5198073,
-    "seen": 1793680607.450216,
+    "mtime": 1798225478.0165014,
     "ast_hash": "3d20585c93124dbf10ab51fe69cda689",
     "semantic_hash": "3d20585c93124dbf10ab51fe69cda689"
   },
   "docs/assets/images/standards-ag-ui-protocol-overview.png": {
-    "mtime": 1767919337.5604615,
-    "seen": 1793680607.450217,
+    "mtime": 1798225478.021516,
     "ast_hash": "1d1f289c8071e83572cf7a8757c56ae7",
     "semantic_hash": "1d1f289c8071e83572cf7a8757c56ae7"
   },
   "docs/assets/images/standards-agents-md-overview.png": {
-    "mtime": 1767919337.5466645,
-    "seen": 1793680607.450217,
+    "mtime": 1798225478.0231786,
     "ast_hash": "25810704ee7a2ee8a8832747b3a1b437",
     "semantic_hash": "25810704ee7a2ee8a8832747b3a1b437"
   },
   "docs/assets/images/standards-mcp-a2a-comparison.png": {
-    "mtime": 1767919337.5101585,
-    "seen": 1793680607.450217,
+    "mtime": 1798225478.0276387,
     "ast_hash": "43b22b4dbbfeaaecf6fb8732be2363f5",
     "semantic_hash": "43b22b4dbbfeaaecf6fb8732be2363f5"
   },
   "docs/assets/images/standards-mcp-protocol-diagram.png": {
-    "mtime": 1767919337.5024738,
-    "seen": 1793680607.450218,
+    "mtime": 1798225478.0286398,
     "ast_hash": "3574f9324d5e419a5b0912d6372eccb8",
     "semantic_hash": "3574f9324d5e419a5b0912d6372eccb8"
   },
   "docs/assets/images/strands-agentic-loop.png": {
-    "mtime": 1767846841.5300505,
-    "seen": 1793680607.450218,
+    "mtime": 1798225478.0296402,
     "ast_hash": "bd160ce2eee4feaf7c2453f74efb7850",
     "semantic_hash": "bd160ce2eee4feaf7c2453f74efb7850"
+  },
+  "docs/AgenticTechStack/auto-ontology.md": {
+    "mtime": 1798225477.6589515,
+    "ast_hash": "1b389631a04344d84060b7ae336668bd",
+    "semantic_hash": "1b389631a04344d84060b7ae336668bd"
+  },
+  "docs/AgenticTechStack/open-metadata.md": {
+    "mtime": 1798225477.6599522,
+    "ast_hash": "277283c8c1b7e01881fb4facc960a8ab",
+    "semantic_hash": "277283c8c1b7e01881fb4facc960a8ab"
+  },
+  "docs/Architecture/multi-agent-design-mass.md": {
+    "mtime": 1798225477.666704,
+    "ast_hash": "ccb5c284eb09af5e7a3a0c45b61d7698",
+    "semantic_hash": "ccb5c284eb09af5e7a3a0c45b61d7698"
+  },
+  "docs/ContextEngineering/neo4j-context-graph.md": {
+    "mtime": 1798225477.676993,
+    "ast_hash": "fcd66859e81d3a63fba9b7d288cfc060",
+    "semantic_hash": "fcd66859e81d3a63fba9b7d288cfc060"
+  },
+  "docs/DesignPatterns/system-theoretic-patterns.md": {
+    "mtime": 1798225477.6803224,
+    "ast_hash": "06daac39f6e9aa52917aaaf39a078831",
+    "semantic_hash": "06daac39f6e9aa52917aaaf39a078831"
+  },
+  "docs/ReferenceArchitecture/deep-research-architectures.md": {
+    "mtime": 1798225477.7045398,
+    "ast_hash": "2e1ee8b79c4982138519e35248251420",
+    "semantic_hash": "2e1ee8b79c4982138519e35248251420"
+  },
+  "docs/whats-new.md": {
+    "mtime": 1798225478.0366457,
+    "ast_hash": "c6ca119ac8ba72c0365fe1b782d5224b",
+    "semantic_hash": "c6ca119ac8ba72c0365fe1b782d5224b"
+  },
+  "docs/assets/images/design-patterns-adp-overview.png": {
+    "mtime": 1798225477.810377,
+    "ast_hash": "9dd8ed4ee0e9900697907711592a3932",
+    "semantic_hash": "9dd8ed4ee0e9900697907711592a3932"
+  },
+  "docs/assets/images/frameworks-pydantic-ai-architecture.png": {
+    "mtime": 1798225477.845338,
+    "ast_hash": "4c7252bb8eb3e9060612cf95cd2b5814",
+    "semantic_hash": "4c7252bb8eb3e9060612cf95cd2b5814"
+  },
+  "docs/assets/images/frameworks-spring-ai-architecture.jpeg": {
+    "mtime": 1798225477.850584,
+    "ast_hash": "45c34b20c0afdbab3549cc93524c0d04",
+    "semantic_hash": "45c34b20c0afdbab3549cc93524c0d04"
+  },
+  "docs/assets/images/prompteng-skillopt-epoch-trends.png": {
+    "mtime": 1798225477.9513917,
+    "ast_hash": "897aa9a3188a8fbff8b46b603a8e54c0",
+    "semantic_hash": "897aa9a3188a8fbff8b46b603a8e54c0"
+  },
+  "docs/assets/images/prompteng-skillopt-pipeline.png": {
+    "mtime": 1798225477.9543915,
+    "ast_hash": "3ec10db9825f21c580aaef0a0564a91d",
+    "semantic_hash": "3ec10db9825f21c580aaef0a0564a91d"
+  },
+  "docs/assets/images/prompteng-skillopt-teaser.png": {
+    "mtime": 1798225477.9598403,
+    "ast_hash": "ad77aee985d46ecc70c0ff86b421a279",
+    "semantic_hash": "ad77aee985d46ecc70c0ff86b421a279"
   }
 }
