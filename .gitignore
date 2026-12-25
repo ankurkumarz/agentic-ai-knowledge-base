@@ -25,3 +25,6 @@ docs/graph-data.json
 # graphify-out — all generated output; only .graphifyrc and .graphifyignore should be tracked
 graphify-out/
 .graphify/
+
+# Site image assets must be tracked (overrides images/ above)
+!docs/assets/images/

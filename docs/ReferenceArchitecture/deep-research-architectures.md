@@ -12,8 +12,7 @@ timestamp: 2025-06-01T00:00:00Z
 
 Deep Research is a class of AI system capability that performs in-depth analysis of a topic by autonomously searching and synthesising hundreds of online sources into a structured report. Use cases span academic research, business intelligence, competitive analysis, and scientific discovery. A 2025 survey (arXiv:2506.12594) reviewed 80 Deep Research products and distilled four recurring architectural patterns. All four share the same functional components; they differ in how those components are integrated and who controls the execution flow.
 
-![Design Patterns](../assets/images/deep-research-domains.png)
-(Source: https://shchegrikovich.substack.com/p/4-architectures-of-deep-research)
+Diagrams: see [4 Architectures of Deep Research Agents](https://shchegrikovich.substack.com/p/4-architectures-of-deep-research).
 
 ---
 

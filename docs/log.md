@@ -2,6 +2,12 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-25
+
+* **Update**: Broken image repair → PromptEngineering, AgenticFrameworks, AIGovernance, AgentMemory, AgentPlatforms, ReferenceArchitecture — git history
+  * Extended: `docs/assets/images/` (restored five figures deleted in commit e33ac00)
+  * Extended: four pages (replaced six never-committed image embeds with source links)
+
 ## 2026-12-23
 
 * **Update**: [Agentic AI Design Patterns infographic] → DesignPatterns — user-provided image
@@ -85,6 +91,11 @@
   * Extended: `docs/AgenticTechStack/semantic-data-layer-radar.md` (Added NVIDIA Auto Ontology to Semantic Knowledge Stack table and Radar Summary Table; added reference)
   * Extended: `docs/index.md` (Added NVIDIA Auto Ontology bullet to Section 6)
   * Extended: `mkdocs.yml` (Added 5.1.4 nav entry)
+
+## 2026-12-08
+
+* **Update**: [Ema vendor documentation] → AgentPlatforms - https://www.ema.ai/
+  * Extended: `docs/AgentPlatforms/enterprise-platforms-2026.md` (Added Additional Platforms section with Ema entry; Quick Reference and Selection Guide rows; vendor references)
 
 ## 2026-11-29
 
