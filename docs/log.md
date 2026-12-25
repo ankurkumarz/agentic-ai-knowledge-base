@@ -92,6 +92,11 @@
   * Extended: `docs/index.md` (Added NVIDIA Auto Ontology bullet to Section 6)
   * Extended: `mkdocs.yml` (Added 5.1.4 nav entry)
 
+## 2026-12-08
+
+* **Update**: [Ema vendor documentation] → AgentPlatforms - https://www.ema.ai/
+  * Extended: `docs/AgentPlatforms/enterprise-platforms-2026.md` (Added Additional Platforms section with Ema entry; Quick Reference and Selection Guide rows; vendor references)
+
 ## 2026-11-29
 
 * **Update**: [kosa8 documentation] → SecurityFrameworks — https://docs.kosa8.com/guides/secure-agents/

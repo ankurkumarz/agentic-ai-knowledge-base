@@ -33,6 +33,10 @@
 - **[Tech Stack](AgenticTechStack/open-metadata.md)** — New page: OpenMetadata open-source context platform. Source: [OpenMetadata](https://open-metadata.org/)
 - **[Tech Stack](AgenticTechStack/auto-ontology.md)** — New page: NVIDIA Auto Ontology. Source: [NVIDIA GitHub](https://github.com/NVIDIA/auto-ontology)
 
+## 2026-12-08
+
+- **[Agent Platforms](AgentPlatforms/enterprise-platforms-2026.md)** — Added Ema, an HR, IT and Finance agent platform, in a new Additional Platforms section (contributed by an Ema employee, based on vendor-published information). Source: [Ema](https://www.ema.ai/)
+
 ## 2026-11-29
 
 - **[Security](SecurityFrameworks/agent-sandboxing.md)** — Added kosa8 under Cloud-Hosted Sandboxes with a comparison summary row. Source: [kosa8 docs](https://docs.kosa8.com/guides/secure-agents/)
