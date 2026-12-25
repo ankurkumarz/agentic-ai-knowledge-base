@@ -29,7 +29,7 @@ This page covers the 10 enterprise platforms most actively deployed in productio
 | Azure AI Foundry Agent Service | Custom architectures within Azure | Consumption-based, scale-to-zero | Variable |
 | IBM watsonx Orchestrate | Regulated industries (EU AI Act, ITSM) | Essentials / Standard tiers; custom Enterprise | 8–16 weeks |
 | CrewAI Enterprise | Custom multi-agent systems | Free OSS; AMP Cloud from $25/month; Enterprise $60K–$120K/year | Variable |
-| Ema | Employee-facing HR and Finance work, completed end to end | Free trial; enterprise pricing not published | As little as 4 weeks |
+| Ema | Employee-facing HR, IT, and Finance processes | Free trial; enterprise pricing not published | From 4 weeks (vendor-reported) |
 
 ## Platform Details
 
@@ -265,21 +265,21 @@ See the dedicated framework page for full coverage: [CrewAI](../AgenticFramework
 ### Ema
 
 **Vendor**: Ema (founded 2023, Silicon Valley)  
-**Production Adoption**: Enterprises including Wipro, Hitachi, and ADP run Ema's AI Employees at scale
+**Production Adoption**: Vendor lists Wipro, Hitachi, and ADP among its customers
 
-Ema delivers agentic AI solutions for HR, IT, and Finance. Its AI Employees do not stop at answering questions: they complete the work end to end in the systems teams already use, from onboarding and employee requests to ticket resolution and invoice processing. Unlike general-purpose agent builders, Ema ships domain-specific, pre-built AI Employees organized into hubs by line of work, which can be deployed as-is or customized.
+Ema offers agents for HR, IT, and Finance, which it calls "AI Employees". According to the vendor, they execute tasks in connected enterprise systems, such as onboarding, employee requests, ticket resolution, and invoice processing. The pre-built agents are grouped into hubs by line of work and can be deployed as provided or customized.
 
 **Key Features**:
-- 280+ pre-built AI Employees grouped into HR, IT, and Finance hubs (for example Core HR, Payroll, and Total Rewards)
+- 280+ pre-built AI Employees (vendor-reported), grouped into HR, IT, and Finance hubs (for example Core HR, Payroll, and Total Rewards)
 - Natural-language builder: describe the job and Ema generates the AI Employee and its workflow for review before deployment
 - EmaFusion model layer: routes across 100+ models; vendor-reported 95.4% accuracy vs. 92.8% for the best single model, at about a third of the cost
-- 300+ integrations with enterprise systems such as Workday, ServiceNow, Okta, and ADP
+- 300+ integrations (vendor-reported) with enterprise systems such as Workday, ServiceNow, Okta, and ADP
 - Chat and voice channels; human-in-the-loop controls and governance built in
-- Certifications: ISO 27001:2022, ISO 42001:2023, ISO 27701:2019, ISO 27017, SOC 2 Type II, Cyber Essentials Plus, PCI DSS 4.0.1, CSA STAR Level 1; supports HIPAA-compliant deployments and signs BAAs
+- Vendor-listed certifications: ISO 27001:2022, ISO 42001:2023, ISO 27701:2019, ISO 27017, SOC 2 Type II, Cyber Essentials Plus, PCI DSS 4.0.1, CSA STAR Level 1; supports HIPAA-compliant deployments and signs BAAs
 
 **Pricing**: Free trial at try.ema.ai; enterprise pricing is not published.
 
-**Strengths**: Domain depth in HR and Finance processes with pre-built AI Employees, which shortens time to production (as little as 4 weeks); model-agnostic EmaFusion layer; broad security and AI-management certification set (including ISO 42001).
+**Strengths**: Pre-built, domain-specific agents for HR, IT, and Finance processes, with vendor-reported deployment from 4 weeks; routing across multiple models; security and AI-management certifications (including ISO 42001).
 
 **Limitations**: Enterprise pricing is not published; younger vendor than incumbents such as ServiceNow and IBM; smaller developer and open-source ecosystem than framework-first options such as LangGraph and CrewAI.
 
@@ -293,7 +293,7 @@ Ema delivers agentic AI solutions for HR, IT, and Finance. Its AI Employees do n
 |---|---|---|
 | Customer-facing automation (CX, support) | Agentforce, Kore.ai | CRM grounding, omni-channel, conversational AI depth |
 | Employee-facing IT/HR (ITSM, HRSD) | ServiceNow, Copilot Studio | Deep domain knowledge, M365 integration, governance |
-| End-to-end HR and Finance work with pre-built agents | Ema | Pre-built AI Employees by line of work, 300+ integrations |
+| HR, IT, and Finance processes with pre-built agents | Ema | Pre-built agents by line of work, enterprise system integrations |
 | Back-office and hybrid RPA+AI | UiPath Maestro | Best RPA+AI orchestration; human-robot-agent coordination |
 | Custom production architectures | LangGraph, CrewAI | Precise state management, open-source flexibility |
 | Multimodal or cross-framework | Gemini Enterprise | 200+ models, multimodal streaming, ADK graph orchestration |
