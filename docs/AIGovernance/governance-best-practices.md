@@ -108,13 +108,7 @@ Track these metrics as leading indicators of governance health:
 
 ## Google Agentic ROI Framework
 
-![Google AI Framework](../assets/images/google-ai-impact.png)
-
-![Google AI Framework](../assets/images/google-roi-framework.png)
-
-![Google AI Framework](../assets/images/google-cloud-roi-framework-3.png)
-
-Reference: https://www.youtube.com/watch?v=aqvYd8c36gg&t=1s
+Reference: [Google Agentic ROI Framework (video)](https://www.youtube.com/watch?v=aqvYd8c36gg&t=1s)
 
 ## See Also
 

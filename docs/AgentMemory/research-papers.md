@@ -19,8 +19,6 @@ This section curates key research papers and technical white papers that have sh
 
 Introduced the concept of treating LLMs like operating systems that manage their own memory hierarchy. MemGPT implements a virtual context management system where the LLM can explicitly move data between a limited "main context" (analogous to RAM) and unlimited "external storage" (analogous to disk). This paper established the foundation for the Letta framework.
 
-![MemGPT Architecture](../assets/images/memgpt-os.jpg)
-
 **Key Contributions**:
 - OS-inspired memory hierarchy for LLMs
 - Self-directed memory management via function calls

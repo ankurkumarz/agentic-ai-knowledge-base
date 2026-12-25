@@ -2,6 +2,12 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-25
+
+* **Update**: Broken image repair → PromptEngineering, AgenticFrameworks, AIGovernance, AgentMemory, AgentPlatforms, ReferenceArchitecture — git history
+  * Extended: `docs/assets/images/` (restored five figures deleted in commit e33ac00)
+  * Extended: four pages (replaced six never-committed image embeds with source links)
+
 ## 2026-12-23
 
 * **Update**: [Agentic AI Design Patterns infographic] → DesignPatterns — user-provided image

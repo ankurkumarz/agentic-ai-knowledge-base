@@ -15,8 +15,7 @@ The same Cloud Next '26 announcement also **absorbed Agentspace** into a unified
 
 ## Key Components
 
-![Gemini Enterprise Agent Platform](../assets/images/gemini-enterprise-agent-platform.jpg)
-*Source: [Google Cloud - Gemini Enterprise Agent Platform](https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform)*
+*Architecture diagram: see [Google Cloud - Gemini Enterprise Agent Platform](https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform)*
 
 
 ### Build
