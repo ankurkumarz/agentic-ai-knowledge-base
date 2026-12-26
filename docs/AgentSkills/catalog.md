@@ -179,6 +179,26 @@ A single `CLAUDE.md` file encoding four coding-agent behavior principles derived
 
 ---
 
+### healthvietnam-skills
+**Repository:** [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)
+
+Five domain-specific open-source (`CC-BY-4.0`) clinical, lab, nutrition, maternal/wellness, and multilingual health skills (`lab-result-interpreter`, `nutrition-and-diet-planner`, `maternal-and-family-wellness`, `medical-qa-research`, `sea-multilingual-health-navigator`), backed by a zero-auth, read-only Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`, 11 tools) and 41 clinical/health tools (16 core WHO Asia-Pacific & peer-reviewed formulas). Educational reference only — avoid sending identifiable PHI over Remote MCP.
+
+| Attribute | Detail |
+|---|---|
+| Install | `npx skills add healthvietnam/healthvietnam.com` |
+| Remote MCP (HTTP) | `https://healthvietnam.com/mcp` (zero auth, read-only) |
+| Skills included | `lab-result-interpreter`, `nutrition-and-diet-planner`, `maternal-and-family-wellness`, `medical-qa-research`, `sea-multilingual-health-navigator` |
+| Languages | 8 live MCP/skill languages (`vi`, `en`, `zh`, `lo`, `km`, `my`, `th`, `id`); 15-language web directory |
+| License | CC-BY-4.0 |
+
+**Key capabilities:**
+- Deterministic clinical calculations via `calculate_health_metric` and `recommend_clinical_tools` (WHO Asia-Pacific BMI, CKD-EPI 2021 eGFR, ADAG HbA1c, FIB-4, HOMA-IR, MET exercise zones)
+- Read-only evidence-based medical guide search, ICD-10 / WHO ATC hubs, and 2-level knowledge graph lookup (`search_medical_guides`, `search_medical_hubs`, `get_medical_knowledge_graph`) with canonical URLs
+- Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, and Antigravity via `SKILL.md` or Streamable HTTP MCP
+
+---
+
 ## Comparison Summary
 
 | Skill / Repo | Category | Primary Benefit | Install method | Harness scope |
@@ -189,6 +209,7 @@ A single `CLAUDE.md` file encoding four coding-agent behavior principles derived
 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Internet access | Multi-platform browsing (zero API fees) | Agent-driven install via URL | Claude Code, OpenClaw, Cursor, Windsurf |
 | [caveman](https://github.com/juliusbrussee/caveman) | Token compression | 33%+ fewer input tokens, same answers | `npm install -g @caveman-ai/cli` | Claude Code, Codex, Gemini, Aider, Kilo, and more |
 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Agent behavior | 4 principles reducing costly LLM coding mistakes | `CLAUDE.md` append / marketplace | Claude Code, Cursor |
+| [healthvietnam-skills](https://github.com/healthvietnam/healthvietnam.com) | Health & clinical research | 5 `SKILL.md` workflows + zero-auth Remote MCP (41 tools) | `npx skills add` / Streamable HTTP | Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity |
 
 ---
 
@@ -212,3 +233,4 @@ A single `CLAUDE.md` file encoding four coding-agent behavior principles derived
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Multi-platform internet-access skill with zero API fees and multi-backend fallback routing
 - [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) — Token compression skill and proxy; 33.2% fewer input tokens across whole sessions, cited by Adobe Research and JetBrains
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — CLAUDE.md encoding four LLM coding-behavior principles derived from Andrej Karpathy's observations
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) — Five open-source (CC-BY-4.0) clinical, lab, nutrition, wellness, and 8-language health research skills backed by a zero-auth Remote MCP (`https://healthvietnam.com/mcp`)
