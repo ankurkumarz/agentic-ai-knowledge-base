@@ -9,7 +9,8 @@
 
 body { --vc-display: "Space Grotesk", var(--md-text-font-family); }
 
-[data-md-color-scheme="default"] {
+/* Light tokens apply to every scheme, so dark mode falls back to them in print. */
+[data-md-color-scheme] {
   --vc-ink: #12151c;
   --vc-paper: #e8e9ec;
   --vc-signal: #2454ff;
@@ -19,14 +20,16 @@ body { --vc-display: "Space Grotesk", var(--md-text-font-family); }
   --vc-card: #f7f8fa;
 }
 
-[data-md-color-scheme="slate"] {
-  --vc-ink: #eceef2;
-  --vc-paper: #0d1016;
-  --vc-signal: #6d92ff;
-  --vc-signal-dark: #9db4ff;
-  --vc-wire: #262b36;
-  --vc-slate: #98a0b0;
-  --vc-card: #141922;
+@media screen {
+  [data-md-color-scheme="slate"] {
+    --vc-ink: #eceef2;
+    --vc-paper: #0d1016;
+    --vc-signal: #6d92ff;
+    --vc-signal-dark: #9db4ff;
+    --vc-wire: #262b36;
+    --vc-slate: #98a0b0;
+    --vc-card: #141922;
+  }
 }
 
 [data-md-color-scheme] {
@@ -54,11 +57,21 @@ body { --vc-display: "Space Grotesk", var(--md-text-font-family); }
 /* ---------- header ---------- */
 
 .md-header {
-  background: color-mix(in srgb, var(--vc-paper) 92%, transparent);
-  backdrop-filter: blur(6px);
+  background: transparent;
   color: var(--vc-ink);
   border-bottom: 1px solid var(--vc-wire);
   box-shadow: none;
+}
+
+/* The blur sits on a pseudo-element because backdrop-filter on the header itself
+   would trap the full-screen mobile search panel inside it. */
+.md-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--vc-paper) 92%, transparent);
+  backdrop-filter: blur(6px);
 }
 
 .md-header--shadow { box-shadow: none; }
@@ -198,6 +211,16 @@ label.md-header__button[for="__search"] { color: var(--vc-slate); }
 
 .md-typeset img { border-radius: 8px; }
 .md-typeset a > img { border-radius: 3px; }
+
+/* Diagrams are drawn for a light page (Mermaid's default theme, transparent
+   PNGs), so give them a light backing in dark mode. */
+[data-md-color-scheme="slate"] .md-typeset .mermaid,
+[data-md-color-scheme="slate"] .md-typeset img:not([src*="shields.io"]) { background: #fff; }
+
+[data-md-color-scheme="slate"] .md-typeset .mermaid {
+  padding: .8rem;
+  border-radius: 8px;
+}
 
 .md-nav__title { font-family: var(--vc-display); }
 
