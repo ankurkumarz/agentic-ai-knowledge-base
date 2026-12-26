@@ -209,7 +209,7 @@ Treat Persona and explicit Tool Interface as useful additions when designing sys
 
 ## See Also
 - [Multi-Agent Systems](multi-agent-system.md)
-- [12-Factor Agents](12-factor-agents.md)
+- [Applying the Twelve-Factor App to Agent Services](12-factor-agents.md)
 - [Agent Development Frameworks](../AgenticFrameworks/README.md)
 - [Agent Technology Stack](../AgenticTechStack/README.md)
 - [Agentic Architectural Patterns — Arsanjani & Bustos](../DesignPatterns/arsanjani-patterns.md)

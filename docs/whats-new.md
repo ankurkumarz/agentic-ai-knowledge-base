@@ -5,6 +5,10 @@
 
 ---
 
+## 2026-12-26
+
+- **[Architecture](Architecture/12-factor-agents.md)** — Retitled the former "12-Factor Agents" page to "Applying the Twelve-Factor App to Agent Services" and clarified that its factors come from the Twelve-Factor App, not HumanLayer's 12-Factor Agents. Source: [Issue #77](https://github.com/ankurkumarz/agentic-ai-knowledge-base/issues/77)
+
 ## 2026-12-23
 
 - **[Design Patterns](DesignPatterns/system-theoretic-patterns.md)** — Added an overview infographic of the 12 agentic design patterns, their four categories, and GoF mappings.

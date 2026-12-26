@@ -176,7 +176,7 @@ A guided, client-side wizard that helps you find the right starting point in thi
           WizardUtils.page('Architecture Components Selection', 'Architecture/components-selection.md', 'How to choose the building blocks of an agentic system.'),
           WizardUtils.page('Multi-Agent Systems', 'Architecture/multi-agent-system.md', 'Topologies and coordination patterns for multiple agents.'),
           WizardUtils.page('OpenAI Design Patterns', 'DesignPatterns/openai-patterns.md', 'Common agentic design patterns.'),
-          WizardUtils.page('12-Factor Agents', 'Architecture/12-factor-agents.md', 'Principles for building reliable agent systems.')
+          WizardUtils.page('Applying the Twelve-Factor App to Agent Services', 'Architecture/12-factor-agents.md', 'Deployment and operational principles for agent services.')
         ]
       },
       {

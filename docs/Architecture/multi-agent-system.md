@@ -605,7 +605,7 @@ The AWS Solutions Architecture team's Deep Insight system is an open-source, pro
 - [Agent Development Frameworks](../AgenticFrameworks/README.md)
 - [FreePHDLabor](../AgenticFrameworks/freephdlabor.md) — hierarchical ManagerAgent + specialized-worker multiagent framework for automated scientific research
 - [Architecture Components Selection](components-selection.md)
-- [12-Factor Agents](12-factor-agents.md)
+- [Applying the Twelve-Factor App to Agent Services](12-factor-agents.md)
 - [Context Engineering](../ContextEngineering/README.md)
 - [AWS AgentCore](../AgentPlatforms/aws-agentcore.md)
 - [A2A Protocol](../Standards/agent2agent.md)

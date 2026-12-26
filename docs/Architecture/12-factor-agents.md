@@ -1,15 +1,26 @@
 ---
 type: Architecture
-title: "12-Factor Agents"
-description: "The [12-Factor Agent](https://github"
+title: "Applying the Twelve-Factor App to Agent Services"
+description: "Applies the deployment and operational principles of the Twelve-Factor App methodology to agentic AI services."
 tags: [architecture, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-26T00:00:00Z
 ---
-# 12-Factor Agents
+<a id="12-factor-agents"></a>
+
+# Applying the Twelve-Factor App to Agent Services
 
 ## Overview
 
-The [12-Factor Agent](https://github.com/humanlayer/12-factor-agents) methodology provides a set of best practices for building scalable, maintainable, and portable agentic AI applications. Inspired by the 12-Factor App methodology, these principles ensure agents can be deployed consistently across different environments.
+This page applies the [Twelve-Factor App](https://12factor.net/) methodology to services that run agentic AI applications. The twelve factors below are those of the Twelve-Factor App, adapted with agent-specific guidance and examples. They cover how a service is built, configured, deployed and operated.
+
+They are not the factors of HumanLayer's [12-Factor Agents](https://github.com/humanlayer/12-factor-agents), a separate methodology inspired by the Twelve-Factor App:
+
+| Methodology | Focus | Example factors |
+|---|---|---|
+| [Twelve-Factor App](https://12factor.net/) (covered on this page) | Deployment and operational principles for software-as-a-service applications | Codebase, Config, Processes, Logs |
+| [12-Factor Agents](https://github.com/humanlayer/12-factor-agents) (HumanLayer) | Design principles for LLM-powered agent applications | Own your prompts, Own your context window, Own your control flow, Small focused agents |
+
+The two address different concerns and can be used together.
 
 ## The Twelve Factors
 
@@ -309,3 +320,8 @@ class AgentManager:
 - [Multi-Agent Systems](multi-agent-system.md)
 - [Agent Observability](../Observability/Readme.md)
 - [Best Practices](../ProductionBestPractices/README.md)
+
+## References
+
+- [The Twelve-Factor App](https://12factor.net/) — source of the twelve factors on this page
+- [12-Factor Agents (HumanLayer)](https://github.com/humanlayer/12-factor-agents) — separate agent application design principles, not covered factor by factor here

@@ -50,7 +50,7 @@ Our comprehensive knowledge base structure provides systematic coverage of all a
 - **Agentic Architecture Components**: Selection criteria for system components
 - **Design Pattern Selection**: Proven patterns including OpenAI's agentic patterns, the Arsanjani & Bustos pattern catalog (Agent Router, Supervisor, Swarm, Blackboard, FCoT, Instruction Fidelity Auditing, Adaptive Retry, Canary Agent Testing, and 20+ others), and Confluent's event-driven realizations of Orchestrator-Worker, Hierarchical, Blackboard, and Market-Based patterns over Kafka/Flink
 - **Multi-agent Systems**: Four architectures (centralized, decentralized, hierarchical, hybrid); Supervisor vs. Swarm comparison; Agent Router pattern; seven benefits; failure modes and decision framework; framework comparison for architecture selection; event-driven (Kafka consumer-group) realizations of Orchestrator-Worker, Hierarchical, Blackboard, and Market-Based coordination
-- **12-Factor Agents**: Principles for building reliable LLM applications
+- **Applying the Twelve-Factor App to Agent Services**: Deployment and operational principles for agent services
 - **Gartner LLM Patterns**: Industry-recognized design patterns
 
 ### **5. Agent Development Frameworks**

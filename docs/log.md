@@ -2,6 +2,11 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-26
+
+* **Update**: [Twelve-Factor App attribution fix] → Architecture — https://github.com/ankurkumarz/agentic-ai-knowledge-base/issues/77
+  * Extended: `docs/Architecture/12-factor-agents.md` (Retitled; attributed the twelve factors to the Twelve-Factor App and distinguished HumanLayer's 12-Factor Agents)
+
 ## 2026-12-25
 
 * **Update**: Broken image repair → PromptEngineering, AgenticFrameworks, AIGovernance, AgentMemory, AgentPlatforms, ReferenceArchitecture — git history
