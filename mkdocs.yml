@@ -5,14 +5,30 @@ docs_dir: 'docs'
 site_dir: 'html'
 theme:
   name: 'material'
+  custom_dir: overrides
+  logo: assets/brand/vedcraft-logo.png
+  favicon: assets/brand/favicon.png
+  font: false  # Inter, Space Grotesk and JetBrains Mono load in overrides/main.html
+  # Light is the default; dark only on request, matching vedcraft.com.
   palette:
-    primary: indigo
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light
   features:
     - navigation.top
     - search.highlight
-  custom_dir: docs/assets
-  extra_css:
-    - stylesheets/extra.css
+
+extra_css:
+  - assets/stylesheets/extra.css
 
 copyright: 'Supported by <a href="https://vedxai.com/" target="_blank" rel="noopener">VedXAI</a>, an initiative by <a href="https://vedcraft.com/" target="_blank" rel="noopener">Vedcraft</a>'
 

@@ -1,13 +1,246 @@
-/* Hide the right-side table of contents */
-.md-sidebar--secondary {
-    display: none !important;
+/* Vedcraft brand theme for MkDocs Material.
+   Tokens and component recipes come from the publication's DESIGN.md and
+   src/styles/global.css (github.com/vedcraft/vedcraft-publication). */
+
+:root {
+  --md-text-font: "Inter";
+  --md-code-font: "JetBrains Mono";
 }
 
-/* Adjust main content to use full width when right sidebar is hidden */
-.md-main__inner {
-    margin-right: 0 !important;
+body { --vc-display: "Space Grotesk", var(--md-text-font-family); }
+
+[data-md-color-scheme="default"] {
+  --vc-ink: #12151c;
+  --vc-paper: #e8e9ec;
+  --vc-signal: #2454ff;
+  --vc-signal-dark: #173bb8;
+  --vc-wire: #cbcdd4;
+  --vc-slate: #565a66;
+  --vc-card: #f7f8fa;
 }
 
-.md-content {
-    margin-right: 0 !important;
+[data-md-color-scheme="slate"] {
+  --vc-ink: #eceef2;
+  --vc-paper: #0d1016;
+  --vc-signal: #6d92ff;
+  --vc-signal-dark: #9db4ff;
+  --vc-wire: #262b36;
+  --vc-slate: #98a0b0;
+  --vc-card: #141922;
 }
+
+[data-md-color-scheme] {
+  --md-default-bg-color: var(--vc-paper);
+  --md-default-fg-color: var(--vc-ink);
+  --md-default-fg-color--light: var(--vc-slate);
+  --md-default-fg-color--lighter: color-mix(in srgb, var(--vc-slate) 55%, transparent);
+  --md-default-fg-color--lightest: var(--vc-wire);
+  --md-primary-fg-color: var(--vc-signal);
+  --md-primary-fg-color--light: var(--vc-signal);
+  --md-primary-fg-color--dark: var(--vc-signal-dark);
+  --md-primary-bg-color: var(--vc-ink);
+  --md-primary-bg-color--light: var(--vc-slate);
+  --md-accent-fg-color: var(--vc-signal-dark);
+  --md-accent-fg-color--transparent: color-mix(in srgb, var(--vc-signal) 12%, transparent);
+  --md-typeset-color: var(--vc-ink);
+  --md-typeset-a-color: var(--vc-signal);
+  --md-code-bg-color: var(--vc-card);
+  --md-code-fg-color: var(--vc-ink);
+  --md-typeset-table-color: var(--vc-wire);
+  --md-footer-bg-color: var(--vc-paper);
+  --md-footer-fg-color: var(--vc-ink);
+}
+
+/* ---------- header ---------- */
+
+.md-header {
+  background: color-mix(in srgb, var(--vc-paper) 92%, transparent);
+  backdrop-filter: blur(6px);
+  color: var(--vc-ink);
+  border-bottom: 1px solid var(--vc-wire);
+  box-shadow: none;
+}
+
+.md-header--shadow { box-shadow: none; }
+
+.vc-wordmark {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--vc-display);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.vc-wordmark,
+.vc-wordmark:hover { color: var(--vc-ink); }
+.vc-wordmark img { margin-right: .35rem; }
+.vc-wordmark span { color: var(--vc-signal); }
+
+.md-header__title {
+  margin-left: .8rem;
+  padding-left: .8rem;
+  border-left: 1px solid var(--vc-wire);
+  font-family: var(--vc-display);
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.vc-sitename { color: inherit; }
+
+.md-header__option .md-header__button,
+label.md-header__button[for="__search"] { color: var(--vc-slate); }
+
+.vc-cta {
+  margin-left: .4rem;
+  padding: .4rem .85rem;
+  border-radius: 6px;
+  background: var(--vc-ink);
+  font-size: .7rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.vc-cta,
+.vc-cta:hover,
+.vc-cta:focus { color: var(--vc-paper); }
+
+.vc-nav {
+  display: flex;
+  gap: 1.1rem;
+  padding: .1rem .8rem .5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+  font-size: .7rem;
+  font-weight: 500;
+}
+
+.vc-nav a { color: var(--vc-slate); transition: color .15s; }
+.vc-nav a:hover { color: var(--vc-ink); }
+.vc-nav a.vc-nav__advisor { color: var(--vc-signal); font-weight: 600; }
+
+.md-search__form {
+  background: var(--vc-card);
+  border: 1px solid var(--vc-wire);
+  border-radius: 6px;
+}
+
+/* ---------- search and drawer ---------- */
+
+@media screen and (max-width: 59.984375em) {
+  .md-search__form { border: 0; border-radius: 0; }
+}
+
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary .md-nav__title[for="__drawer"] {
+    background: var(--vc-card);
+    color: var(--vc-ink);
+    border-bottom: 1px solid var(--vc-wire);
+    font-family: var(--vc-display);
+  }
+  .md-nav--primary .md-nav__source { display: none; }
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-header__title { display: none; }
+  .vc-wordmark { margin-right: auto; }
+}
+
+/* ---------- typography ---------- */
+
+.md-typeset {
+  font-size: .8rem;
+  line-height: 1.55;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--vc-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--vc-ink);
+}
+
+.md-typeset h1 { font-size: clamp(1.4rem, 4.5vw, 2rem); line-height: 1.15; }
+.md-typeset h2 { font-size: 1.2rem; margin-top: 2em; }
+.md-typeset h3 { font-size: .95rem; }
+
+.md-typeset code { font-size: .88em; border: 1px solid var(--vc-wire); border-radius: 4px; }
+.md-typeset pre > code {
+  font-size: .675rem;
+  line-height: 1.6;
+  border-radius: 8px;
+}
+
+.md-typeset blockquote {
+  border-left: 3px solid var(--vc-signal);
+  color: var(--vc-slate);
+}
+
+.md-typeset table:not([class]) {
+  font-size: .7rem;
+  border: 1px solid var(--vc-wire);
+  border-radius: 8px;
+}
+
+.md-typeset table:not([class]) th {
+  background: color-mix(in srgb, var(--vc-signal) 10%, var(--vc-paper));
+  font-weight: 600;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--vc-ink) 5%, var(--vc-paper));
+}
+
+.md-typeset img { border-radius: 8px; }
+.md-typeset a > img { border-radius: 3px; }
+
+.md-nav__title { font-family: var(--vc-display); }
+
+/* Terminal-style eyebrow, as used on vedcraft.com. */
+.md-typeset .vc-eyebrow {
+  margin-bottom: .5rem;
+  font-family: var(--md-code-font-family);
+  font-size: .625rem;
+  letter-spacing: .02em;
+  color: var(--vc-signal);
+}
+
+.md-typeset .vc-eyebrow::before {
+  content: "$ ";
+  color: var(--vc-slate);
+  opacity: .55;
+}
+
+/* ---------- footer ---------- */
+
+.vc-footer {
+  border-top: 1px solid var(--vc-wire);
+  color: var(--vc-slate);
+  font-size: .65rem;
+}
+
+.vc-footer__grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem 1.4rem;
+  width: 100%;
+  padding: 1.4rem .8rem .8rem;
+}
+
+.vc-footer__grid .vc-wordmark { font-size: .85rem; }
+.vc-footer__links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.vc-footer__links a { color: var(--vc-slate); }
+.vc-footer__links a:hover { color: var(--vc-signal); }
+
+.vc-footer__copy { width: 100%; padding: 0 .8rem 1.2rem; }
+.vc-footer__copy a { color: var(--vc-signal); }
+
+/* The header is two rows tall, so anchor jumps need more clearance. */
+.md-typeset [id] { scroll-margin-top: 4.6rem !important; }

@@ -2,10 +2,9 @@
 okf_version: "0.1"
 ---
 
+<p class="vc-eyebrow">vedcraft / knowledge-base</p>
+
 # Agentic AI Knowledge Base
-
-
-![Agentic AI](./assets/images/agentic-header.png)
 
 A comprehensive, structured knowledge repository consolidating cutting-edge research, patterns, frameworks, and best practices for building, deploying, and operating agentic AI systems at scale.
 

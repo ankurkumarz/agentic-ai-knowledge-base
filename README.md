@@ -2,7 +2,7 @@
 
 # Agentic AI Knowledge Base
 
-![Agentic AI](docs/assets/images/agentic-header.png)
+[![Vedcraft — Agentic AI Knowledge Base](docs/assets/brand/readme-banner.png)](https://agentic-ai.readthedocs.io)
 
 A comprehensive, structured knowledge repository consolidating cutting-edge research, patterns, frameworks, and best practices for building, deploying, and operating agentic AI systems at scale.
 
