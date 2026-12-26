@@ -2509,3 +2509,11 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `docs/assets/images/design-patterns-adp-overview.png` | New image asset (user-provided infographic of the 12 ADPs) |
 | `docs/DesignPatterns/system-theoretic-patterns.md` | Added overview infographic under the 12-pattern section |
 | `docs/log.md`, `docs/whats-new.md` | Logged update |
+
+## [2026-12-26] update | Twelve-Factor App attribution fix (https://github.com/ankurkumarz/agentic-ai-knowledge-base/issues/77) | sections touched: Architecture
+
+| File | Change |
+|---|---|
+| `docs/Architecture/12-factor-agents.md` | Retitled; corrected front matter and overview; added References |
+| `mkdocs.yml`, `README.md`, `docs/index.md`, `docs/Wizard/README.md`, `docs/Architecture/components-selection.md`, `docs/Architecture/multi-agent-system.md` | Updated link labels |
+| `docs/log.md`, `docs/whats-new.md` | Logged update |

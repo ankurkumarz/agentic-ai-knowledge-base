@@ -51,7 +51,7 @@ Our comprehensive knowledge base spans 18 structured sections covering the entir
 - **Agentic Architecture Components**: Selection criteria for system components
 - **Design Pattern Selection**: Proven patterns including OpenAI's agentic patterns
 - **Multi-agent Systems**: Coordination and orchestration patterns
-- **12-Factor Agents**: Principles for building reliable LLM applications
+- **Applying the Twelve-Factor App to Agent Services**: Deployment and operational principles for agent services
 - **Gartner LLM Patterns**: Industry-recognized design patterns
 
 ### **4. Agent Development Frameworks**
