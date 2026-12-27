@@ -4,6 +4,11 @@
 
 ## 2026-12-27
 
+* **Update**: [Agent sandbox landscape, vendor documentation] → SecurityFrameworks, Standards, index — https://docs.e2b.dev/
+  * Extended: `docs/SecurityFrameworks/agent-sandboxing.md`
+  * Extended: `docs/SecurityFrameworks/openshell.md`
+  * Extended: `docs/Standards/k8s-agent-sandbox.md`
+
 * **Ingest**: [Software Factory: An Autonomy Maturity Model for the Enterprise — Factory] → MaturityModels, SoftwareAIFactory, ProductionBestPractices, Observability, SecurityFrameworks, EvaluationFrameworks, AgentOps, AgentHarness — https://factory.com/software-factory-whitepaper
   * Created: `docs/MaturityModels/factory-autonomy.md`
   * Extended: `docs/MaturityModels/README.md`

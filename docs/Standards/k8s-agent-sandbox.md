@@ -3,7 +3,7 @@ type: Standard
 title: Kubernetes Agent Sandbox
 description: "Agent Sandbox is a Kubernetes-native standard, proposed in Google's Open Source Blog (November 2025) and launched as a formal subproject of Kubernetes SIG Apps at KubeCon Atlanta (November 2025), f..."
 tags: [standards, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Kubernetes Agent Sandbox
 
@@ -104,13 +104,14 @@ Agent Substrate is a distinct Google open-source project — not a renamed or me
 
 **Repository detail (`github.com/agent-substrate/substrate`, Apache-2.0):**
 
-- **Model.** Maps many stateful *actors* onto a smaller pool of *workers*, snapshotting idle actors out of memory and restoring them when a request arrives. The README claims resume in under 400 ms, more than 1,500 activations per second, and about 10× density over standard containers. These are the project's own benchmark claims and were not independently verified.
+- **Model.** Maps many stateful *actors* onto a smaller pool of *workers*, snapshotting idle actors out of memory and restoring them when a request arrives. The README claims resume in under 500 ms, more than 500 activations per second, and 10× density over standard containers. These are the project's own claims and were not independently verified. *(Updated: an earlier README claimed under 400 ms and more than 1,500 activations per second.)*
 - **Components.** `ateapi` (gRPC control-plane API for actor and worker lifecycles), `atelet` (node-level DaemonSet supervising worker pods and snapshotting), `atecontroller` (reconciles WorkerPool resources), `atenet` (Envoy routing and proxy sidecars), `ate-idp-server` (serves the discovery document and keys for verifying actor JWTs), `ateworker-gvisor` / `ateworker-microvm` (run actors in gVisor or Cloud Hypervisor microVMs), and `kubectl-ate`.
 - **Isolation.** Actors run in gVisor (`runsc`) or a Cloud Hypervisor microVM. The README states that plain Linux containers are not supported.
 - **Identity and credentials.** Each actor receives a short-lived SPIFFE X.509 certificate by default, and the egress gateway can mint per-actor JWTs. Actors hold no identity tokens, API keys, or cloud credentials; the egress gateway (`atenet-egress`) injects credentials into approved outbound requests from outside the sandbox. See [Agent Identity](../SecurityFrameworks/agent-identity.md) for the identity model this relies on.
 - **Network.** Default-deny: no inbound path except the ingress router, and no lateral actor-to-actor or control-plane access. The egress gateway can serve as a replaceable enforcement point for authorization, data-loss prevention, or prompt-injection scanning.
 - **Framework compatibility.** Runs standard OCI images without SDK changes. The README names ADK, LangChain, Claude Code, Codex, Antigravity, and MCP servers.
-- **Maturity.** The README calls Agent Substrate pre-1.0, with no backward-compatibility guarantee, and targets the latest stable Kubernetes release plus the previous minor. The contributing guide says the project is "VERY young" and may not accept contributions outside its near-term core and demo focus.
+- **Governance.** A CNCF Sandbox project since November 2026; project site at [ate.dev](https://ate.dev).
+- **Maturity.** The README called Agent Substrate pre-1.0, with no backward-compatibility guarantee, and targets the latest stable Kubernetes release plus the previous minor. The contributing guide says the project is "VERY young" and may not accept contributions outside its near-term core and demo focus.
 - **Contrast with OpenShell.** [OpenShell](../SecurityFrameworks/openshell.md) takes a host- and policy-centred approach to the same credential-isolation problem; Substrate is cluster-scheduled and snapshot-centred.
 
 ## See Also

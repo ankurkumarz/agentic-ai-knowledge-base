@@ -181,7 +181,7 @@ A dedicated section consolidating all production-readiness guidance — cross-cu
 - **Risk Management**: Rogue actions, data disclosure, prompt injection, and mitigation strategies
 - **Agent Identity**: Per-agent, short-lived identities for autonomous agents — Google Cloud Agent Identity (SPIFFE-based, not impersonable, with an auth manager for outbound credentials) as the worked example
 - **OpenShell (NVIDIA)**: Apache-2.0 runtime for agent fleets — sandboxes governed by declared filesystem, network, and process policies, with credentials injected only at approved endpoints; early 0.1.x release line
-- **Agent Sandboxing**: Isolation taxonomy spanning OS-level policy, container, microVM, and cloud-hosted tiers — E2B, Daytona, Modal, LangSmith Sandboxes, AWS Lambda MicroVMs, Firecracker, gVisor, Kata Containers, Anthropic srt, and nsjail
+- **Agent Sandboxing**: Isolation taxonomy spanning OS-level policy, container, microVM, and cloud-hosted tiers — grouped by architecture with a selection table: E2B, Daytona, Modal, Vercel, Cloudflare, Northflank, Fly.io Sprites, Docker, MXC, OpenShell, Agent Substrate, OpenSandbox, BoxLite, Firecracker, gVisor, Kata Containers, and more
 - **Prompt Hacking Education**: Learn Prompt Hacking — open-source course covering jailbreaks, prompt injection against GPT Assistants/custom GPTs, and red team/blue team LLM defenses
 
 ### **Cost Management**

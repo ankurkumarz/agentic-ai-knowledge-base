@@ -3,7 +3,7 @@ type: Reference
 title: OpenShell (NVIDIA)
 description: "OpenShell is an Apache-2.0 open-source runtime from NVIDIA that runs autonomous AI agents in sandboxes whose filesystem, network, and process access is governed by declared policies, with credentials injected only at approved endpoints"
 tags: [security, sandboxing, agentic-ai]
-timestamp: 2026-10-24T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # OpenShell (NVIDIA)
 
@@ -12,6 +12,8 @@ timestamp: 2026-10-24T00:00:00Z
 OpenShell describes itself as "the safe, private runtime for fleets of autonomous AI agents." Operators declare in a policy what each agent may access, and OpenShell enforces that policy around the agent's sandbox. It sits in the **sandboxing and execution-governance** layer of the agent stack: it is neither an agent framework nor a model provider, and it does not decide what an agent should do. Its role is to bound what the agent can touch and to keep credentials out of the agent's reach.
 
 The project is relevant to the wider [agent sandboxing](agent-sandboxing.md) discussion because it combines three controls that are often treated separately: kernel-level enforcement, a declarative policy model, and credential brokering.
+
+NVIDIA donated the project to the Cloud Native Computing Foundation, which accepted it as a Sandbox project in November 2026. Development moved to [ai-openshell/openshell](https://github.com/ai-openshell/openshell).
 
 ## Key Concepts / Architecture
 
@@ -66,7 +68,8 @@ Extensibility is described through middleware, interceptors, and compute drivers
 
 ## References
 
-- [NVIDIA/OpenShell — GitHub repository](https://github.com/NVIDIA/OpenShell) — README, license, and component overview
+- [ai-openshell/openshell — GitHub repository](https://github.com/ai-openshell/openshell) — current repository (formerly NVIDIA/OpenShell)
+- [Welcoming OpenShell to the CNCF](https://www.cncf.io/blog/2026/11/10/welcoming-openshell-to-the-cncf-open-governance-to-secure-agentic-ai/) — donation and governance
 - [OpenShell documentation](https://docs.nvidia.com/openshell/latest/) — main documentation set
 - [OpenShell architecture](https://docs.nvidia.com/openshell/latest/about/architecture) — how the gateway, sandboxes, policies, and providers fit together
 - [OpenShell support matrix](https://docs.nvidia.com/openshell/latest/about/support-matrix) — supported platforms
