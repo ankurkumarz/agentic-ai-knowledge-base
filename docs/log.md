@@ -2,6 +2,11 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-27
+
+* **Update**: [Depot Sandboxes documentation] → SecurityFrameworks — https://depot.dev/docs/sandboxes/overview
+  * Extended: `docs/SecurityFrameworks/agent-sandboxing.md` (Added Depot Sandboxes under Cloud-Hosted Sandboxes, a Comparison Summary row and References)
+
 ## 2026-12-26
 
 * **Update**: [Twelve-Factor App attribution fix] → Architecture — https://github.com/ankurkumarz/agentic-ai-knowledge-base/issues/77

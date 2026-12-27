@@ -3,7 +3,7 @@ type: Playbook
 title: Agent Sandboxing
 description: "Sandboxing is the practice of running agent-invoked code or tools in an isolated execution environment that constrains what resources the process can access"
 tags: [security, agentic-ai]
-timestamp: 2026-11-29T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agent Sandboxing
 
@@ -185,6 +185,26 @@ See [Kubernetes Agent Sandbox](../Standards/k8s-agent-sandbox.md) for full archi
 - **Limitations**: Closed-source runtime; Windows support is in preview through WSL2; Docker Engine API containers run in a shared engine VM rather than a microVM each ([JavaScript paths](https://docs.kosa8.com/guides/js-overview/)); the vendor's own docs note that request bodies to an allowed host are not inspected ([Securing an agent](https://docs.kosa8.com/guides/secure-agents/))
 - **Agent relevance**: Coding agents, tests and RL rollouts that need a network allow-list, keys kept outside the sandbox, and an audit record of what the agent did
 
+#### Depot Sandboxes
+
+[Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) are managed Linux microVMs for running code, tests and agents. Teams can control them from their own code with the Sandbox SDK, or connect Claude Code, Claude Managed Agents, OpenAI, Devin or Amp so the agent's commands run on Depot ([Managed Agents](https://depot.dev/docs/managed-agents/overview)). It is a commercial product with a 7-day trial.
+
+| Attribute | Detail |
+|---|---|
+| Deployment model | Managed cloud |
+| Isolation mechanism | MicroVM per sandbox, x86-64 or ARM64; Docker can run inside ([overview](https://depot.dev/docs/sandboxes/overview)) |
+| Resources | 2 to 64 vCPUs through the SDK; default 2 vCPUs, 4 GB memory, 100 GB disk ([SDK reference](https://depot.dev/docs/api/sandbox-sdk-reference)) |
+| Max runtime | 24 hours; default timeout 120 minutes ([SDK reference](https://depot.dev/docs/api/sandbox-sdk-reference)) |
+| Network policy | Allow or deny rules by hostname, domain, IP or CIDR, assignable to Managed Agents connections, with logs of DNS lookups and outbound connections ([Network policies](https://depot.dev/docs/network-policies)) |
+| Private services | Sandboxes can join the organization's Tailscale tailnet ([Tailscale](https://depot.dev/docs/integrations/tailscale)) |
+| State | File snapshots of the home directory and `/workspace`, up to 25 GiB ([Snapshot and resume](https://depot.dev/docs/api/sandbox-sdk-reference#snapshot-and-resume)) |
+| SDK languages | TypeScript/JavaScript (Node.js 20+) |
+| License | Proprietary service; SDK MIT ([depot/sandbox-sdk](https://github.com/depot/sandbox-sdk)) |
+
+- **Strengths**: Works with existing agent providers without running workers yourself; outbound rules and network logs for agent runs; build caches carry over between runs
+- **Limitations**: Linux only; no Python SDK; snapshots keep files, not running processes or memory; standard container images can't be booted directly ([custom images](https://depot.dev/docs/api/sandbox-sdk-reference)); a stopped sandbox can't be restarted
+- **Agent relevance**: Coding agents that need to build and test real projects, including Docker builds, away from a developer's laptop
+
 ---
 
 ### Infrastructure Primitives
@@ -283,6 +303,7 @@ See [Anthropic Sandbox Runtime](./anthropic-sandbox-runtime.md) for full detail.
 | **LangSmith Sandboxes** | Cloud SaaS (Private Preview) | Not published | High (microVM) | Yes — untrusted agent code & eval scaling | Cloud | Proprietary |
 | **AWS Lambda MicroVMs** | Cloud (managed) | ~100–200 ms added cold start | Very High (Firecracker microVM) | Partial — general serverless, AWS-native agent stacks | Cloud (AWS) | Proprietary (managed service) |
 | **kosa8** | Cloud SaaS / Local / Self-hosted | Seconds | High (microVM) | Yes — agent sandboxes with host-side egress control and key brokering | macOS, Linux, Windows (WSL2, preview), Cloud | Proprietary (SDKs MIT) |
+| **Depot Sandboxes** | Cloud SaaS | Not published | High (microVM) | Yes — coding agents that build and test code | Cloud (Linux) | Proprietary (SDK MIT) |
 | **Docker Sandboxes** | Local (developer machine) | Fast (sub-VM) | High (microVM) | Yes — local AI coding agents (Claude Code, Kiro, Gemini CLI, etc.) | macOS, Windows | Proprietary |
 | **Kubernetes Agent Sandbox** | Self-hosted (Kubernetes) | < 1 ms (warm pool) | Configurable: Low→Very High | Yes — multi-tenant k8s agent platforms | Any Kubernetes cluster | Apache-2.0 |
 | **Anthropic srt** | OS-level | < 10 ms | Medium (policy-based) | Yes — MCP server focus | macOS, Linux | Apache-2.0 |
@@ -372,3 +393,5 @@ Sandboxing addresses **execution isolation** — it constrains what a running pr
 - [AWS Lambda MicroVMs Guide](https://docs.aws.amazon.com/lambda/latest/dg/lambda-microvms-guide.html) — AWS documentation on Firecracker microVM isolation per Lambda invocation, runtime/memory limits, and lifecycle controls
 - [kosa8 docs: Securing an agent](https://docs.kosa8.com/guides/secure-agents/) — microVM per sandbox, host-enforced egress allow-list, host-side key broker, approvals and hash-chained signed audit log
 - [kosa8 docs: Install](https://docs.kosa8.com/guides/install/) — supported hosts: Apple silicon Mac (Virtualization framework), x86-64 Linux (KVM + Cloud Hypervisor), Windows 11 via WSL2 (preview)
+- [Depot docs: Sandboxes](https://depot.dev/docs/sandboxes/overview) — managed Linux microVMs, resources, snapshots and pricing
+- [Depot docs: Network policies](https://depot.dev/docs/network-policies) — outbound allow and deny rules plus network logs for agent runs
