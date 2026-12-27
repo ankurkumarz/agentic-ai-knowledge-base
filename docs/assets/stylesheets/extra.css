@@ -161,6 +161,15 @@ label.md-header__button[for="__search"] { color: var(--vc-slate); }
   .vc-wordmark { margin-right: auto; }
 }
 
+/* Tighter header on phones, or Subscribe is pushed off screen. */
+@media screen and (max-width: 29.984375em) {
+  .md-header__inner { padding: 0 .2rem; }
+  .md-header__button.md-icon { margin: 0; padding: .3rem; }
+  .vc-wordmark { font-size: .9rem; }
+  .vc-wordmark img { width: 24px; height: 24px; margin-right: .25rem; }
+  .vc-cta { margin-left: .2rem; padding: .35rem .5rem; }
+}
+
 /* ---------- typography ---------- */
 
 .md-typeset {
@@ -263,7 +272,7 @@ label.md-header__button[for="__search"] { color: var(--vc-slate); }
 .vc-footer__links a:hover { color: var(--vc-signal); }
 
 .vc-footer__copy { width: 100%; padding: 0 .8rem 1.2rem; }
-.vc-footer__copy a { color: var(--vc-signal); }
+.vc-footer__copy a { color: var(--vc-signal); text-decoration: underline; }
 
 /* The header is two rows tall, so anchor jumps need more clearance. */
 .md-typeset [id] { scroll-margin-top: 4.6rem !important; }
