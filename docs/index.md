@@ -78,6 +78,7 @@ Comprehensive coverage of major development frameworks:
 - **Cursor Workshop**: [Building Your Own Software Factory](SoftwareAIFactory/building-your-own-software-factory.md) covers runnable environments, isolated agents, verification artifacts, and feedback loops, including Q&A.
 - **OpenAI Case Study**: [OpenAI's Agentic Software Factory](SoftwareAIFactory/openai-software-factory.md) covers the accessible reporting on CI/review loops, supervised rollout, Perf Factory, and Sevbot, with an explicit partial-access boundary.
 - **Platforms**: [Factory AI](SoftwareAIFactory/factory-ai.md), [Devin](SoftwareAIFactory/devin.md), and [OpenHands](SoftwareAIFactory/openhands.md) have dedicated sourced pages; individual coding tools remain in the AI Coding Agents category.
+- **Autonomy Maturity Model**: [Factory's readiness model](MaturityModels/factory-autonomy.md) with DMASI and a three-phase rollout; outcome figures are vendor-reported.
 - **Warp Factories**: [Standing factory orchestration](SoftwareAIFactory/warp-factories.md) adds foreman-led work items, definitions as code, explicit hosting/approval boundaries, and reviewed improvement.
 - **Agentic Enterprise Field Guide**: [Building the Agentic Enterprise (Pantsjoha, 2026)](SoftwareAIFactory/building-the-agentic-enterprise.md) covers the Three Pillars (Skills/Context/Culture), RAO loop, eight architectural patterns, AgentOps/EvalOps, platform engineering with AICCoE, and organizational transformation from PoC to production on Google Cloud/ADK.
 
@@ -118,6 +119,7 @@ Comprehensive coverage of major development frameworks:
 - **Google's Perspective**: Cloud-native maturity considerations
 - **IDC's Perspective**: Market evolution and adoption patterns
 - **Arsanjani GenAI Maturity Model**: 7-level framework (data foundation → RAG → tuning → grounding → single-agent → multi-agent) with agent anatomy, the new agentic stack (Function Calling, MCP, A2A), and maturity-to-pattern mapping
+- **Factory Autonomy Maturity Model**: [eight pillars and five levels](MaturityModels/factory-autonomy.md) for repository readiness for autonomous software delivery
 
 ### **10. Agents Marketplace**
 - **AWS AI Agents Marketplace**: Enterprise agent solutions and platforms

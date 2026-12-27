@@ -2517,3 +2517,30 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `docs/Architecture/12-factor-agents.md` | Retitled; corrected front matter and overview; added References |
 | `mkdocs.yml`, `README.md`, `docs/index.md`, `docs/Wizard/README.md`, `docs/Architecture/components-selection.md`, `docs/Architecture/multi-agent-system.md` | Updated link labels |
 | `docs/log.md`, `docs/whats-new.md` | Logged update |
+
+## [2026-12-27] ingest | Software Factory: An Autonomy Maturity Model for the Enterprise — Factory (https://factory.com/software-factory-whitepaper) | sections touched: MaturityModels, SoftwareAIFactory, ProductionBestPractices, Observability, SecurityFrameworks, EvaluationFrameworks, AgentOps, AgentHarness
+
+**Source**: user-provided 16-page PDF, `The-Software-Factory-Autonomy-Maturity-Model.pdf` (binary; not stored in `raw/`). Citation URL supplied by the user; the live page was not opened.
+**Type**: Vendor whitepaper (undated)
+
+| File | Change |
+|---|---|
+| `docs/MaturityModels/factory-autonomy.md` | New page |
+| `docs/MaturityModels/README.md` | Summary, rows, or cross-links |
+| `docs/MaturityModels/agentic-engineering-levels.md` | Summary, rows, or cross-links |
+| `docs/SoftwareAIFactory/factory-ai.md` | Summary, rows, or cross-links |
+| `docs/SoftwareAIFactory/README.md` | Summary, rows, or cross-links |
+| `docs/ProductionBestPractices/testing-evaluations.md` | Summary, rows, or cross-links |
+| `docs/ProductionBestPractices/deployment.md` | Summary, rows, or cross-links |
+| `docs/ProductionBestPractices/security.md` | Summary, rows, or cross-links |
+| `docs/ProductionBestPractices/observability.md` | Summary, rows, or cross-links |
+| `docs/ProductionBestPractices/cost-management.md` | Summary, rows, or cross-links |
+| `docs/Observability/Readme.md` | Summary, rows, or cross-links |
+| `docs/SecurityFrameworks/Readme.md` | Summary, rows, or cross-links |
+| `docs/EvaluationFrameworks/Readme.md` | Summary, rows, or cross-links |
+| `docs/AgentOps/README.md` | Summary, rows, or cross-links |
+| `docs/AgentHarness/harness-engineering.md` | Summary, rows, or cross-links |
+| `docs/index.md` | Summary, rows, or cross-links |
+| `mkdocs.yml` | Added nav entry 14.8 |
+
+**Key knowledge added**: software factory definition; eight pillars; five levels and point thresholds; organizational readiness metric; DMASI; three-phase rollout; capability-to-product map; vendor-reported outcomes (no method given).

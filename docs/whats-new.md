@@ -5,6 +5,10 @@
 
 ---
 
+## 2026-12-27
+
+- **[Factory Autonomy Maturity Model](MaturityModels/factory-autonomy.md)** — New page on a five-level, eight-pillar model for judging whether repositories are ready for autonomous software delivery. Source: [Factory whitepaper](https://factory.com/software-factory-whitepaper)
+
 ## 2026-12-26
 
 - **[Architecture](Architecture/12-factor-agents.md)** — Retitled the former "12-Factor Agents" page to "Applying the Twelve-Factor App to Agent Services" and clarified that its factors come from the Twelve-Factor App, not HumanLayer's 12-Factor Agents. Source: [Issue #77](https://github.com/ankurkumarz/agentic-ai-knowledge-base/issues/77)

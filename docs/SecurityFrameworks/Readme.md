@@ -3,7 +3,7 @@ type: Playbook
 title: Agentic AI Security
 description: "This section provides comprehensive coverage of security frameworks, standards, and best practices for building secure agentic AI systems"
 tags: [security, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agentic AI Security
 
@@ -277,6 +277,10 @@ See [AI Agent Skill Security Scanners](./skill-scanners.md) for full detail, CLI
 
 See [Learn Prompt Hacking](./learn-prompt-hacking.md) for full detail.
 
+## Software Factory Governance Pillar
+
+Factory's [Autonomy Maturity Model](../MaturityModels/factory-autonomy.md) includes a Security & Governance pillar (branch protection, secret and dependency scanning, CODEOWNERS, STRIDE threat modeling, sandbox enforcement, customer-controlled deployment). It is a vendor readiness checklist, not a security standard ([Factory whitepaper](https://factory.com/software-factory-whitepaper)).
+
 ## See Also
 
 - **[Agent Development Frameworks](../AgenticFrameworks/README.md)**: Security considerations for frameworks
@@ -292,3 +296,8 @@ See [Learn Prompt Hacking](./learn-prompt-hacking.md) for full detail.
 - **[Agentic AI Red Teaming Guide (CSA)](./agentic-ai-red-teaming-guide.md)**: 12-category threat taxonomy and four-phase testing methodology for autonomous agents
 - **[Cloud Security Alliance (CSA)](../Standards/csa.md)**: Industry standards body — Agentic AI Red Teaming Guide, MAESTRO threat modeling
 - **[Learn Prompt Hacking](./learn-prompt-hacking.md)**: Open-source jailbreak/prompt-injection course covering offensive techniques and red/blue team defenses
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
+
+## References
+
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

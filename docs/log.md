@@ -2,6 +2,27 @@
 
 > OKF-conformant log (§7). Full ingest details remain in [ingest-log.md](ingest-log.md).
 
+## 2026-12-27
+
+* **Ingest**: [Software Factory: An Autonomy Maturity Model for the Enterprise — Factory] → MaturityModels, SoftwareAIFactory, ProductionBestPractices, Observability, SecurityFrameworks, EvaluationFrameworks, AgentOps, AgentHarness — https://factory.com/software-factory-whitepaper
+  * Created: `docs/MaturityModels/factory-autonomy.md`
+  * Extended: `docs/MaturityModels/README.md`
+  * Extended: `docs/MaturityModels/agentic-engineering-levels.md`
+  * Extended: `docs/SoftwareAIFactory/factory-ai.md`
+  * Extended: `docs/SoftwareAIFactory/README.md`
+  * Extended: `docs/ProductionBestPractices/testing-evaluations.md`
+  * Extended: `docs/ProductionBestPractices/deployment.md`
+  * Extended: `docs/ProductionBestPractices/security.md`
+  * Extended: `docs/ProductionBestPractices/observability.md`
+  * Extended: `docs/ProductionBestPractices/cost-management.md`
+  * Extended: `docs/Observability/Readme.md`
+  * Extended: `docs/SecurityFrameworks/Readme.md`
+  * Extended: `docs/EvaluationFrameworks/Readme.md`
+  * Extended: `docs/AgentOps/README.md`
+  * Extended: `docs/AgentHarness/harness-engineering.md`
+  * Extended: `docs/index.md`
+  * Extended: `mkdocs.yml`
+
 ## 2026-12-26
 
 * **Update**: [Twelve-Factor App attribution fix] → Architecture — https://github.com/ankurkumarz/agentic-ai-knowledge-base/issues/77
