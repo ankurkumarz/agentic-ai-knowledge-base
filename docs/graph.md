@@ -5,12 +5,12 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
 <style>
 #kg-wrap {
   position: relative;
-  background: #0d0d1a;
+  background: var(--vc-card);
   border-radius: 8px;
-  border: 1px solid #2a2a4a;
+  border: 1px solid var(--vc-wire);
   overflow: hidden;
   margin: 1rem 0 2rem;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: var(--md-text-font-family);
 }
 #kg-bar {
   display: flex;
@@ -18,54 +18,54 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
   flex-wrap: wrap;
   gap: 8px;
   padding: 10px 14px;
-  background: #12122a;
-  border-bottom: 1px solid #1e1e3f;
+  background: var(--vc-paper);
+  border-bottom: 1px solid var(--vc-wire);
   font-size: 12px;
 }
 #kg-search {
-  background: #1e1e3f;
-  border: 1px solid #3a3a6a;
+  background: var(--vc-card);
+  border: 1px solid var(--vc-wire);
   border-radius: 5px;
   padding: 4px 10px;
-  color: #ddd;
+  color: var(--vc-ink);
   font-size: 12px;
   width: 160px;
   outline: none;
 }
-#kg-search:focus { border-color: #5b6af0; }
+#kg-search:focus { border-color: var(--vc-signal); }
 #kg-chips { display: flex; flex-wrap: wrap; gap: 5px; }
 .kg-chip {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: #1a1a3a;
-  border: 1px solid #3a3a6a;
+  background: var(--vc-card);
+  border: 1px solid var(--vc-wire);
   border-radius: 12px;
   padding: 2px 8px;
   cursor: pointer;
-  color: #777;
+  color: var(--vc-slate);
   font-size: 10px;
   user-select: none;
   transition: border-color 0.15s, color 0.15s, background 0.15s;
 }
 .kg-chip.on {
-  border-color: #5b6af0;
-  color: #c0c8ff;
-  background: rgba(91, 106, 240, 0.12);
+  border-color: var(--vc-signal);
+  color: var(--vc-signal-dark);
+  background: var(--md-accent-fg-color--transparent);
 }
 .kg-chip .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
-#kg-stats { color: #444; font-size: 11px; margin-left: auto; white-space: nowrap; }
+#kg-stats { color: var(--vc-slate); font-size: 11px; margin-left: auto; white-space: nowrap; }
 #cy { width: 100%; height: 70vh; min-height: 520px; display: block; }
 #kg-legend {
   position: absolute;
   bottom: 12px;
   left: 12px;
-  background: rgba(10, 10, 24, 0.93);
-  border: 1px solid #2a2a4a;
+  background: var(--vc-paper);
+  border: 1px solid var(--vc-wire);
   border-radius: 6px;
   padding: 10px 14px;
   font-size: 11px;
-  color: #aaa;
+  color: var(--vc-slate);
   max-height: 260px;
   overflow-y: auto;
   line-height: 1.7;
@@ -76,15 +76,15 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #555;
+  color: var(--vc-slate);
 }
 .kg-leg-row { display: flex; align-items: center; gap: 6px; }
 .kg-leg-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 #kg-tip {
   position: absolute;
   pointer-events: none;
-  background: rgba(14, 14, 38, 0.97);
-  border: 1px solid #4a4a8a;
+  background: var(--vc-paper);
+  border: 1px solid var(--vc-wire);
   border-radius: 7px;
   padding: 9px 13px;
   font-size: 12px;
@@ -93,9 +93,9 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
   z-index: 30;
   line-height: 1.5;
 }
-#kg-tip b { display: block; font-size: 13px; color: #e0e0ff; margin-bottom: 2px; }
-#kg-tip .tt-sec { color: #5b6af0; font-size: 11px; }
-#kg-tip .tt-deg { color: #555; font-size: 11px; margin-top: 2px; }
+#kg-tip b { display: block; font-size: 13px; color: var(--vc-ink); margin-bottom: 2px; }
+#kg-tip .tt-sec { color: var(--vc-signal); font-size: 11px; }
+#kg-tip .tt-deg { color: var(--vc-slate); font-size: 11px; margin-top: 2px; }
 #kg-zoom {
   position: absolute;
   top: 12px;
@@ -107,16 +107,16 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
 }
 .kg-zb {
   width: 26px; height: 26px;
-  background: rgba(10, 10, 24, 0.9);
-  border: 1px solid #2a2a4a;
+  background: var(--vc-paper);
+  border: 1px solid var(--vc-wire);
   border-radius: 4px;
-  color: #777;
+  color: var(--vc-slate);
   font-size: 15px;
   cursor: pointer;
   display: flex; align-items: center; justify-content: center;
   user-select: none;
 }
-.kg-zb:hover { background: rgba(91, 106, 240, 0.2); color: #c0c8ff; }
+.kg-zb:hover { background: var(--md-accent-fg-color--transparent); color: var(--vc-signal-dark); }
 /* Fullscreen / expanded state */
 #kg-wrap.kg-expanded {
   position: fixed !important;
@@ -144,9 +144,9 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #444;
+  color: var(--vc-slate);
   font-size: 13px;
-  background: #0d0d1a;
+  background: var(--vc-card);
   z-index: 5;
 }
 </style>
@@ -196,6 +196,20 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
   };
 
   function colorFor(sec) { return COLORS[sec] || '#888'; }
+
+  function token(name) {
+    return getComputedStyle(document.body).getPropertyValue(name).trim();
+  }
+
+  // The canvas can't read CSS variables, so copy them in and redo on theme change.
+  function paint(cy) {
+    cy.style()
+      .selector('node').style({ 'color': token('--vc-ink'), 'text-outline-color': token('--vc-card') })
+      .selector('node:selected').style({ 'border-color': token('--vc-ink') })
+      .selector('node.kg-hi').style({ 'border-color': token('--vc-ink') })
+      .selector('edge').style({ 'line-color': token('--vc-slate') })
+      .update();
+  }
 
   function loadCytoscape(cb) {
     if (window.cytoscape) { cb(); return; }
@@ -406,11 +420,9 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
             'height': 'mapData(degree, 0, 10, 14, 40)',
             'label': '',
             'font-size': '9px',
-            'color': '#ccc',
             'text-valign': 'bottom',
             'text-margin-y': '3px',
             'text-outline-width': '2px',
-            'text-outline-color': '#0d0d1a',
             'border-width': 0,
             'opacity': 0.9
           }
@@ -421,11 +433,11 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
         },
         {
           selector: 'node:selected',
-          style: { 'border-width': 2, 'border-color': '#fff', 'opacity': 1 }
+          style: { 'border-width': 2, 'opacity': 1 }
         },
         {
           selector: 'node.kg-hi',
-          style: { 'border-width': 2, 'border-color': '#fff', 'opacity': 1 }
+          style: { 'border-width': 2, 'opacity': 1 }
         },
         {
           selector: 'node.kg-dimmed',
@@ -435,7 +447,6 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
           selector: 'edge',
           style: {
             'width': 1,
-            'line-color': '#3a3a7a',
             'opacity': 0.45,
             'curve-style': 'bezier'
           }
@@ -482,6 +493,10 @@ Explore connections across the knowledge base. Nodes are colour-coded by section
         applyFilter(cy, activeFilters);
       };
     });
+
+    paint(cy);
+    new MutationObserver(function () { paint(cy); })
+      .observe(document.body, { attributes: true, attributeFilter: ['data-md-color-scheme'] });
 
     attachSearch(cy);
     attachTooltip(cy);

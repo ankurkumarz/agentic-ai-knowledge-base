@@ -1,0 +1,25 @@
+{#- Mirrors the footer of vedcraft.com. -#}
+<footer class="md-footer vc-footer">
+  <div class="md-grid vc-footer__grid">
+    <a class="vc-wordmark" href="https://vedcraft.com/">
+      <img src="{{ config.theme.logo | url }}" alt="" width="24" height="24">ved<span>craft</span>
+    </a>
+    <div class="vc-footer__links">
+      <a href="https://vedcraft.com/about-us/">About</a>
+      <a href="https://vedcraft.com/contact-us/">Contact</a>
+      <a href="https://vedcraft.com/privacy-policy/">Privacy policy</a>
+      <a href="https://vedcraft.com/terms-and-conditions/">Terms</a>
+      <a href="https://vedcraft.com/disclaimer/">Disclaimer</a>
+      <a href="https://vedcraft.com/feed.xml">RSS</a>
+    </div>
+    <div class="vc-footer__links" aria-label="Vedcraft on social media">
+      <a href="https://www.linkedin.com/company/vedcraft/" rel="me noopener" target="_blank">LinkedIn</a>
+      <a href="https://x.com/VedcraftTeam" rel="me noopener" target="_blank">X</a>
+      <a href="https://www.instagram.com/vedcraftteam/" rel="me noopener" target="_blank">Instagram</a>
+      <a href="https://medium.com/vedcraft" rel="me noopener" target="_blank">Medium</a>
+      <a href="https://bsky.app/profile/vedcraft.bsky.social" rel="me noopener" target="_blank">Bluesky</a>
+      <a href="https://www.facebook.com/vedcraft.team/" rel="me noopener" target="_blank">Facebook</a>
+    </div>
+  </div>
+  <div class="md-grid vc-footer__copy">© {{ build_date_utc.strftime("%Y") }} Vedcraft · {{ config.copyright }}</div>
+</footer>

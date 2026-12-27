@@ -1,4 +1,4 @@
-mkdocs-material
+mkdocs-material==9.8.3
 mkdocs-mermaid2-plugin
 mkdocs-macros-plugin
 mkdocs-awesome-pages-plugin
