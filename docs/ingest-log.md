@@ -2544,3 +2544,5 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `mkdocs.yml` | Added nav entry 14.8 |
 
 **Key knowledge added**: software factory definition; eight pillars; five levels and point thresholds; organizational readiness metric; DMASI; three-phase rollout; capability-to-product map; vendor-reported outcomes (no method given).
+
+## [2026-12-27] ingest | Agent sandbox landscape (vendor documentation) | sections touched: SecurityFrameworks, Standards, index.md

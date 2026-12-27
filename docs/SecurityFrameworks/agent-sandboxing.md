@@ -3,7 +3,7 @@ type: Playbook
 title: Agent Sandboxing
 description: "Sandboxing is the practice of running agent-invoked code or tools in an isolated execution environment that constrains what resources the process can access"
 tags: [security, agentic-ai]
-timestamp: 2026-11-29T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agent Sandboxing
 
@@ -26,6 +26,30 @@ Agent sandboxes exist across four tiers, trading isolation strength against star
 
 Choosing a tier is primarily a tradeoff between the **trust level** of the code being executed and the **latency budget** of the agent workflow.
 
+## Solutions by Architecture
+
+A second way to read the market is by what the product is built around. Details for each are under [Solution Landscape](#solution-landscape).
+
+| Group | Built around | Solutions |
+|---|---|---|
+| Policy- and identity-first runtimes | What the agent may reach, and with whose credentials | [OpenShell](openshell.md), [Agent Substrate](../Standards/k8s-agent-sandbox.md#agent-substrate-new-separate-open-source-project) |
+| Managed microVM and snapshot SDKs | Disposable or resumable machines behind an API | E2B, Daytona, Vercel Sandbox, Cloudflare Sandbox, Prime Sandboxes |
+| GPU-capable and persistent workspaces | Long-lived state, attached volumes, accelerators | Modal, Northflank, Fly.io Sprites, CreateOS, DigitalOcean Managed Agents |
+| Local and local-to-cloud containment | Coding agents on developer machines | Docker Sandboxes, Microsoft Execution Containers, Anthropic srt |
+| Self-hosted and Kubernetes-native | Running the whole stack yourself | Kubernetes Agent Sandbox, OpenSandbox, E2B Embed, BoxLite, microsandbox |
+
+| Primary need | Options to evaluate first |
+|---|---|
+| Multi-tenant agents on Kubernetes with per-actor identity | Agent Substrate; Kubernetes Agent Sandbox with Kata or gVisor |
+| Declared policy, request inspection and audit | OpenShell |
+| MicroVMs with pause, resume and fork | E2B, Daytona, CreateOS |
+| GPUs inside the sandbox | Modal, Daytona, Northflank |
+| Persistent workspaces | Northflank, Fly.io Sprites, Daytona |
+| Coding agents that move from laptop to cloud | Docker Sandboxes with Cloud Sandboxes |
+| Open source and self-hosted | OpenShell, OpenSandbox, E2B Embed, BoxLite, microsandbox |
+
+These are starting points for evaluation, not rankings. Product capabilities in this area change quickly; the facts on this page were checked in December 2026 against the linked sources.
+
 ## Solution Landscape
 
 ### Cloud-Hosted Sandboxes
@@ -38,29 +62,36 @@ Managed services that provide on-demand isolated execution environments via API.
 
 | Attribute | Detail |
 |---|---|
-| Deployment model | Cloud (AWS, GCP); self-hostable via Terraform |
+| Deployment model | E2B Cloud; bring-your-own-cloud on AWS, GCP or Azure for Enterprise customers ([BYOC](https://docs.e2b.dev/byoc)); self-hosted single machine with [E2B Embed](https://github.com/e2b-dev/runtime/tree/main/embed) |
 | SDK languages | Python, TypeScript/JavaScript |
 | Primary use case | AI code interpreter; executing untrusted LLM-generated code |
 | GitHub stars | ~12.4k |
 | License | Open-source (Apache-2.0 core) |
 
 - **Strengths**: Simple API; no infrastructure knowledge required; purpose-built for AI agent code execution
-- **Limitations**: Cloud dependency; limited control over the underlying isolation mechanism; potential cold-start latency
+- **State**: Pause and resume, plus forking a running sandbox with its filesystem and memory, up to 20 copies per call ([forking](https://docs.e2b.dev/sandbox/fork))
+- **Credentials**: An egress proxy outside the sandbox adds stored secrets to matching outbound requests ([secrets](https://docs.e2b.dev/secrets))
+- **Isolation**: Firecracker microVMs ([runtime](https://github.com/e2b-dev/runtime))
+- **Limitations**: CPU only, with no GPU option ([GPU support](https://docs.e2b.dev/faq/gpu-support)); managed BYOC is Enterprise only
+  *(Updated: previously listed self-hosting through Terraform and cloud-only limitations)*
 
 #### Daytona
 
-[Daytona](https://github.com/daytonaio/daytona) provides "secure and elastic infrastructure runtime for AI-generated code execution and agent workflows." Each sandbox is a fully isolated computer with a dedicated kernel, filesystem, network stack, and allocated vCPU/RAM/disk.
+[Daytona](https://www.daytona.io/docs/) provides sandboxes for AI-generated code and agent workflows. Its documentation describes each sandbox as a hardware-isolated virtual machine with its own kernel; Linux sandboxes run as Firecracker microVMs ([sandboxes](https://www.daytona.com/docs/sandboxes)).
 
 | Attribute | Detail |
 |---|---|
-| Deployment model | Cloud; open-source self-hostable |
+| Deployment model | Managed cloud; bring-your-own-compute regions on the Enterprise plan ([BYOC](https://www.daytona.com/docs/bring-your-own-compute)) |
 | SDK languages | Python, TypeScript, Ruby, Go, Java |
-| Startup time | < 90 ms |
-| Isolation | Dedicated kernel + filesystem per sandbox; stateful snapshots |
-| Primary use case | Agent workflows requiring persistent state across steps |
+| Isolation | Virtual machine per sandbox |
+| State | Pause, resume, fork and snapshots for CPU sandboxes |
+| GPU | Dedicated GPUs; GPU sandboxes are ephemeral and support no pause or fork |
+| License | Proprietary since June 2026 |
 
-- **Strengths**: True kernel isolation; stateful environment snapshots for multi-step agents; broad SDK coverage; OCI/Docker compatible
-- **Limitations**: Heavier than OS-level sandboxes; self-hosting adds operational burden
+*(Updated: previously listed as open source under Apache-2.0 and self-hostable. The [daytonaio/daytona](https://github.com/daytonaio/daytona) repository states that core development moved to a private codebase in June 2026; the last open release, v0.190.0, remains available without support.)*
+
+- **Strengths**: Kernel-level isolation; resumable state for multi-step agents; broad SDK coverage; GPU option
+- **Limitations**: Closed-source core; self-operated compute needs the Enterprise plan
 
 #### Modal
 
@@ -70,12 +101,14 @@ Managed services that provide on-demand isolated execution environments via API.
 |---|---|
 | Deployment model | Fully managed cloud |
 | Primary language | Python |
-| Isolation | Container-based; hardware-isolated per job |
+| Isolation | gVisor, or a VM runtime; GPU sandboxes run on gVisor only ([resources](https://modal.com/docs/guide/sandbox-resources)) |
+| Network and state | Outbound policies by domain or CIDR ([networking](https://modal.com/docs/guide/sandbox-networking)); filesystem and directory snapshots, memory snapshots in Alpha ([snapshots](https://modal.com/docs/guide/sandbox-snapshots)) |
 | Key differentiator | GPU support; fast cold-start; pay-per-use |
 | Primary use case | Compute-intensive agent tools; model inference sandboxing |
 
 - **Strengths**: GPU access; low operational overhead; per-invocation billing
-- **Limitations**: Python-centric; less control over network policy compared to lower-level tools
+- **Limitations**: Managed cloud only; outbound access is open unless a policy or `block_network` restricts it; GPU sandboxes can be preempted
+  *(Updated: previously said container-only isolation with limited network policy)*
 
 #### LangSmith Sandboxes
 
@@ -101,7 +134,7 @@ Managed services that provide on-demand isolated execution environments via API.
 
 | Attribute | Detail |
 |---|---|
-| Deployment model | Local (developer machine); macOS and Windows |
+| Deployment model | Local developer machine; [Cloud Sandboxes](https://www.docker.com/blog/introducing-cloud-sandboxes-start-on-your-laptop-finish-in-the-cloud/) (September 2026, pay-as-you-go) run the same model hosted, and `sbx move` carries a sandbox between the two |
 | Isolation mechanism | MicroVM per agent session |
 | Supported agents | Claude Code, Gemini CLI, Copilot CLI, Codex, OpenCode, Kiro (and custom) |
 | Install (macOS) | `brew trust docker/tap && brew install docker/tap/sbx` |
@@ -117,7 +150,8 @@ Key capabilities:
 - **Disposable by default** — faster to spin up than VMs; tear down with one command
 
 - **Strengths**: Zero-friction local setup; no Kubernetes required; works with all major coding agents; microVM isolation is stronger than standard Docker containers; purpose-built for the agentic coding workflow
-- **Limitations**: Local-only (not a cloud execution platform); team-level network/filesystem policy controls require contacting Docker sales; macOS and Windows only (no Linux client mentioned)
+- **Limitations**: Cloud sessions run for one hour by default and at most 24 hours; team-level governance requires contacting Docker
+  *(Updated: previously described as local-only)*
 - **Agent relevance**: The primary use case is giving AI coding agents (Claude Code, Gemini CLI, Kiro, etc.) unattended execution without risking the developer's host machine
 
 #### Kubernetes Agent Sandbox (kubernetes-sigs)
@@ -184,6 +218,43 @@ See [Kubernetes Agent Sandbox](../Standards/k8s-agent-sandbox.md) for full archi
 - **Strengths**: Same sandbox model on a laptop, on owned servers and in the managed cloud; credentials and policy enforcement sit on the host rather than in the sandbox; checkpoint and fork support multi-step agents and parallel rollouts
 - **Limitations**: Closed-source runtime; Windows support is in preview through WSL2; Docker Engine API containers run in a shared engine VM rather than a microVM each ([JavaScript paths](https://docs.kosa8.com/guides/js-overview/)); the vendor's own docs note that request bodies to an allowed host are not inspected ([Securing an agent](https://docs.kosa8.com/guides/secure-agents/))
 - **Agent relevance**: Coding agents, tests and RL rollouts that need a network allow-list, keys kept outside the sandbox, and an audit record of what the agent did
+
+---
+
+### More Managed Platforms
+
+| Platform | Isolation | What stands out | Watch for |
+|---|---|---|---|
+| [Vercel Sandbox](https://vercel.com/docs/sandbox/concepts/security) | Firecracker microVM | Egress firewall that can add credentials outside the sandbox ([credentials](https://vercel.com/docs/sandbox/concepts/credentials)); persistent sandboxes | Outbound access is open by default |
+| [Cloudflare Sandbox](https://developers.cloudflare.com/sandbox/sdk/concepts/security/) | Separate VM per sandbox | Outbound handlers in Workers attach secrets and apply allow-lists ([outbound traffic](https://developers.cloudflare.com/sandbox/sdk/guides/outbound-traffic/)) | Tied to the Workers platform |
+| [Prime Sandboxes](https://www.primeintellect.ai/blog/sandboxes) | MicroVM | Built for RL rollouts and evals; new accounts start at 1,024 concurrent sandboxes | GPU sandboxes announced as coming soon |
+| [Northflank](https://northflank.com/docs/v1/application/sandboxes/sandboxes-on-northflank) | MicroVM; gVisor for GPU workloads on Northflank Cloud | GPUs, persistent volumes, bring-your-own-cloud | Storage without a volume is lost on restart |
+| [Fly.io Sprites](https://docs.sprites.dev/) | Persistent Linux VM | Hibernates when idle with no compute charge; filesystem checkpoints | Storage and checkpoints are still billed ([billing](https://docs.sprites.dev/reference/billing)) |
+| [CreateOS Sandbox](https://github.com/NodeOps-app/createos-sandbox) | Firecracker microVM | Pause, resume and fork; domain and IP allow-lists; Apache-2.0 and self-hostable | Self-hosting needs KVM hosts, PostgreSQL and object storage |
+| [DigitalOcean Managed Agents](https://investors.digitalocean.com/news/news-details/2026/DigitalOcean-Launches-Managed-Agents-Bringing-Agent-Execution-Tool-Access-and-Inference-Together-on-One-Cloud/default.aspx) | Hardware-isolated runtime per session | Durable sessions with pause and fork, brokered credentials, human approval | Public preview since September 2026 |
+
+---
+
+### Policy- and Identity-First Runtimes
+
+- **[OpenShell](openshell.md)**: enforces declared filesystem, network and process policies and adds credentials only at approved endpoints. Apache-2.0; a CNCF Sandbox project since November 2026.
+- **[Agent Substrate](../Standards/k8s-agent-sandbox.md#agent-substrate-new-separate-open-source-project)**: suspends and resumes actors in gVisor or microVM workers on Kubernetes, with per-actor SPIFFE identity and no credentials inside the sandbox. Apache-2.0, pre-1.0; a CNCF Sandbox project since November 2026 ([CNCF announcement](https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/)).
+
+---
+
+### Local Containment and Self-Hosted Runtimes
+
+#### Microsoft Execution Containers (MXC)
+
+[MXC](https://github.com/microsoft/mxc) is an SDK (Rust, .NET, Node) that runs model output, plugins and tools under one containment policy on Windows, Linux and macOS, using backends such as process containers, WSL containers, Bubblewrap and Seatbelt. Microsoft [announced general availability](https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/) in October 2026; the repository still marks several backends, including MicroVM, as experimental. Isolation strength depends on the backend chosen.
+
+#### OpenSandbox
+
+[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) is an Apache-2.0 [Agentic AI Foundation project](https://aaif.io/projects/opensandbox) that exposes one sandbox API for code, commands, files, browsers and desktops, starting locally on Docker and deploying on Kubernetes.
+
+#### BoxLite and microsandbox
+
+[BoxLite](https://github.com/boxlite-ai/boxlite) (Apache-2.0) embeds hardware-isolated microVMs that run OCI images without a daemon, with egress restriction and host-side secret injection. Its usage reporting is on by default; set `BOXLITE_TELEMETRY=off` to disable it. [microsandbox](https://github.com/superradcompany/microsandbox) (Apache-2.0) runs local microVMs on Linux, macOS and Windows with fork, snapshot and secrets that stay outside the VM.
 
 ---
 
@@ -278,12 +349,12 @@ See [Anthropic Sandbox Runtime](./anthropic-sandbox-runtime.md) for full detail.
 | Solution | Type | Startup | Isolation Level | Agent-Native | OS Support | License |
 |---|---|---|---|---|---|---|
 | **E2B** | Cloud SaaS | < 1 s (warm) | High (provider-managed) | Yes — code interpreter focus | Cloud | Apache-2.0 |
-| **Daytona** | Cloud / OSS | < 90 ms | High (dedicated kernel) | Yes — agent workflow focus | Cloud | Apache-2.0 |
-| **Modal** | Cloud SaaS | < 1 s (warm) | Medium–High (container) | Partial — compute focus | Cloud | Proprietary |
+| **Daytona** | Cloud SaaS / Enterprise BYOC | < 90 ms (vendor claim) | High (VM) | Yes — agent workflow focus | Cloud | Proprietary (since June 2026) |
+| **Modal** | Cloud SaaS | < 1 s (warm) | High (gVisor or VM) | Partial — compute focus | Cloud | Proprietary |
 | **LangSmith Sandboxes** | Cloud SaaS (Private Preview) | Not published | High (microVM) | Yes — untrusted agent code & eval scaling | Cloud | Proprietary |
 | **AWS Lambda MicroVMs** | Cloud (managed) | ~100–200 ms added cold start | Very High (Firecracker microVM) | Partial — general serverless, AWS-native agent stacks | Cloud (AWS) | Proprietary (managed service) |
 | **kosa8** | Cloud SaaS / Local / Self-hosted | Seconds | High (microVM) | Yes — agent sandboxes with host-side egress control and key brokering | macOS, Linux, Windows (WSL2, preview), Cloud | Proprietary (SDKs MIT) |
-| **Docker Sandboxes** | Local (developer machine) | Fast (sub-VM) | High (microVM) | Yes — local AI coding agents (Claude Code, Kiro, Gemini CLI, etc.) | macOS, Windows | Proprietary |
+| **Docker Sandboxes** | Local (developer machine) | Fast (sub-VM) | High (microVM) | Yes — local AI coding agents (Claude Code, Kiro, Gemini CLI, etc.) | macOS, Windows, Cloud | Proprietary |
 | **Kubernetes Agent Sandbox** | Self-hosted (Kubernetes) | < 1 ms (warm pool) | Configurable: Low→Very High | Yes — multi-tenant k8s agent platforms | Any Kubernetes cluster | Apache-2.0 |
 | **Anthropic srt** | OS-level | < 10 ms | Medium (policy-based) | Yes — MCP server focus | macOS, Linux | Apache-2.0 |
 | **Firecracker** | MicroVM | ~125 ms | Very High (KVM) | No — infrastructure primitive | Linux (KVM) | Apache-2.0 |
@@ -299,7 +370,7 @@ See [Anthropic Sandbox Runtime](./anthropic-sandbox-runtime.md) for full detail.
 | Sandbox individual MCP server processes on a developer machine | Anthropic srt (`npm install -g @anthropic-ai/sandbox-runtime`) |
 | Run AI coding agents (Claude Code, Kiro, Gemini CLI) unattended on a local machine | Docker Sandboxes (`brew install docker/tap/sbx`) — microVM isolation, no Docker Desktop required |
 | Execute AI-generated code in cloud with minimal setup | E2B (SDK-first, cloud-native) |
-| Multi-step agent workflows with persistent state across steps | Daytona (stateful snapshots, dedicated kernel) |
+| Multi-step agent workflows with persistent state across steps | Daytona or E2B (pause, resume and fork) |
 | Compute-intensive agent tools (GPU, ML inference) | Modal |
 | Horizontally scaling agent evals with per-trial state isolation | LangSmith Sandboxes (fresh sandbox per trial, Authentication Proxy for credentials) |
 | Multi-tenant Kubernetes agent platform needing configurable isolation | Kubernetes Agent Sandbox (WarmPool + gVisor or Kata backends) |
@@ -358,8 +429,13 @@ Sandboxing addresses **execution isolation** — it constrains what a running pr
 - [Building your own software factory](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz): Eric Zakariasson, Cursor; workshop and Q&A on delegated software delivery.
 - [OpenHands introduction](https://docs.openhands.dev/overview/introduction): runtime, sandbox, and deployment boundaries.
 
+- [E2B documentation](https://docs.e2b.dev/) — forking, secrets, BYOC and GPU support
+- [E2B Runtime](https://github.com/e2b-dev/runtime) — Apache-2.0 backend, including the single-machine Embed package
+- [Daytona documentation](https://www.daytona.io/docs/) — sandboxes and bring-your-own-compute
+- [Microsoft Execution Containers](https://github.com/microsoft/mxc) — SDK, backends and policy model
+- [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox), [BoxLite](https://github.com/boxlite-ai/boxlite), [microsandbox](https://github.com/superradcompany/microsandbox) — self-hosted runtimes
 - [E2B GitHub](https://github.com/e2b-dev/e2b) — Open-source cloud sandbox infrastructure for AI-generated code; ~12.4k stars; Apache-2.0
-- [Daytona GitHub](https://github.com/daytonaio/daytona) — Secure, elastic sandbox runtime for agent workflows; dedicated kernel per sandbox; Apache-2.0
+- [Daytona GitHub (archived line)](https://github.com/daytonaio/daytona) — no longer maintained since June 2026
 - [Docker Sandboxes](https://www.docker.com/products/docker-sandboxes/) — Docker's microVM sandbox product for running AI coding agents locally on macOS and Windows; supports Claude Code, Gemini CLI, Kiro, Codex, and others
 - [Docker Sandboxes Documentation](https://docs.docker.com/ai/sandboxes/) — official docs including installation, configuration, and agent integration guides
 - [LangSmith Sandboxes](https://www.langchain.com/langsmith/sandboxes) — LangChain's product page for its microVM-isolated agent code execution sandboxes
