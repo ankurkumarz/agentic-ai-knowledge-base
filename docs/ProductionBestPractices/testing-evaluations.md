@@ -3,7 +3,7 @@ type: Playbook
 title: "Agent Testing & Evaluations"
 description: Evaluating agentic AI systems is fundamentally different from traditional software testing
 tags: [production, best-practices, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agent Testing & Evaluations
 
@@ -44,6 +44,7 @@ Evaluation operates at multiple levels:
 | Agent-configuration changes not regression-tested | `CLAUDE.md`, skills, and hooks steer agent behavior but are typically reviewed only by code review — a subtle change can silently regress quality | Not reported in the source | Run a continuous eval suite in CI (Anthropic recommends collecting 20 to 50 real tasks as the suite) whenever the agent's configuration changes, since that configuration deserves the regression testing code gets; gate merges on pass rate ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Production incidents not fed back into the eval suite | Each incident is triaged, fixed, and forgotten; the same class of failure recurs | Not reported in the source | Add an eval for each production incident, written by the team that owned it, that stays in the suite as a regression test ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Agent can weaken its own check during a fix | An agent asked to fix code may rewrite or delete the failing test to make the suite green | Alternative: review the diff manually and reject test changes case-by-case; limitation: not reported in the source | Enforce a hook that blocks edits to test files during a fix task; alternatively reject any diff that touches a test in review — a test that existed before the fix, that the agent could not rewrite, is proof the bug is gone ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
+| Repository cannot verify agent output | Missing or slow linters, builds, and tests leave agents without feedback | Not reported by the source; the guidance is a readiness model, not an implementation report | Score binary, automatable signals per repository; Factory's targets include validation under 30 s and unit tests under 2 min, with L3 adding end-to-end tests ([maturity model](../MaturityModels/factory-autonomy.md)) ([Factory whitepaper](https://factory.com/software-factory-whitepaper)) |
 
 ## Capability vs. Regression Evals
 
@@ -219,6 +220,7 @@ The following must be true before production rollout:
 - [Agent Security](./security.md) — guardrails, approval workflows, and audit trails
 - [Agent Sandboxing](../SecurityFrameworks/agent-sandboxing.md) — cloud-hosted sandbox providers (including LangSmith Sandboxes) used to isolate parallel eval trials
 - [AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md) — configuration-regression evals, incident-to-eval feedback, and the feedback-loop play
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
@@ -231,6 +233,7 @@ The following must be true before production rollout:
 - [Agentic AI Red Teaming Guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide) — Cloud Security Alliance (Aug 2025)
 - [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — Anthropic Engineering (2026). Source for capability vs regression evals, pass@k/pass^k metrics, grader design patterns, eval lifecycle roadmap, and Braintrust/Harbor framework references.
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — Anthropic (Aug 21, 2026). Source for configuration-regression evals, incident-to-eval feedback, feedback loop with failing-test-first bug-fix workflow, and protected test files during agent fixes.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).
 
 ## AgentOps / EvalOps Discipline (Pantsjoha, 2026)
 

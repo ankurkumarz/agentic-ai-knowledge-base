@@ -3,7 +3,7 @@ type: Reference
 title: Agentic AI Evaluation
 description: "This section provides comprehensive coverage of evaluation frameworks, benchmarks, and platforms for assessing the performance and capabilities of agentic AI systems"
 tags: [evaluation, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agentic AI Evaluation
 
@@ -127,6 +127,10 @@ Distinct from capability benchmarking, this category evaluates how agents withst
 
 This evaluation ecosystem provides the foundation for building reliable, measurable, and continuously improving agentic AI systems.
 
+## Repository Readiness Assessment
+
+Factory's [Autonomy Maturity Model](../MaturityModels/factory-autonomy.md) evaluates the environment agents work in rather than agent or model output: binary signals across eight pillars, scored into five levels per repository ([Factory whitepaper](https://factory.com/software-factory-whitepaper)).
+
 ## See Also
 
 - **[Agent Development Frameworks](../AgenticFrameworks/README.md)**: Frameworks to evaluate
@@ -137,3 +141,8 @@ This evaluation ecosystem provides the foundation for building reliable, measura
 - **[OpenEnv](openenv.md)**: BSD-3 framework for isolated, Gymnasium-style agent environments used for agentic RL and evaluation
 - **[Agent Testing & Evaluations](../ProductionBestPractices/testing-evaluations.md)**: Adversarial test cases and launch gates
 - **[Evaluation Tech Radar](tech-radar.md)**: Adopt/Trial/Assess/Hold radar mapping open-source frameworks and managed platforms, including AWS Bedrock Evaluations and Azure AI Foundry Evaluation
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
+
+## References
+
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

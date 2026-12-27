@@ -3,7 +3,7 @@ type: Playbook
 title: Harness Engineering
 description: Harness engineering is the practice of designing and maintaining the system of guides and sensors that wrap a coding agent to increase confidence in its output
 tags: [agent-harness, engineering, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Harness Engineering
 
@@ -315,6 +315,7 @@ The verification pattern (popularized by Imprint Engineering, 2026) is a feedbac
 - [Production Best Practices: Deployment](../ProductionBestPractices/deployment.md)
 - [Observability](../ProductionBestPractices/observability.md)
 - [Agentic Design Patterns](../DesignPatterns/openai-patterns.md)
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 

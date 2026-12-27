@@ -3,7 +3,7 @@ type: Reference
 title: Agentic AI Maturity Models
 description: Agentic AI maturity models provide frameworks for organizations to assess their current capabilities and plan their journey toward advanced AI agent implementations
 tags: [maturity, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 
 # Agentic AI Maturity Models
@@ -67,6 +67,9 @@ Analyzes the evolution of enterprise applications toward agentic capabilities an
 ### Dataiku's Perspective
 Dataiku frames enterprise AI transformation as a **five-phase maturity journey** — Explore (early experimentation, finding internal adopters), Experiment (testing AI value with first projects), Establish (proving tangible value from initial use cases, laying foundations to scale), Expand (broadening AI usage across the organization), and Embed (AI woven into every activity as part of organizational DNA). This phase model separates sustained transformation from stalled pilot programs, with the Establish→Expand transition flagged as the point most organizations stall. Dataiku pairs this with an operating-model maturity axis (Decentralized/Siloed Teams → Centralized Center of Excellence → Hub and Spoke, where a central hub owns infrastructure/governance while business units drive product development) and a separate five-stage governance maturity model (ad hoc → documented → operationalized → integrated → adaptive).
 
+### Factory's Perspective
+Factory's [Autonomy Maturity Model](factory-autonomy.md) scores repositories on eight technical pillars across five levels (Functional → Software Factory), with Level 3 as the production-grade floor.
+
 ## Getting Started with Maturity Assessment
 
 Organizations beginning their agentic AI journey should:
@@ -101,3 +104,4 @@ Organizations beginning their agentic AI journey should:
 - **[Best Practices](../ProductionBestPractices/README.md)**: Maturity-driven best practices
 - **[Agent Ops](../AgentOps/README.md)**: Operational maturity considerations
 - **[Standards](../Standards/README.md)**: Standards compliance and maturity
+- [Factory Autonomy Maturity Model](factory-autonomy.md)

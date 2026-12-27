@@ -3,7 +3,7 @@ type: Playbook
 title: Agent Security
 description: "Agentic AI systems introduce security risks that don't exist in traditional software"
 tags: [production, best-practices, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agent Security
 
@@ -57,6 +57,7 @@ Google's three-layer defense model addresses both:
 | Tool-level permissions insufficient against shell-based egress | A tool-level deny on WebFetch does not stop a shell command from reaching the network | Not reported in the source | Close the gap with an OS-level sandbox: domain allowlist for egress, deny on credential files (`~/.ssh`, `~/.aws/credentials`), strip named secrets from every sandboxed command's environment; `failIfUnavailable` makes the sandbox a hard gate ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Separation of duties between author and approver | The agent that wrote code must not also be able to approve it | Alternative: let the writing agent also approve; limitation: the approval is not independent of the author | Preserve separation of duties: the writing agent has no route to approve; approval always comes from a human code owner through branch protection, informed by the agent's severity-ranked findings ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Security scans go stale between releases | A point-in-time scan is a statement about a codebase under a particular model; both the code and the model change weekly | Scanned before release or audit only; code written in between was covered only by whatever PR review caught | Run scans on a schedule with no human in the invocation path; validate each finding before reporting with a confidence rating; bounded fixes go through the PR gate, anything wider becomes `intent.md` ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
+| Agent autonomy without repository guardrails | Agents act in repositories that lack enforced protections | Not reported by the source | Require branch protection, CODEOWNERS, secret and dependency scanning, STRIDE threat modeling, and sandbox-by-default execution; choose a deployment boundary from managed SaaS to air-gapped ([maturity model](../MaturityModels/factory-autonomy.md)) ([Factory whitepaper](https://factory.com/software-factory-whitepaper)) |
 
 ## Layered Guardrail Taxonomy
 
@@ -185,6 +186,7 @@ When a threat is detected in production, the response follows: **contain → tri
 - [Agentic AI Red Teaming Guide (CSA)](../SecurityFrameworks/agentic-ai-red-teaming-guide.md) — 12-category adversarial testing taxonomy for autonomous agents
 - [Agent Testing & Evaluations](./testing-evaluations.md) — adversarial test cases and launch gates
 - [AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md) — advisory-vs-deterministic controls, bypass-resistant managed settings, OS-level sandbox, and recurring security scans
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
@@ -196,6 +198,7 @@ When a threat is detected in production, the response follows: **contain → tri
 - Falconer, S. (2025). *A Guide to Event-Driven Design for Agents and Multi-Agent Systems*. Confluent, Inc. — source for Stream Governance, field-level encryption, and GDPR-aligned retention guidance
 - [Agentic AI Red Teaming Guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide) — Cloud Security Alliance (Aug 2025)
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — Anthropic (Aug 21, 2026). Source for advisory-vs-deterministic controls (skills + hooks), managed settings that cannot be locally widened, OS-level sandbox enforcement against shell egress, separation of duties in PR approval, and recurring codebase scans.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).
 
 ## Agentic Enterprise Security Patterns (Pantsjoha, 2026)
 

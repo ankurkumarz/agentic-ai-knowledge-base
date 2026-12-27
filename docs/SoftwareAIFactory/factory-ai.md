@@ -3,7 +3,7 @@ type: Platform
 title: Factory AI
 description: Factory AI is an agent-native software development platform whose Droids work across planning, implementation, testing, review, and engineering operations.
 tags: [software-ai-factory, factory-ai, droids, sdlc, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 
 # Factory AI
@@ -43,7 +43,26 @@ The following is evaluation guidance, not a report of implementation results. It
 | Automation | Move a successful interactive workflow to `droid exec`. | Verify CI identity, credentials, allowed tools, timeout, and failure handling. |
 | Deployment | Treat production release as a separately authorized action. | Check enforcement outside the agent's prose instructions. |
 
-No current price, deployment-residency guarantee, or benchmark rank is asserted here. The fetched product and CLI sources do not establish all commercial and security terms needed for an enterprise procurement decision; the older GA announcement is not used as a current pricing reference.
+No current price, deployment-residency guarantee, or benchmark rank is asserted here. *(Updated: the whitepaper below now states deployment and compliance options; these remain unverified vendor claims.)* The fetched product and CLI sources do not establish all commercial and security terms needed for an enterprise procurement decision; the older GA announcement is not used as a current pricing reference.
+
+## Capability Map from the Autonomy Maturity Model
+
+Factory's [whitepaper](https://factory.com/software-factory-whitepaper) maps its maturity model to these products. The descriptions are vendor claims.
+
+| Capability | Factory product | Stated function |
+|---|---|---|
+| Synchronous agents | Droid CLI and Desktop | Interactive execution of developer intent |
+| Remote / persistent execution | Droid Computers | Always-on environments for long work |
+| Multi-agent automations | Squads | Agents working a shared objective |
+| Multi-day execution and decomposition | Missions, Automations | Orchestrator/worker runs over hours to days; DAG subtasks |
+| Triage and long-running goals | Triage | Routed work items; standing goals against a KPI |
+| Code and security review | Code Review; Security Review (STRIDE, DroidShield) | Review on every change; continuous scanning |
+| Incident response and QA | /incident, QA | Detection and remediation; change-aware QA |
+| Documentation | AutoWiki | Continuously generated documentation |
+| Release, routing, measurement | Release automation, Router, Analytics | Progressive rollout, per-task model choice, outcome reporting |
+| Readiness scoring | Agent Readiness | Reports with prioritized remediation |
+
+The whitepaper also states deployment options (SaaS, regional, self-hosted data plane, air-gapped, on-premise), governance features (CMEK, audit logging, EU single-region, sub-organizations, service accounts), and compliance references (SOC 2, GDPR, ISO 42001, CCPA). Verify these contractually.
 
 ## See Also
 
@@ -57,6 +76,7 @@ No current price, deployment-residency guarantee, or benchmark rank is asserted 
 - [Loop Engineering](../AgentHarness/loop-engineering.md)
 - [Production Deployment](../ProductionBestPractices/deployment.md)
 - [Agent Security](../ProductionBestPractices/security.md)
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
@@ -66,3 +86,4 @@ No current price, deployment-residency guarantee, or benchmark rank is asserted 
 - [Factory is GA: Droids for the Entire SDLC](https://factory.com/news/factory-is-ga): May 28, 2025 announcement and historical lifecycle scope.
 - [Droid CLI overview](https://docs.factory.ai/cli/getting-started/overview): Missions, Custom Droids, skills, MCP, hooks, plugins, and Exec Mode.
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook): process reference used for the product-versus-operating-model distinction.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

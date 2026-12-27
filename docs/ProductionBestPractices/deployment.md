@@ -3,7 +3,7 @@ type: Playbook
 title: Deployment
 description: Deploying agentic AI systems requires practices that go beyond standard software deployment
 tags: [production, best-practices, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Deployment
 
@@ -45,6 +45,7 @@ GenOps (Generative Operations) is the evolution of MLOps for agentic systems. Ke
 | Judgment steps still human-gated in CI/CD | Triage of failed builds, flaky-test summarization, and changelog drafting wait for a human | Not reported in the source | Run the agent non-interactively in the pipeline (`claude -p`) for judgment steps; sandbox execution with short-lived scoped tokens and no standing production credentials ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Autonomy not tiered by environment | One-size-fits-all autonomy either blocks dev velocity or puts production at risk | Not reported in the source | Tier autonomy by environment — dev: agent deploys freely; staging: middle ground; production: agent prepares the release, a named release manager authorizes, and a hook enforces the gate ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Rollback path not rehearsed | Rollback is only exercised under pressure when something has already broken | Not reported in the source | Make rollback the most rehearsed path in the pipeline — a single command the agent can run, exercised regularly in staging, so it is proven before the loop needs it ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
+| Autonomy rolled out before foundations exist | Agents are scaled onto repositories that lack reproducible builds, tests, or environments | Not reported by the source | Phase the rollout: reach L3 first, then expand automation, then close the signal-to-deploy loop; use staged rollouts with automatic rollback and prove one team end to end before replicating ([maturity model](../MaturityModels/factory-autonomy.md)) ([Factory whitepaper](https://factory.com/software-factory-whitepaper)) |
 
 ## Planning Mode
 
@@ -216,6 +217,7 @@ Arsanjani & Bustos (2026) define a five-level robustness maturity spectrum. The 
 - [Workflow Orchestration — Temporal](../WorkflowBuilders/orchestration.md) — durable execution as an alternative fault-recovery model
 - [Loop Engineering](../AgentHarness/loop-engineering.md) — scheduled, self-feeding automation loops (`/loop`, `/goal`, automations) built from worktrees, skills, connectors, and sub-agent verification
 - [AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md) — CI/CD judgment steps, tiered environment autonomy, and rehearsed rollback
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
@@ -228,6 +230,7 @@ Arsanjani & Bustos (2026) define a five-level robustness maturity spectrum. The 
 - Arsanjani, A., & Bustos, J.P. (2026). *Agentic Architectural Patterns for Building Multi-Agent Systems*. Packt Publishing. ISBN 978-1-80602-957-0. — Source for robustness patterns: Watchdog Timeout, Adaptive Retry with Prompt Mutation, Auto-Healing, Incremental Checkpointing, Rate-Limited Invocation, Fallback Model Invocation, Delayed Escalation.
 - Falconer, S. (2025). *A Guide to Event-Driven Design for Agents and Multi-Agent Systems*. Confluent, Inc. — source for idempotent processing and dead-letter queue fault recovery patterns.
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — Anthropic (Aug 21, 2026). Source for CI/CD judgment steps, tiered environment autonomy, sandboxed agent jobs with no standing production credentials, and rehearsed rollback.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).
 
 ## Agentic Enterprise Deployment Patterns (Pantsjoha, 2026)
 
