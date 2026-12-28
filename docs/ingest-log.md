@@ -2518,6 +2518,17 @@ All five URLs returned `EGRESS_BLOCKED` from the network proxy on direct WebFetc
 | `mkdocs.yml`, `README.md`, `docs/index.md`, `docs/Wizard/README.md`, `docs/Architecture/components-selection.md`, `docs/Architecture/multi-agent-system.md` | Updated link labels |
 | `docs/log.md`, `docs/whats-new.md` | Logged update |
 
+## [2026-12-27] ingest | Depot Sandboxes documentation | sections touched: SecurityFrameworks
+
+**Source type:** Vendor documentation
+**URL:** https://depot.dev/docs/sandboxes/overview
+**Additional pages:** https://depot.dev/docs/api/sandbox-sdk-reference, https://depot.dev/docs/managed-agents/overview, https://depot.dev/docs/network-policies, https://depot.dev/docs/integrations/tailscale
+
+| File | Change |
+|---|---|
+| `docs/SecurityFrameworks/agent-sandboxing.md` | Added Depot Sandboxes block, Comparison Summary row and References; bumped timestamp |
+| `docs/log.md`, `docs/whats-new.md` | Logged update |
+
 ## [2026-12-27] ingest | Software Factory: An Autonomy Maturity Model for the Enterprise — Factory (https://factory.com/software-factory-whitepaper) | sections touched: MaturityModels, SoftwareAIFactory, ProductionBestPractices, Observability, SecurityFrameworks, EvaluationFrameworks, AgentOps, AgentHarness
 
 **Source**: user-provided 16-page PDF, `The-Software-Factory-Autonomy-Maturity-Model.pdf` (binary; not stored in `raw/`). Citation URL supplied by the user; the live page was not opened.
