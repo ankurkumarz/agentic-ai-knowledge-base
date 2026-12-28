@@ -3,7 +3,7 @@ type: Reference
 title: Agentic AI Operations (AgentOps)
 description: "This section provides comprehensive coverage of operational practices, methodologies, and frameworks for managing agentic AI systems in production environments"
 tags: [agentops, operations, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agentic AI Operations (AgentOps)
 
@@ -425,6 +425,10 @@ AWS frames operationalizing agentic AI at scale (in the context of Amazon Bedroc
 
 This pillar structure parallels Google Cloud's GenOps framing above but is organized around AWS's evaluation-level taxonomy (tool → turn → session → system) rather than Google's four-phase lifecycle, and is presented specifically in the context of running agents on Bedrock AgentCore. See [AWS AgentCore](../AgentPlatforms/aws-agentcore.md) for the underlying managed runtime this framework operates on.
 
+## Software Factory Improvement Cycle (DMASI)
+
+Factory proposes Define → Measure → Analyze → Scale → Integrate as a continuous cycle for raising repository readiness for autonomous work; details are in the [Autonomy Maturity Model](../MaturityModels/factory-autonomy.md) ([Factory whitepaper](https://factory.com/software-factory-whitepaper)).
+
 ## See Also
 
 - [Software AI Factory](../SoftwareAIFactory/README.md): separate category for agent-driven software delivery.
@@ -440,8 +444,10 @@ This pillar structure parallels Google Cloud's GenOps framing above but is organ
 - **[Agent Sandboxing](../SecurityFrameworks/agent-sandboxing.md)**: execution-isolation tools OpenGeni's sandboxed deployment mode sits alongside
 - **[AWS AgentCore](../AgentPlatforms/aws-agentcore.md)**: managed runtime underlying the AWS Four-Pillar AgentOps framework
 - **[AWS — Agentic AI Overview](../AllThingsAWS/README.md)**: hub of AWS agentic AI offerings
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook): lifecycle guidance now indexed under Software AI Factory.
 - [AgentOps: Operationalize agentic AI at scale with Amazon Bedrock AgentCore (AWS Machine Learning Blog)](https://aws.amazon.com/blogs/machine-learning/agentops-operationalize-agentic-ai-at-scale-with-amazon-bedrock-agentcore/) — introduces the four-pillar AgentOps framework (Governance & Security, Build & Operations, Evaluation, Observability & Monitoring)
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

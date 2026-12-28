@@ -2,6 +2,10 @@
 
 # Agentic AI Knowledge Base
 
+> [!TIP]
+> **Try this knowledge base in action.** [Agentic AI Advisor](https://agentic-advisor.vedcraft.com/) uses it as a source.
+> Experience it at [agentic-advisor.vedcraft.com](https://agentic-advisor.vedcraft.com/), or customize it from the [open-source repo](https://github.com/vedcraft/agentic-ai-advisor).
+
 [![Vedcraft — Agentic AI Knowledge Base](docs/assets/brand/readme-banner.png)](https://agentic-ai.readthedocs.io)
 
 A comprehensive, structured knowledge repository consolidating cutting-edge research, patterns, frameworks, and best practices for building, deploying, and operating agentic AI systems at scale.
@@ -15,7 +19,7 @@ A comprehensive, structured knowledge repository consolidating cutting-edge rese
 </p>
 
 <p align="center">
-Curated & Organized by <b>Ankur Kumar</b> — Agentic AI Researcher & Engineer
+Curated & Organized by <b>Ankur Kumar</b> — Agentic AI Researcher, Architect & Engineer
 </p>
 
 <p align="center">

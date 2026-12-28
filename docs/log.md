@@ -4,6 +4,30 @@
 
 ## 2026-12-27
 
+* **Update**: [Agent sandbox landscape, vendor documentation] → SecurityFrameworks, Standards, index — https://docs.e2b.dev/
+  * Extended: `docs/SecurityFrameworks/agent-sandboxing.md`
+  * Extended: `docs/SecurityFrameworks/openshell.md`
+  * Extended: `docs/Standards/k8s-agent-sandbox.md`
+
+* **Ingest**: [Software Factory: An Autonomy Maturity Model for the Enterprise — Factory] → MaturityModels, SoftwareAIFactory, ProductionBestPractices, Observability, SecurityFrameworks, EvaluationFrameworks, AgentOps, AgentHarness — https://factory.com/software-factory-whitepaper
+  * Created: `docs/MaturityModels/factory-autonomy.md`
+  * Extended: `docs/MaturityModels/README.md`
+  * Extended: `docs/MaturityModels/agentic-engineering-levels.md`
+  * Extended: `docs/SoftwareAIFactory/factory-ai.md`
+  * Extended: `docs/SoftwareAIFactory/README.md`
+  * Extended: `docs/ProductionBestPractices/testing-evaluations.md`
+  * Extended: `docs/ProductionBestPractices/deployment.md`
+  * Extended: `docs/ProductionBestPractices/security.md`
+  * Extended: `docs/ProductionBestPractices/observability.md`
+  * Extended: `docs/ProductionBestPractices/cost-management.md`
+  * Extended: `docs/Observability/Readme.md`
+  * Extended: `docs/SecurityFrameworks/Readme.md`
+  * Extended: `docs/EvaluationFrameworks/Readme.md`
+  * Extended: `docs/AgentOps/README.md`
+  * Extended: `docs/AgentHarness/harness-engineering.md`
+  * Extended: `docs/index.md`
+  * Extended: `mkdocs.yml`
+
 * **Update**: [Depot Sandboxes documentation] → SecurityFrameworks — https://depot.dev/docs/sandboxes/overview
   * Extended: `docs/SecurityFrameworks/agent-sandboxing.md` (Added Depot Sandboxes under Cloud-Hosted Sandboxes, a Comparison Summary row and References)
 

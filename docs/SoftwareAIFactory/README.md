@@ -3,7 +3,7 @@ type: Reference
 title: Software AI Factory
 description: Software AI Factory organizes lifecycle playbooks and platforms for repeatable, governed agent-driven software delivery.
 tags: [software-ai-factory, sdlc, software-engineering, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 
 # Software AI Factory
@@ -83,6 +83,10 @@ Uber's approach (Dec 2026, Software Engineering Daily) treats software delivery 
 
 Port (Software Engineering Daily, Nov 2026) positions its platform as a layer *above* coding agents that provides: a **context lake** encoding an organisation's taxonomy and data; governance and guardrails across each SDLC stage; human-in-the-loop checkpoints; orchestration across heterogeneous agents; and a registry of approved agents and skills. The key insight: individual agent productivity gains don't become organisational throughput gains without the governance layer.
 
+## Autonomy Maturity Model
+
+Factory's [Autonomy Maturity Model](../MaturityModels/factory-autonomy.md) offers a way to assess readiness for a software factory: eight technical pillars, five levels, and Level 3 as the production-grade floor. Its levels and outcome figures are vendor-defined and vendor-reported ([Factory whitepaper](https://factory.com/software-factory-whitepaper)).
+
 ## See Also
 
 - [Warp Factories](warp-factories.md)
@@ -101,6 +105,7 @@ Port (Software Engineering Daily, Nov 2026) positions its platform as a layer *a
 - [Agent Security](../ProductionBestPractices/security.md)
 - [AWS AI-DLC Workflows](../Standards/aidlc.md)
 - [OpenSpec](../Standards/openspec.md)
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
@@ -119,3 +124,4 @@ Port (Software Engineering Daily, Nov 2026) positions its platform as a layer *a
 - [Why dim software factories are the way forward — MIT Technology Review (Dec 2026)](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward): light/dark/dim factory spectrum; stop-the-line principle; deterministic checks.
 - [The Rise of the Software Factories — Software Engineering Daily (Nov 2026)](https://softwareengineeringdaily.com/podcasts/the-rise-of-the-software-factories/): Port platform; context lake; governance layer above coding agents.
 - [Uber's Approach to Running a Software Factory — Software Engineering Daily (Dec 2026)](https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/): model-agnostic foundational building blocks; observable, cost-controlled agent pipelines.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

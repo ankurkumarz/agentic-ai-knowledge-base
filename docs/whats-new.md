@@ -7,6 +7,8 @@
 
 ## 2026-12-27
 
+- **[Agent Sandboxing](SecurityFrameworks/agent-sandboxing.md)** — Grouped sandboxes by architecture, added a selection table and more platforms, and corrected Daytona, Docker, E2B, Modal, OpenShell and Agent Substrate details. Source: [OpenShell at CNCF](https://www.cncf.io/blog/2026/11/10/welcoming-openshell-to-the-cncf-open-governance-to-secure-agentic-ai/)
+- **[Factory Autonomy Maturity Model](MaturityModels/factory-autonomy.md)** — New page on a five-level, eight-pillar model for judging whether repositories are ready for autonomous software delivery. Source: [Factory whitepaper](https://factory.com/software-factory-whitepaper)
 - **[Security](SecurityFrameworks/agent-sandboxing.md)** — Added Depot Sandboxes to the agent sandboxing comparison, covering isolation, network rules, snapshots and limits. Source: [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview)
 
 ## 2026-12-26

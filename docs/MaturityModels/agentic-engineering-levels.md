@@ -3,7 +3,7 @@ type: Reference
 title: The 8 Levels of Agentic Engineering
 description: "The 8 Levels of Agentic Engineering is a practitioner progression framework mapping the journey from basic AI-assisted coding to fully autonomous multi-agent teams"
 tags: [maturity, agentic-ai]
-timestamp: 2026-07-17T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # The 8 Levels of Agentic Engineering
 
@@ -141,6 +141,7 @@ The practitioner-reported path to Level 7 (from the original framework author, M
 - [Model Context Protocol (MCP)](../Standards/mcp.md)
 - [Multi-Agent Systems](../Architecture/multi-agent-system.md)
 - [Agent Types](../Concepts/agent-types.md)
+- [Factory Autonomy Maturity Model](factory-autonomy.md)
 
 ## References
 

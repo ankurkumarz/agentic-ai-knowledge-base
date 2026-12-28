@@ -3,7 +3,7 @@ type: Playbook
 title: Observability
 description: Observability for agentic AI goes beyond traditional APM
 tags: [production, best-practices, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Observability
 
@@ -38,6 +38,7 @@ The four pillars of agent observability are **Traces** (full execution paths inc
 | Verification evidence not attached to the PR | Engineers must re-run tests to confirm an agent's claim that the work is done; the reviewer cannot verify from the PR alone | Not reported in the source | Require the agent to paste the literal output of `make test`, the build log, or the screenshot diff into the PR — evidence comes from the toolchain, and the reviewer and auditor can both see it ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Drift detection relies on human eyes or lagging dashboards | Monitoring often alerts only after users notice; slow drift goes undetected | Not reported in the source | Deterministic detection script (no model) computes mean/stddev over a rolling window with Western Electric-style rules; response tiers in version-controlled `bands.yaml` — 1σ log, 2σ agent diagnoses read-only, 3σ agent acts via PR or pre-approved runbook; findings written back as `intent.md` ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
 | Gate and stage metrics not visible | Time spent waiting on approval gates is invisible, so gates stay slow | Not reported in the source | Every hook decision is logged to the OpenTelemetry export with a timestamp and an allow/block verdict, so wait time is visible per gate and per stage ([Anthropic, AI-native SDLC playbook, 2026](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)) |
+| Activity metrics mistaken for outcomes | Token or usage counts do not show whether autonomy delivers value | Factory contrasts average scores and raw activity with floor and outcome measures | Track repositories at L3+ as a leading indicator, paired with cycle time, autonomy ratio, code shelf life, incident MTTR, and cost per change ([maturity model](../MaturityModels/factory-autonomy.md)) ([Factory whitepaper](https://factory.com/software-factory-whitepaper)) |
 
 ## Trace Fields Reference
 
@@ -284,6 +285,7 @@ Layered evaluation strategy for multi-agent systems: per-agent evaluations (isol
 - [Cost Management](./cost-management.md)
 - [Agent Testing & Evaluations](./testing-evaluations.md)
 - [AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md) — verification evidence attached to PRs, per-gate metrics from hook decisions, deterministic drift detection with tiered response
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
@@ -291,3 +293,4 @@ Layered evaluation strategy for multi-agent systems: per-agent evaluations (isol
 - [Inside OpenAI's agentic software factory](https://newsletter.pragmaticengineer.com/p/openai-software-factory): interview-based account; accessible sections only, not public-product documentation.
 - [Building your own software factory](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz): Eric Zakariasson, Cursor; workshop and Q&A on delegated software delivery.
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — Anthropic (Aug 21, 2026). Source for verification-evidence-in-PR, per-gate OpenTelemetry logging of hook decisions, and deterministic drift detection with version-controlled response tiers.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

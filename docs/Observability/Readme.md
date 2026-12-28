@@ -3,7 +3,7 @@ type: Playbook
 title: Agent Observability
 description: "This section provides comprehensive coverage of observability solutions, best practices, and methodologies for monitoring and understanding agentic AI systems in production"
 tags: [observability, production, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Agent Observability
 
@@ -311,6 +311,10 @@ Anthropic's AI-native SDLC playbook contributes three observability patterns rel
 
 See [AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md) for the full stage-by-stage treatment.
 
+## Software Factory Readiness Signals
+
+Factory's [Autonomy Maturity Model](../MaturityModels/factory-autonomy.md) treats observability as one of eight readiness pillars: structured logging, distributed tracing, instrumented metrics, and error messages with actionable context. Structured logging appears at Level 2; tracing and metrics at Level 3 ([Factory whitepaper](https://factory.com/software-factory-whitepaper)).
+
 ## See Also
 
 - [Building Your Own Software Factory](../SoftwareAIFactory/building-your-own-software-factory.md): runnable environments, isolated agents, verification, and feedback loops.
@@ -321,8 +325,10 @@ See [AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md
 - **[Agent Platforms](../AgentPlatforms/README.md)**: Platform observability capabilities
 - **[Production Observability](../ProductionBestPractices/observability.md)**: Production tracing, cost visibility, and regression practices
 - **[AI-Native SDLC (Anthropic playbook)](../SoftwareAIFactory/ai-native-sdlc.md)**: SDLC observability patterns — verification evidence in PRs, per-gate timing, deterministic drift detection
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
 - [Building your own software factory](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz): Eric Zakariasson, Cursor; workshop and Q&A on delegated software delivery.
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) — Anthropic (Aug 21, 2026). Source for the SDLC Observability Patterns subsection.
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).

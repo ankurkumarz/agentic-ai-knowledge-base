@@ -3,7 +3,7 @@ type: Playbook
 title: Cost Management for Agentic AI
 description: "Cost management is a first-class production concern for agentic AI systems"
 tags: [production, best-practices, agentic-ai]
-timestamp: 2026-10-20T00:00:00Z
+timestamp: 2026-12-27T00:00:00Z
 ---
 # Cost Management for Agentic AI
 
@@ -244,6 +244,12 @@ Scaling an agent always involves three competing goals. Optimizing for one affec
 
 **Batching**: For non-real-time agent workloads, batch multiple requests into a single API call. OpenAI Batch API offers 50% cost reduction; Vertex AI provides similar batch inference options.
 
+## Model Routing in Software Factories
+
+| Key Challenge | Description | Lessons Learned & Alternatives Considered | Solution Applied |
+|---|---|---|---|
+| One model for every task | A single model or provider raises cost or creates an outage dependency | Not reported by the source | Route per task on the quality/cost frontier with multi-provider fallback, and report cost per change rather than tokens consumed ([Factory whitepaper](https://factory.com/software-factory-whitepaper)) |
+
 ## See Also
 
 - [Warp Factories](../SoftwareAIFactory/warp-factories.md): foreman-led work items, reviewed handoff, and execution/inference boundaries.
@@ -253,9 +259,11 @@ Scaling an agent always involves three competing goals. Optimizing for one affec
 - **[Context Engineering](../ContextEngineering/README.md)**: Context compaction to reduce token usage
 - **[Deployment](../AgentOps/README.md)**: Infrastructure cost management in AgentOps
 - **[Agent Testing & Evaluations](../EvaluationFrameworks/Readme.md)**: Validating quality after cost optimizations
+- [Factory Autonomy Maturity Model](../MaturityModels/factory-autonomy.md)
 
 ## References
 
 - [Warp Factories overview](https://docs.warp.dev/factories/): canonical source for the related factory platform and operating model.
 - [Building your own software factory](https://youtu.be/rnDm57Py54A?is=bkOS_zVfmSgXgxSz): event-triggered software maintenance and the speaker's cost caution.
 - [Diffusion at Scale: Introducing Mercury 3 — Inception Labs](https://www.inceptionlabs.ai/blog/introducing-mercury-3) — Mercury 3 pricing (list, launch discount, cached-token discount) and speed claims; vendor-reported, Oct 2026
+- [Software Factory: An Autonomy Maturity Model for the Enterprise](https://factory.com/software-factory-whitepaper): Factory whitepaper (vendor source, undated).
